@@ -20,8 +20,8 @@ That structural pass does not independently prove every scene description. No ev
 
 - Treat the imported file as the supplied Day 1 final, not as independently re-verified by this repository.
 - Several start times and durations are round values; correct them only from source metadata, not by guessing.
-- The +195 second offset applies only to that Day 1 pair of archives. Never reuse it for another Day or archive without new anchors.
-- `config.json` still has 15 streamers. Vodka, Ibrahim, Sendo Yuuhi, and Shibuya Hal appear in Day 1 data but need verified official channel URLs before being added to the roster.
+- The 2026-12-14 setup pilot (`reports/setup-pilot.md`) measured the Day 1 Tsurugi/Lauren offset at +138 seconds from five anchors, not +195, and found their recorded start times about 27 minutes later than source metadata (Tsurugi `2026-12-13T18:03:16+09:00`, `08:02:01`; Lauren chat-derived `2026-12-13T18:05:30+09:00`). Day 1 data has not yet been corrected for this; do it as a separate verified correction, not silently inside a daily run. Never reuse either offset for another Day or archive.
+- `config.json` now has 19 streamers after Vodka, Ibrahim, Sendo Yuuhi, and Shibuya Hal were added from archive metadata during setup.
 
 ## Deliberate differences from the briefing
 
