@@ -18,6 +18,8 @@ transcribe URL START END     Download only that audio window (needs ffmpeg) and 
                              captions.  Keep windows short (<= 15 min) on CPU.
 chatstart URL                Estimate the YouTube archive's zero time from live-chat replay
                              (timestampUsec - videoOffsetTimeMsec), reading only the first part.
+chatpeaks URL                Download YouTube live-chat replay to work/ and extract top activity /
+                             laugh peaks as candidate timestamps (never writes to data/).
 
 No cookies, logins, or access-control workarounds are used.  If a source refuses
 anonymous access, report it as unavailable instead of working around it.
@@ -201,14 +203,16 @@ def cmd_chatstart(args: argparse.Namespace) -> int:
     WORK.mkdir(exist_ok=True)
     vid = video_id(args.url)
     target = WORK / f"{vid}.live_chat.json"
-    proc = subprocess.Popen(ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat",
-                                       "--no-warnings", "-o", str(WORK / f"{vid}.%(ext)s"), args.url],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    try:
-        proc.wait(timeout=args.seconds)
-    except subprocess.TimeoutExpired:
-        proc.terminate()
-        proc.wait()
+    used_cache = target.exists()
+    if not used_cache:
+        proc = subprocess.Popen(ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat",
+                                           "--no-warnings", "-o", str(WORK / f"{vid}.%(ext)s"), args.url],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            proc.wait(timeout=args.seconds)
+        except subprocess.TimeoutExpired:
+            proc.terminate()
+            proc.wait()
     files = [p for p in (target, Path(str(target) + ".part")) if p.exists()]
     if not files:
         print("no live chat replay available")
@@ -230,14 +234,161 @@ def cmd_chatstart(args: argparse.Namespace) -> int:
                         starts.append(int(item["timestampUsec"]) / 1e6 - off / 1000)
             if len(starts) >= 3000:
                 break
-    for p in files:
-        p.unlink()
+    if not used_cache:
+        for p in files:
+            p.unlink()
     if not starts:
         print("live chat replay had no usable messages")
         return 1
     est = min(starts) if args.min else statistics.median(starts)
     print(f"archive_zero_estimate={datetime.fromtimestamp(est, JST).isoformat(timespec='seconds')} "
           f"(n={len(starts)}, spread={max(starts) - min(starts):.1f}s; chat latency makes this a few s late)")
+    return 0
+
+
+LAUGH_RE = re.compile(r"(草|ｗｗ|ww|笑|爆笑|神|やば|ヤバ|えぐ|エグ|おもろ|面白|！？|\?!|最高|天才)", re.I)
+NOISE_ONLY_RE = re.compile(r"^[\sｗw草笑!！?？。、・…ー～~]+$", re.I)
+
+
+def _extract_chat_text(renderer: dict) -> str:
+    runs = (renderer.get("message") or {}).get("runs") or []
+    parts = []
+    for r in runs:
+        if "text" in r:
+            parts.append(r["text"])
+        elif "emoji" in r:
+            sc = r["emoji"].get("shortcuts") or []
+            if sc:
+                parts.append(sc[0])
+    return "".join(parts).strip()
+
+
+def cmd_chatpeaks(args: argparse.Namespace) -> int:
+    WORK.mkdir(exist_ok=True)
+    src = Path(args.target)
+    if src.exists():
+        chat_file = src
+        vid = src.name.split(".")[0]
+    else:
+        vid = video_id(args.target)
+        chat_file = WORK / f"{vid}.live_chat.json"
+        if not chat_file.exists():
+            res = run(
+                ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat",
+                           "--no-warnings", "-o", str(WORK / f"{vid}.%(ext)s"), args.target],
+                timeout=args.timeout,
+            )
+            if not chat_file.exists():
+                part = Path(str(chat_file) + ".part")
+                if part.exists():
+                    chat_file = part
+                else:
+                    print(res.stderr.strip()[-1500:])
+                    print("no live chat replay available")
+                    return 1
+
+    bucket = max(10, args.bucket)
+    bins: dict[int, dict] = {}
+    starts: list[float] = []
+    total_msgs = 0
+
+    with chat_file.open(encoding="utf-8", errors="ignore") as fh:
+        for line in fh:
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            action = row.get("replayChatItemAction", {})
+            off_ms = int(action.get("videoOffsetTimeMsec", -1))
+            if off_ms <= 0:
+                continue
+            sec = off_ms // 1000
+            b = (sec // bucket) * bucket
+            for a in action.get("actions", []):
+                item = a.get("addChatItemAction", {}).get("item", {})
+                if len(starts) < 3000 and off_ms > 60_000:
+                    for v in item.values():
+                        if isinstance(v, dict) and v.get("timestampUsec"):
+                            starts.append(int(v["timestampUsec"]) / 1e6 - off_ms / 1000)
+                            break
+                renderer = item.get("liveChatTextMessageRenderer")
+                if not renderer:
+                    continue
+                text = _extract_chat_text(renderer)
+                if not text:
+                    continue
+                total_msgs += 1
+                entry = bins.get(b)
+                if entry is None:
+                    entry = {"total": 0, "laugh": 0, "samples": [], "fallback": []}
+                    bins[b] = entry
+                entry["total"] += 1
+                if LAUGH_RE.search(text):
+                    entry["laugh"] += 1
+                clean = " ".join(text.split())[:48]
+                if not NOISE_ONLY_RE.match(clean) and len(clean) >= 3:
+                    if len(entry["samples"]) < 40:
+                        entry["samples"].append(clean)
+                elif len(entry["fallback"]) < 10:
+                    entry["fallback"].append(clean)
+
+    if not bins:
+        print("no chat messages found in replay")
+        return 1
+
+    totals = [v["total"] for v in bins.values()]
+    med = statistics.median(totals) or 1.0
+    ranked = sorted(
+        bins.items(),
+        key=lambda kv: kv[1]["total"] + 0.5 * kv[1]["laugh"],
+        reverse=True,
+    )
+
+    picked = []
+    for b_sec, info in ranked:
+        if any(abs(b_sec - p["seconds"]) < args.min_gap for p in picked):
+            continue
+        score = round(info["total"] + 0.5 * info["laugh"], 1)
+        samples = info["samples"][:3] if info["samples"] else info["fallback"][:3]
+        picked.append({
+            "seconds": b_sec,
+            "time_str": hms(b_sec),
+            "total": info["total"],
+            "laugh": info["laugh"],
+            "ratio_vs_median": round(info["total"] / med, 2),
+            "score": score,
+            "samples": samples,
+        })
+        if len(picked) >= args.top:
+            break
+
+    picked.sort(key=lambda x: x["seconds"])
+    start_est = (
+        datetime.fromtimestamp(statistics.median(starts), JST).isoformat(timespec="seconds")
+        if starts else None
+    )
+    out = WORK / f"{vid}.chatpeaks.json"
+    out.write_text(
+        json.dumps(
+            {
+                "source": args.target,
+                "archive_zero_estimate": start_est,
+                "total_messages": total_msgs,
+                "bucket_seconds": bucket,
+                "median_per_bucket": med,
+                "peaks": picked,
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    print(f"messages={total_msgs} buckets={len(bins)} median/{bucket}s={med:.1f} start={start_est}")
+    for p in picked:
+        sample_str = " / ".join(p["samples"])
+        print(f"{p['time_str']} ({p['seconds']:5d}s) msg={p['total']:3d} laugh={p['laugh']:3d} "
+              f"(x{p['ratio_vs_median']:.1f}) | {sample_str}")
+    print(f"-> {out}")
     return 0
 
 
@@ -253,6 +404,12 @@ def main() -> int:
     p = sub.add_parser("chatstart"); p.add_argument("url"); p.add_argument("--seconds", type=int, default=40)
     p.add_argument("--min", action="store_true", help="use earliest estimate instead of median")
     p.set_defaults(fn=cmd_chatstart)
+    p = sub.add_parser("chatpeaks"); p.add_argument("target", help="YouTube URL or local .live_chat.json")
+    p.add_argument("--bucket", type=int, default=30, help="bin size in seconds (default: 30)")
+    p.add_argument("--top", type=int, default=25, help="number of candidate peaks (default: 25)")
+    p.add_argument("--min-gap", type=int, default=180, help="minimum seconds between peaks (default: 180)")
+    p.add_argument("--timeout", type=int, default=600, help="download timeout seconds (default: 600)")
+    p.set_defaults(fn=cmd_chatpeaks)
     args = ap.parse_args()
     return args.fn(args)
 
