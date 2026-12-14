@@ -74,7 +74,7 @@
         "リサ"
       ],
       "platform": "youtube",
-      "url": "https://www.youtube.com/@Lisa_Hanabusa/streams",
+      "url": "https://www.youtube.com/@lisahanabusa/streams",
       "role_id": "gang",
       "faction": "ママ友ギャング（候補）",
       "character_name": "",
@@ -87,7 +87,7 @@
         "ミミ"
       ],
       "platform": "youtube",
-      "url": "https://www.youtube.com/@mimi_tosaki/streams",
+      "url": "https://www.youtube.com/@tosakimimi3369/streams",
       "role_id": "gang",
       "faction": "ママ友ギャング（候補）",
       "character_name": "",
@@ -177,7 +177,7 @@
         "ぺいんと"
       ],
       "platform": "youtube",
-      "url": "https://www.youtube.com/@peinto/streams",
+      "url": "https://www.youtube.com/@peintooon/streams",
       "role_id": "gang",
       "faction": "ギャング候補",
       "character_name": "",
@@ -259,6 +259,151 @@
       "url": "https://www.youtube.com/@ShibuyaHAL/streams",
       "role_id": "citizen",
       "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "神成きゅぴ",
+      "aliases": [
+        "神成きゅぴ",
+        "きゅぴ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@KaminariQpi/streams",
+      "role_id": "ems",
+      "faction": "救急隊",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "わいわい",
+      "aliases": [
+        "わいわい",
+        "ワイワイ",
+        "YY"
+      ],
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/crazyraccoonyy/videos?filter=archives",
+      "role_id": "ems",
+      "faction": "救急隊",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "白雪レイド",
+      "aliases": [
+        "白雪レイド",
+        "レイド"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Shirayuki_Reid/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "SHAKA",
+      "aliases": [
+        "SHAKA",
+        "釈迦",
+        "シャカ"
+      ],
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/fps_shaka/videos?filter=archives",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "赤見かるび",
+      "aliases": [
+        "赤見かるび",
+        "かるび"
+      ],
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/akamikarubi/videos?filter=archives",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "魔界ノりりむ",
+      "aliases": [
+        "魔界ノりりむ",
+        "りりむ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@MakainoRirimu/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "伊波ライ",
+      "aliases": [
+        "伊波ライ",
+        "伊波"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@InamiRai/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "叢雲カゲツ",
+      "aliases": [
+        "叢雲カゲツ",
+        "カゲツ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@MurakumoKagetsu/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "歌衣メイカ",
+      "aliases": [
+        "歌衣メイカ",
+        "メイカ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@UTAIMEIKA/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "紫宮るな",
+      "aliases": [
+        "紫宮るな",
+        "紫宮"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@shinomiyaruna/streams",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "ハセシン",
+      "aliases": [
+        "ハセシン",
+        "HASESHIN"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@XxHASESHINxX/streams",
+      "role_id": "citizen",
+      "faction": "人力車（エッサホイ車）",
       "character_name": "",
       "is_oshi": false
     }
