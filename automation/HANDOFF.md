@@ -12,16 +12,16 @@ This file records the original Gemini briefing supplied on 2026-12-14, separated
 - One topic is one scene. Do not mix time periods or confuse direct encounters with hearsay.
 - Target density is Kamito and Tsurugi at 15-20 scenes each, close partners around 10, and 20-25 streams / 70-100 scenes / 8-12 major events overall. Accuracy still outranks counts.
 
-## Claimed Day 1 final, not present in the supplied kit
+## Day 1 final file
 
-The briefing claims Day 1 was completed and fully verified as 19 streams, 73 topics, and 10 events, including Kamito 16 scenes, Tsurugi 21, and Lauren Iroas 11. It also claims Tsurugi was expanded by comparing Lauren's transcript with a +195 second offset verified at three anchors.
+The first kit contained an older 15-stream / 38-topic / 6-event dataset. The actual final JSON was supplied separately later on 2026-12-14 and imported after structural validation: 19 streams, 73 topics, 10 events, including Kamito 16 scenes, Tsurugi 21, and Lauren Iroas 11. The supplied copy had Tsurugi `is_oshi: true`; the shared dataset normalizes everyone to `false`. One stream's topics were sorted chronologically. `tools/validate_summary.py --day 1` passes with no errors or warnings.
 
-The kit and repository data checked on 2026-12-14 instead contain 15 streams, 38 topics, and 6 events: Kamito 16, Tsurugi 1, Lauren 1. The HTML's embedded sample is not the claimed final either. Therefore:
+That structural pass does not independently prove every scene description. No evidence ledger or offset-anchor record was supplied with the JSON. The briefing claims Tsurugi was expanded by comparing Lauren's transcript with a +195 second offset verified at three anchors, and their recorded start times do differ by exactly 195 seconds, but the three anchors themselves are not in this repository.
 
-- Do not call the current repository Day 1 data final or fully verified.
-- Do not invent the missing final from the briefing's counts.
-- Import the actual final files and evidence when supplied, then validate counts, IDs, timestamps, URLs, and evidence before replacing Day 1.
-- The +195 second offset, if substantiated, applies only to that Day 1 pair of archives. Never reuse it for another Day or archive without new anchors.
+- Treat the imported file as the supplied Day 1 final, not as independently re-verified by this repository.
+- Several start times and durations are round values; correct them only from source metadata, not by guessing.
+- The +195 second offset applies only to that Day 1 pair of archives. Never reuse it for another Day or archive without new anchors.
+- `config.json` still has 15 streamers. Vodka, Ibrahim, Sendo Yuuhi, and Shibuya Hal appear in Day 1 data but need verified official channel URLs before being added to the roster.
 
 ## Deliberate differences from the briefing
 
