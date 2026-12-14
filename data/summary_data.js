@@ -1,7 +1,7 @@
 // Auto-generated from data/summary.json — do not edit by hand.
 window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
   "schema_version": 3,
-  "generated_at": "2026-12-14T15:35:00+09:00",
+  "generated_at": "2026-12-14T21:57:29+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -45,7 +45,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
     {
       "id": "evt_day1_tsurugi_lauren_vodka",
       "day": 1,
-      "time_range": "19:35〜26:00",
+      "time_range": "19:08〜26:39",
       "title": "柊ツルギ×ローレン×ボドカ 大悪口界隈＆パニック珍道中",
       "summary": "柊ツルギ・ローレン・イロアス・ボドカの3人が合流し、ボロクソ悪口で今年一の大爆笑を連発。伊波ライとのV最＆将棋マウント合戦、ボドカ失踪電凸、ロッカー暗証番号「5921」流出、魔界ノりりむ前での千原ジュニア化まで、初日屈指のコメディ回が続出。",
       "role_ids": [
@@ -57,7 +57,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
     {
       "id": "evt_day1_beach_diamond_farm",
       "day": 1,
-      "time_range": "22:05〜25:30",
+      "time_range": "21:37〜24:56",
       "title": "「ツルギメソッド」砂浜ダイヤ採掘＆深夜の青花ファーム騒動",
       "summary": "銀行強盗に必要なダイヤ80個を集めるため「砂浜手探り大喜びツアー」を開講し、神楽めあ・夢野あかり・あじゃを勧誘。度重なる餓死ツッコミや「プレミア全裸ツーショット」でのダイヤ交渉、深夜の青花摘みロッカー容量パンクまで金策カオスが連発。",
       "role_ids": [
@@ -69,7 +69,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
     {
       "id": "evt_day1_fleeca_heist",
       "day": 1,
-      "time_range": "25:45〜26:30",
+      "time_range": "25:18〜25:52",
       "title": "最強トレーラーアジト爆誕〜フリーサ銀行初強盗＆ツルギ単身警察署襲撃",
       "summary": "警察2名撃退の緊急避難先としてローレンが2300万のトレーラー物件を購入しアジトが誕生。そのまま3人で念願のフリーサ銀行強盗を決行し、捕まったボドカを救出するため「1時に落ちる」はずのツルギが単身警察署へ突撃する伝説の締めくくり。",
       "role_ids": [
@@ -177,14 +177,14 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
       "channel": "柊ツルギ (Twitch)",
       "is_oshi": false,
       "title": "VCR GTA4 1日目！！！！！！！！！",
-      "start_iso": "2026-12-13T18:30:00+09:00",
-      "duration": "08:00:00",
+      "start_iso": "2026-12-13T18:03:16+09:00",
+      "duration": "08:02:01",
       "url": "https://www.twitch.tv/videos/2957474270",
       "topics": [
         {
           "id": "tsurugi_d1_03",
-          "time_str": "01:06:08",
-          "seconds": 3968,
+          "time_str": "01:05:11",
+          "seconds": 3911,
           "heading": "想定外に一切動じないボドカに漢を感じる（メーメントヴァニタス同席）",
           "summary": "ボドカやメーメントヴァニタスと合流。想定外のハプニングが起きても全く動じないボドカの胆力に、ローレンと共に「漢を感じる」と感服。",
           "role_id": "other",
@@ -201,12 +201,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/JYclnpZVANQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h6m8s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h5m11s"
         },
         {
           "id": "tsurugi_d1_01",
-          "time_str": "01:43:39",
-          "seconds": 6219,
+          "time_str": "01:42:44",
+          "seconds": 6164,
           "heading": "ローレンとボドカを探しながらボロクソ悪口で今年一の大爆笑",
           "summary": "ローレン・イロアス・歌衣メイカらと合流し、ボドカを探しながら2人でボロクソに悪口を言い合う展開に。ローレンの悪口にツボりすぎて今年一の笑いが炸裂。",
           "role_id": "other",
@@ -223,12 +223,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/U__LbKtyHuk/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h43m39s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h42m44s"
         },
         {
           "id": "tsurugi_d1_02",
-          "time_str": "01:58:55",
-          "seconds": 7135,
+          "time_str": "01:57:58",
+          "seconds": 7078,
           "heading": "ローレンにここぞとばかりに煽り返される全力プロレス",
           "summary": "ボドカ絡みの流れで調子に乗った直後、ローレン・イロアスからここぞとばかりに強烈な煽り返しを食らい、息の合った掛け合いを見せる。",
           "role_id": "other",
@@ -244,12 +244,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/50x0HNEvipw/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h58m55s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=1h57m58s"
         },
         {
           "id": "tsurugi_d1_04",
-          "time_str": "02:12:05",
-          "seconds": 7925,
+          "time_str": "02:11:09",
+          "seconds": 7869,
           "heading": "ツルギのパニックがローレン＆ボドカにも伝播するカオス展開",
           "summary": "街の展開にツルギが全力でパニックを起こし、その勢いがそのままローレンとボドカにも連鎖して3人まとめて大騒ぎになる。",
           "role_id": "other",
@@ -265,12 +265,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/kgmGdJ9AvVo/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=2h12m5s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=2h11m9s"
         },
         {
           "id": "tsurugi_d1_06",
-          "time_str": "03:00:55",
-          "seconds": 10855,
+          "time_str": "02:59:58",
+          "seconds": 10798,
           "heading": "リモーネ先生の歌ってみたをローレンと一緒になって弄り倒す",
           "summary": "街中でリモーネ先生と絡んだ際、ローレンが歌ってみたを弄り始め、ツルギも乗っかって爆笑の掛け合いを繰り広げる。",
           "role_id": "other",
@@ -285,12 +285,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/-c39USbp7WU/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h0m55s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=2h59m58s"
         },
         {
           "id": "tsurugi_d1_07",
-          "time_str": "03:07:07",
-          "seconds": 11227,
+          "time_str": "03:06:10",
+          "seconds": 11170,
           "heading": "伊波ライとV最＆将棋マウント合戦（「飛車落ち・6枚落ち」イジリ）",
           "summary": "スーパー前で伊波ライと遭遇。「V最協決勝で倒して優勝した」「将棋は飛車落ち・6枚落ちでもいいよ」と煽り合い、ボドカ行方不明＆エデンへの「どっちにつくの？」詰問トークへ発展。",
           "role_id": "other",
@@ -305,12 +305,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "絡み"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h7m7s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h6m10s"
         },
         {
           "id": "tsurugi_d1_08",
-          "time_str": "03:17:56",
-          "seconds": 11876,
+          "time_str": "03:16:59",
+          "seconds": 11819,
           "heading": "ボドカ失踪事件＆手打ち電話番号で電凸〜「サーキット走ってる」に総ツッコミ",
           "summary": "スーパーで無視され「見捨てられた」と疑心暗鬼になったツルギ＆ローレンが、人づてにボドカの番号を手打ち入手して電凸。「今サーキット走ってる」と呑気に遊ぶボドカに「何がサーキットだよ！」と爆笑ツッコミ。",
           "role_id": "other",
@@ -325,12 +325,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "爆笑・コメディ"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h17m56s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h16m59s"
         },
         {
           "id": "tsurugi_d1_09",
-          "time_str": "03:35:08",
-          "seconds": 12908,
+          "time_str": "03:34:11",
+          "seconds": 12851,
           "heading": "銀行強盗へダイヤ80個集め決意＆油断して1度目の餓死",
           "summary": "トントンから「銀行強盗にダイヤ80個必要」と聞き浜辺ファームを決意するも、直後に空腹に気づかず油断して餓死してしまう。",
           "role_id": "other",
@@ -345,12 +345,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "金策"
           ],
           "image": "https://i.ytimg.com/vi/3FCZHKIsflo/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h35m8s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h34m11s"
         },
         {
           "id": "tsurugi_d1_10",
-          "time_str": "03:44:45",
-          "seconds": 13485,
+          "time_str": "03:43:47",
+          "seconds": 13427,
           "heading": "「砂浜手探り大喜びツアー」開講！神楽めあ・夢野あかり・あじゃを「ツルギメソッド」で勧誘",
           "summary": "蛇足ヘリでスーパーへ戻り、神楽めあ・夢野あかり・あじゃを「秒速で1000万稼げるツルギメソッド」と称して金属探知機ファームへ勧誘する怪しすぎる営業トークが炸裂。",
           "role_id": "other",
@@ -368,12 +368,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "金策"
           ],
           "image": "https://i.ytimg.com/vi/g1iElVJfiZI/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h44m45s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h43m47s"
         },
         {
           "id": "tsurugi_d1_11",
-          "time_str": "03:52:00",
-          "seconds": 13920,
+          "time_str": "03:51:06",
+          "seconds": 13866,
           "heading": "車中で神楽めあ・夢野あかりに「めあ様のファンです」リスペクト全開ノリ",
           "summary": "砂浜へ向かう車中で神楽めあ・夢野あかりと絡み、ローレンと共に「めあ様のファンです」とリスペクト全開のノリで応戦。「にじさんじのホームページに載せてください」という謎の要望を引き出す。",
           "role_id": "other",
@@ -390,12 +390,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/g1iElVJfiZI/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h52m0s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=3h51m6s"
         },
         {
           "id": "tsurugi_d1_12",
-          "time_str": "04:35:05",
-          "seconds": 16505,
+          "time_str": "04:34:05",
+          "seconds": 16445,
           "heading": "青花2時間1億トーク直後にまた餓死！「GTA参加何回目でまだ餓死してんねん」",
           "summary": "ボドカ・ローレン・ラルフらと青花2時間1億の稼ぎ話をしている最中にまたしても油断して餓死。ローレンから「GTA参加何回目でまだ餓死してんねん」「リリカルローレン剣」と総ツッコミを食らう。",
           "role_id": "other",
@@ -412,12 +412,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/3FCZHKIsflo/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=4h35m5s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=4h34m5s"
         },
         {
           "id": "tsurugi_d1_13",
-          "time_str": "04:53:45",
-          "seconds": 17625,
+          "time_str": "04:52:45",
+          "seconds": 17565,
           "heading": "神楽めあとのダイヤ交渉カオス＆「プレミア全裸ツーショット」でダイヤ1個獲得",
           "summary": "ダイヤを隠していた神楽めあとの交渉が難航する中、ツルギが「プレミア全裸ツーショット撮影会」を決行してダイヤ1個を回収。さらに双眼鏡で「ローレンウォッチング」商法まで展開して全員爆笑。",
           "role_id": "other",
@@ -434,12 +434,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "金策"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=4h53m45s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=4h52m45s"
         },
         {
           "id": "tsurugi_d1_14",
-          "time_str": "05:46:03",
-          "seconds": 20763,
+          "time_str": "05:45:24",
+          "seconds": 20724,
           "heading": "コンビニ強盗チェイスで警察と鉢合わせ＆ローレンの「行きすぎた正義感」茶番",
           "summary": "コンビニ強盗後のチェイスでボドカ・ツルギが警察に囲まれダウン。駆けつけたローレンが「2人が助けてって言うから警察が悪いのかと思って撃っちゃった」と苦しい言い訳を連発し、現場で罰金200万を食らう。",
           "role_id": "gang",
@@ -455,12 +455,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "爆笑・コメディ"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=5h46m3s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=5h45m24s"
         },
         {
           "id": "tsurugi_d1_15",
-          "time_str": "06:00:46",
-          "seconds": 21646,
+          "time_str": "05:59:36",
+          "seconds": 21576,
           "heading": "4桁個人ロッカー「5921」共有バレ＆ボドカの大声ハッキング騒動",
           "summary": "個人ロッカーが暗証番号被りで共有される仕様と気づき、「1111」「2434」で他人の物資が見えて大騒ぎ。ツルギの「5921」も周囲に筒抜けになり「取られたらレインさんのせい」とパニック。",
           "role_id": "other",
@@ -475,12 +475,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "ハプニング"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h0m46s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=5h59m36s"
         },
         {
           "id": "tsurugi_d1_16",
-          "time_str": "06:15:25",
-          "seconds": 22525,
+          "time_str": "06:14:31",
+          "seconds": 22471,
           "heading": "警察車両に轢かれ「金を積むか？」示談交渉＆「1000万ください」茶番",
           "summary": "青花摘みへ向かう途中でツルギが警察車両に轢かれてダウン。「署で正式手続きするか、金を積むか」と示談交渉を持ちかけ、ボドカの爆笑＆ツルギの全力芝居で現場が大カオスに。",
           "role_id": "other",
@@ -495,12 +495,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "警察絡み"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h15m25s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h14m31s"
         },
         {
           "id": "tsurugi_d1_17",
-          "time_str": "06:37:36",
-          "seconds": 23856,
+          "time_str": "06:36:19",
+          "seconds": 23779,
           "heading": "深夜の青花摘みで「明日4時からイン」「17歳だからビール無理」ボケ＆ボドカ愛車トーク",
           "summary": "1時落ち予定のツルギが「明日4時からテストサーバーで花摘みする」「ワイン飲みながらなら俺もビール…あ、17歳だから無理か」とボケ倒し、ボドカのポルシェ＆ベンツAMG愛車トークで盛り上がる。",
           "role_id": "other",
@@ -515,12 +515,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "金策"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h37m36s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h36m19s"
         },
         {
           "id": "tsurugi_d1_18",
-          "time_str": "06:53:41",
-          "seconds": 24821,
+          "time_str": "06:52:44",
+          "seconds": 24764,
           "heading": "ロッカー容量パンクで「その焦った喋り方やめて！」ボドカ＆ローレンから総ツッコミ",
           "summary": "個人ロッカーが1個しか使えず花が入り切らなくなり、早口でパニックになるツルギ。ローレンとボドカから「その焦った喋り方やめて！腹立つｗ」と一斉にツッコまれ、ローレンが最強トレーラー物件（2300万）購入へ動く。",
           "role_id": "other",
@@ -535,12 +535,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "爆笑・コメディ"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h53m41s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=6h52m44s"
         },
         {
           "id": "tsurugi_d1_19",
-          "time_str": "07:16:16",
-          "seconds": 26176,
+          "time_str": "07:15:12",
+          "seconds": 26112,
           "heading": "「警察2人殺した」緊急避難＆ローレン購入の最強トレーラーアジト爆誕",
           "summary": "花摘み中に職質してきた警察2名（チーノ・トリッピー）を撃退してしまったツルギが、ローレンの新規購入トレーラーアジトへ緊急避難。「取り返しのつかないことをした」と自責の念を語りつつアジト生活が始まる。",
           "role_id": "gang",
@@ -556,12 +556,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "ギャング"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h16m16s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h15m12s"
         },
         {
           "id": "tsurugi_d1_05",
-          "time_str": "07:22:17",
-          "seconds": 26537,
+          "time_str": "07:21:26",
+          "seconds": 26486,
           "heading": "魔界ノりりむ＆ローレンの前で徐々に千原ジュニア化するツルギ",
           "summary": "魔界ノりりむ・ローレン・イロアスとの会話中、ツルギの喋り方がじわじわ千原ジュニアみたいになっていき、2人から大爆笑をさらう。",
           "role_id": "other",
@@ -577,12 +577,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "切り抜き"
           ],
           "image": "https://i.ytimg.com/vi/_j8MVHQrll4/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h22m17s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h21m26s"
         },
         {
           "id": "tsurugi_d1_20",
-          "time_str": "07:38:16",
-          "seconds": 27496,
+          "time_str": "07:37:26",
+          "seconds": 27446,
           "heading": "Day 1クライマックス！3人で念願のフリーサ銀行強盗を決行",
           "summary": "ツルギ・ローレン・ボドカの3人で初日集大成となるフリーサ銀行強盗に突入。緊迫のチェイスと連携で一気にサーバー深夜を沸かせる。",
           "role_id": "gang",
@@ -598,12 +598,12 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "ギャング"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h38m16s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h37m26s"
         },
         {
           "id": "tsurugi_d1_21",
-          "time_str": "07:50:28",
-          "seconds": 28228,
+          "time_str": "07:49:31",
+          "seconds": 28171,
           "heading": "ボドカ救出へ単身警察署に突撃してダウン（「1時に落ちるやつ警察署に突っ込まない」）",
           "summary": "銀行強盗後のチェイスでローレンは逃げ切るもボドカが逮捕。1時落ち予定だったツルギがボドカ救出のため単身警察署へ襲撃してダウンし、「1時に落ちるやつ警察署に突っ込まないｗ」と伝説の締めくくりに。",
           "role_id": "gang",
@@ -619,7 +619,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
             "爆笑・コメディ"
           ],
           "image": "https://i.ytimg.com/vi/b7bsBqCWZjQ/maxresdefault.jpg",
-          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h50m28s"
+          "jump_url": "https://www.twitch.tv/videos/2957474270?t=7h49m31s"
         }
       ]
     },
@@ -633,7 +633,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
       "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
       "is_oshi": false,
       "title": "【VCR STORY】新しい街きたあああああああああああ【ローレン・イロアス/にじさんじ】",
-      "start_iso": "2026-12-13T18:33:15+09:00",
+      "start_iso": "2026-12-13T18:05:30+09:00",
       "duration": "08:57:45",
       "url": "https://www.youtube.com/watch?v=b7bsBqCWZjQ",
       "topics": [
@@ -881,8 +881,8 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
       "channel": "ボドカ (Twitch)",
       "is_oshi": false,
       "title": "VCR GTAに参戦するで。何をするかは不明VCR STORY",
-      "start_iso": "2026-12-13T18:35:00+09:00",
-      "duration": "07:30:00",
+      "start_iso": "2026-12-13T18:29:52+09:00",
+      "duration": "08:30:59",
       "url": "https://www.twitch.tv/videos/2957485188",
       "topics": [
         {
@@ -976,7 +976,7 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
       "character_name": "タイムトラベラー（室町時代）",
       "channel": "かみと-KamitoChannel-",
       "title": "【VCR STORY】新時代【Kamito】",
-      "start_iso": "2026-12-13T17:42:46+09:00",
+      "start_iso": "2026-12-13T17:42:00+09:00",
       "duration": "09:19:29",
       "url": "https://www.youtube.com/watch?v=aph73rRZXxI",
       "topics": [

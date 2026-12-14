@@ -1,0 +1,1296 @@
+{
+  "day": 1,
+  "correction": true,
+  "window_jst": [
+    "2026-12-13T06:00:00+09:00",
+    "2026-12-14T06:00:00+09:00"
+  ],
+  "verified_offset_seconds": 138,
+  "offset_pair": {
+    "twitch": "https://www.twitch.tv/videos/2957474270",
+    "youtube": "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+  },
+  "topics": [
+    {
+      "topic_id": "tsurugi_d1_03",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        3760,
+        3790
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=3773s「え、俺戻んなかったんだよな」店内暴力注意→+138s=3911s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_01",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        6140,
+        6200
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "本人Twitch ASR 6164s「すべりこみ失敗…ローバ後ろ投げ親父」(L=6025s, +139s)"
+    },
+    {
+      "topic_id": "tsurugi_d1_02",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        6928,
+        6950
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=6940s「ボドカに電話かけて / 番号持ってないの?」→+138s=7078s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_04",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        7720,
+        7760
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=7731s ボドカ合流「ボドの名言」パニック伝播開始→+138s=7869s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_06",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        10650,
+        10680
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=10660s「あれリモーネ先生じゃね? エスコートチャンス」→+138s=10798s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_07",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        11020,
+        11055
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=11032s 伊波ライとV最優勝マウント開始→+138s=11170s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_08",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        11666,
+        11695
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=11681s 番号手打ち電凸「かかった! 来た!」→+138s=11819s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_09",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        12700,
+        12725
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=12713s「浜辺でダイヤを集めてください→俺ら3人でやるか」→+138s=12851s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_10",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        13275,
+        13295
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=13289s ヘリ合流・砂浜ツアー勧誘開始→+138s=13427s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_11",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        13712,
+        13735
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=13728s 車中で神楽めあ・夢野あかりと移動開始→+138s=13866s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_12",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        16296,
+        16315
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=16307s ラルフと青花「2時間1億」トーク直前→+138s=16445s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_13",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        17415,
+        17435
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=17427s 神楽めあダイヤ交渉「ツルギでお願いします」→+138s=17565s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_14",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        20640,
+        20940
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "本人Twitch ASR 20724sボドカダウン・20764s発砲許可・20847sローレン謝罪茶番を直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d1_15",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        21431,
+        21455
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=21438s 個人ロッカー番号共有バレ「え、何これ?番号自分で決める」→+138s=21576s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_16",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        22325,
+        22365
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=22333s「あ、待って。引かれた」→22340s「ツルギが死んだ」→+138s=22471s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_17",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        23627,
+        23650
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=23641s 深夜青花摘み「もう1時で配信も終わりっす」トーク開始→+138s=23779s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_18",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        24620,
+        24645
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=24626s「緊急事態かも、ロッカー1個しか使えない5921以外」→+138s=24764s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_19",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        26100,
+        26160
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "本人Twitch ASR 26112s「取り返しのつかなくなった、警察が2名殺しました、今から行きます」直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d1_05",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        26342,
+        26418
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=26348s 魔界ノりりむ＆ローレン前で警察撃退語り〜千原ジュニア化爆笑→+138s=26486s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_20",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        27301,
+        27345
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=27308s フリーサ銀行強盗ギミック・ハッキング開始→+138s=27446s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d1_21",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        28025,
+        28075
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "note": "L=28033s「襲撃ついていくぞ」→28050s「ツルギが襲撃行ってる」→+138s=28171s",
+      "offset_anchors": [
+        {
+          "youtube_seconds": 6009,
+          "twitch_seconds": 6146,
+          "offset_seconds": 137,
+          "cue": "あまいちゃん / あまにん"
+        },
+        {
+          "youtube_seconds": 6011,
+          "twitch_seconds": 6150,
+          "offset_seconds": 139,
+          "cue": "かっこいい見た目が"
+        },
+        {
+          "youtube_seconds": 6025,
+          "twitch_seconds": 6164,
+          "offset_seconds": 139,
+          "cue": "マスター滑り込み失敗・ローバ後ろ投げ親父"
+        },
+        {
+          "youtube_seconds": 6042,
+          "twitch_seconds": 6180,
+          "offset_seconds": 138,
+          "cue": "ローバの9/急速"
+        },
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない / 発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 25985,
+          "twitch_seconds": 26122,
+          "offset_seconds": 137,
+          "cue": "警察2名殺しました / 4001(401)のいつもの現場"
+        }
+      ]
+    }
+  ]
+}
