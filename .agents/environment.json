@@ -1,0 +1,3 @@
+{
+  "install": "bash -euo pipefail -c 'sed -i \"/case \\$- in/,/esac/d\" ~/.bashrc 2>/dev/null || true; grep -qxF \"export PATH=\\\"\\$HOME/.local/bin:\\$PATH\\\"\" ~/.bashrc || echo \"export PATH=\\\"\\$HOME/.local/bin:\\$PATH\\\"\" >> ~/.bashrc; if ! command -v ffmpeg >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q ffmpeg; fi; pip install --user --break-system-packages -q \"yt-dlp>=2025.1.0\" faster-whisper'"
+}

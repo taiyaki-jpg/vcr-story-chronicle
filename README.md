@@ -22,12 +22,12 @@ VCR STORY 参加配信者のアーカイブ見どころを、**職業・組織�
 
 ### 監視する配信者を自分で増やす・入れ替える（`config.json`）
 1. `config.json` をメモ帳やVS Codeで開きます。
-2. `streamers` リストに好きな配信者のチャンネルURL・職業（`role_id`）・推しフラグ（`"is_oshi": true`）を書きます。
+2. `streamers` リストに公式チャンネルURLを確認した配信者を追加します（共有データの `is_oshi` は全員 `false` のままにします）。
 3. 初回のみコマンドプロンプトで必要ライブラリをインストールします：
    ```bash
    pip install -r requirements.txt
    ```
-4. 以降は **`run_update.bat`** をダブルクリックするだけで、`data/summary.json` と `data/summary_data.js` が最新アーカイブで自動更新されます。
+4. `run_update.bat`（内部で `summarize_streams.py` を実行）は **未検証候補用** であり、日次正本 `data/summary.json` を上書きせず `work/candidates_summary.json` へ書き出します。正本の生成には使いません。
 
 ## 3. GitHub Pages で友達に公開する手順
 
@@ -36,10 +36,10 @@ VCR STORY 参加配信者のアーカイブ見どころを、**職業・組織�
 3. **Branch** で `main`（フォルダ `/ (root)`）を選んで **Save** を押します。
 4. 数分で `https://<ユーザー名>.github.io/<リポジトリ名>/` が公開されます。
    - GitHub Pages（HTTPS）上では **YouTubeエラー153が出ずにページ内埋め込み再生** が動作します。
-   - 毎日 `data/summary.json` を更新してプッシュすれば、URLを開いた友達の画面へ最新データが自動反映され、**友達それぞれの推し★・視聴済みチェックは各自のブラウザに残ります**。
+   - 毎日 `data/summary.json` を更新してプッシュすれば、URLを開いた友達の画面へ最新正本（訂正・削除を含む）が自動反映され、**友達それぞれの推し★・ミュート・視聴済み・ブックマーク・メモ・ネタバレ設定は各自のブラウザに残ります**。
 
 ## 4. 毎朝の自動更新
 
-正本は全Day累積の `data/summary.json` で、`data/summary_data.js` は `python3 tools/sync_summary_js.py` で生成します。無人実行の手順は `automation/DAILY_TASK.md`、初回確認は `automation/SETUP_TASK.md`、構造検証は `tools/validate_summary.py` です。
+正本は全Day累積の `data/summary.json` で、`data/summary_data.js` は `python3 tools/sync_summary_js.py` で生成します。無人実行の手順は `automation/DAILY_TASK.md`、初回確認は `automation/SETUP_TASK.md`、候補・字幕・文字起こし補助は `tools/source_probe.py`、構造検証は `tools/validate_summary.py` です。
 
-`summarize_streams.py` / `run_update.bat` はメタデータ・チャプター・ヒートマップ由来の未検証候補を作る旧収集器です。照合済み日次データの正本を上書きする用途には使わないでください。
+`summarize_streams.py` / `run_update.bat` はメタデータ・チャプター・ヒートマップ由来の **未検証候補用** の旧収集器で、日次正本の生成には使いません。既定では `work/candidates_summary.json` に出力し、`data/summary.json` / `data/summary_data.js` の上書きをガードで防止します。

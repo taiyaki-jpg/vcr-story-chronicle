@@ -1,0 +1,79 @@
+{
+  "day": 1,
+  "pilot": true,
+  "window_jst": [
+    "2026-12-13T06:00:00+09:00",
+    "2026-12-14T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d1_03",
+      "verification": "own_captions",
+      "checked_seconds": [3560, 3670],
+      "sources": [
+        "https://www.youtube.com/watch?v=aph73rRZXxI"
+      ],
+      "note": "本人YouTube自動字幕(ja.json3)で3601sのSHAKA接触・自動蘇生・3623sのプール清掃送迎依頼・3657sの連絡先交換を直接確認"
+    },
+    {
+      "topic_id": "kamito_d1_10",
+      "verification": "own_captions",
+      "checked_seconds": [11990, 12100],
+      "sources": [
+        "https://www.youtube.com/watch?v=aph73rRZXxI"
+      ],
+      "note": "本人YouTube自動字幕(ja.json3)で12004sのATM強盗現行犯確保・ドリル破壊指摘・画面離脱不能のやり取りを直接確認"
+    },
+    {
+      "topic_id": "kamito_d1_13",
+      "verification": "own_captions",
+      "checked_seconds": [17880, 17940],
+      "sources": [
+        "https://www.youtube.com/watch?v=aph73rRZXxI"
+      ],
+      "note": "本人YouTube自動字幕(ja.json3)で17902s〜17934sの地下炭鉱ガス漏れ発生・ヘルス減少・エレベーター退避・鈴木ノリアキ呼びかけを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d1_14",
+      "verification": "own_transcript",
+      "checked_seconds": [20640, 20940],
+      "sources": [
+        "https://www.twitch.tv/videos/2957474270",
+        "https://www.youtube.com/watch?v=b7bsBqCWZjQ"
+      ],
+      "offset_anchors": [
+        {
+          "youtube_seconds": 20540,
+          "twitch_seconds": 20681,
+          "offset_seconds": 141,
+          "cue": "下に落ちちゃって高速道路出て今マジでやばい"
+        },
+        {
+          "youtube_seconds": 20603,
+          "twitch_seconds": 20741,
+          "offset_seconds": 138,
+          "cue": "ローさんケツのとこにいる / 護送機入れてない"
+        },
+        {
+          "youtube_seconds": 20626,
+          "twitch_seconds": 20764,
+          "offset_seconds": 138,
+          "cue": "収束してない・発砲してる発砲許可"
+        },
+        {
+          "youtube_seconds": 20709,
+          "twitch_seconds": 20847,
+          "offset_seconds": 138,
+          "cue": "巻き込まれないようにだけ気をつけて欲しかった"
+        },
+        {
+          "youtube_seconds": 20725,
+          "twitch_seconds": 20862,
+          "offset_seconds": 137,
+          "cue": "急に出てきたローレンさん"
+        }
+      ],
+      "note": "柊ツルギTwitch VODの20640-20940s音声をfaster-whisper(small/int8)で直接文字起こしし、20724sボドカダウン・20764s発砲許可・20847s〜20929sローレン謝罪＆言い訳茶番を確認。併せてローレンYouTube字幕と5点アンカー照合し実測オフセット+138s（Day 1配布JSONの+195sとは約57s乖離）を記録"
+    }
+  ]
+}

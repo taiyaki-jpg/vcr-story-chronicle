@@ -1,16 +1,13 @@
 """
-VCR STORY Chronicle 収集・自動名寄せスクリプト (summarize_streams.py) — Schema v3
+[旧収集器・未検証候補用] VCR STORY Chronicle 候補収集スクリプト (summarize_streams.py)
 --------------------------------------------------------------------------------
-外部APIキー不要（yt-dlpのみで動作）で、config.json に登録した配信者の最新アーカイブを取得し、
-GitHub Pages用の data/summary.json と ローカル直開き用の data/summary_data.js を同時出力します。
+注意: このスクリプトは yt-dlp で取得したメタデータ・チャプター・Heatmap 等から
+「未検証候補」を自動生成する旧収集器です。日次正本（data/summary.json）の生成には
+使用しないでください。正本の生成・照合は automation/DAILY_TASK.md と tools/source_probe.py、
+JS同期は python3 tools/sync_summary_js.py を使用します。
 
-主な機能:
-1. config.json から監視対象配信者（初期推し is_oshi 含む）・開催基準日・Day区切り時刻・タイトルキーワードを読込
-2. yt-dlp で YouTube / Twitch の最新アーカイブメタデータ・チャプター・Heatmap盛り上がり地点を取得
-3. 実時刻 (ISO 8601 +09:00) と朝6:00基準の開催Dayを自動計算（深夜25時以降の日またぎ対応）
-4. 実時刻の重なり（±20分）× 共通の絡み相手・タグでマルチPOV事件 (events) を自動グルーピング
-   （判定が難しい単独シーンは event_id="" の未分類として出力）
-5. data/summary.json と data/summary_data.js (window.SUMMARY_DATA = ...;) を同時出力
+既定の出力先は work/candidates_summary.json / work/candidates_summary_data.js です。
+data/summary.json / data/summary_data.js への上書きはガードで禁止されています。
 """
 
 import argparse
@@ -422,12 +419,37 @@ def serve_viewer(port: int = 8765) -> None:
 def main() -> None:
     load_dotenv_if_present(BASE_DIR / ".env")
 
-    parser = argparse.ArgumentParser(description="VCR STORY Chronicle 収集＆自動名寄せスクリプト (v3)")
+    parser = argparse.ArgumentParser(
+        description=(
+            "[未検証候補用] VCR STORY Chronicle 旧収集器。"
+            "メタデータ・チャプター・ヒートマップ由来の未検証候補のみを出力します。"
+            "日次正本 (data/summary.json) の生成・上書きには使わないでください。"
+        )
+    )
     parser.add_argument("--config", default="config.json", help="設定ファイルパス (デフォルト: config.json)")
+    parser.add_argument(
+        "--out-json",
+        default="work/candidates_summary.json",
+        help="未検証候補JSONの出力先 (デフォルト: work/candidates_summary.json)",
+    )
+    parser.add_argument(
+        "--out-js",
+        default="work/candidates_summary_data.js",
+        help="未検証候補JSの出力先 (デフォルト: work/candidates_summary_data.js)",
+    )
     parser.add_argument("--workers", type=int, default=3, help="並列取得数")
     parser.add_argument("--force", action="store_true", help="処理済みIDも再取得する")
-    parser.add_argument("--sync-js", action="store_true", help="既存の data/summary.json から data/summary_data.js を再生成するだけ")
+    parser.add_argument(
+        "--sync-js",
+        action="store_true",
+        help="[非推奨] 正本のJS同期は python3 tools/sync_summary_js.py を使用してください",
+    )
     parser.add_argument("--serve", action="store_true", help="完了後にローカルサーバーで index.html を開く")
+    parser.add_argument(
+        "--allow-overwrite-canonical",
+        action="store_true",
+        help="ガードを解除して正本パスへの書き込みを許可する（日次運用では使用禁止）",
+    )
     args = parser.parse_args()
 
     cfg_path = BASE_DIR / args.config
@@ -436,8 +458,23 @@ def main() -> None:
         return
     cfg = load_json_safe(cfg_path, {})
 
-    json_path = BASE_DIR / cfg.get("output_json", "data/summary.json")
-    js_path = BASE_DIR / cfg.get("output_js", "data/summary_data.js")
+    canonical_paths = {
+        (BASE_DIR / "data/summary.json").resolve(),
+        (BASE_DIR / "data/summary_data.js").resolve(),
+    }
+    json_path = (BASE_DIR / args.out_json).resolve()
+    js_path = (BASE_DIR / args.out_js).resolve()
+
+    if not args.allow_overwrite_canonical and (json_path in canonical_paths or js_path in canonical_paths):
+        print(
+            "[GUARD] summarize_streams.py は未検証候補用です。"
+            "正本 data/summary.json / data/summary_data.js は上書きできません。\n"
+            "  - 候補出力: 既定の work/candidates_summary.json を使用してください。\n"
+            "  - 正本JS同期: python3 tools/sync_summary_js.py を使用してください。\n"
+            "  - 日次正本の検証・更新: automation/DAILY_TASK.md を参照してください。"
+        )
+        raise SystemExit(2)
+
     state_path = json_path.parent / "processed_ids.json"
 
     raw_existing = load_json_safe(json_path, {})
@@ -446,6 +483,7 @@ def main() -> None:
     existing_streams = raw_existing.get("streams") if isinstance(raw_existing, dict) else (raw_existing if isinstance(raw_existing, list) else [])
 
     if args.sync_js:
+        print("[NOTE] 正本のJS同期には python3 tools/sync_summary_js.py を使ってください。")
         payload = {
             "schema_version": 3,
             "generated_at": datetime.now(tz=JST).isoformat(),

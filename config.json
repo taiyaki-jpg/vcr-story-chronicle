@@ -10,8 +10,8 @@
   ],
   "latest_per_channel": 2,
   "max_points_per_stream": 6,
-  "output_json": "data/summary.json",
-  "output_js": "data/summary_data.js",
+  "output_json": "work/candidates_summary.json",
+  "output_js": "work/candidates_summary_data.js",
   "streamers": [
     {
       "name": "Kamito",
@@ -205,6 +205,59 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/hiiragitsurugi/videos?filter=archives",
       "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "ボドカ",
+      "aliases": [
+        "ボドカ",
+        "ボドカさん"
+      ],
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/vodkavdk/videos?filter=archives",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "イブラヒム",
+      "aliases": [
+        "イブラヒム",
+        "イブ",
+        "アブラハム"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Ibrahim/streams",
+      "role_id": "citizen",
+      "faction": "パチスロVCR（店長）",
+      "character_name": "アブラハム",
+      "is_oshi": false
+    },
+    {
+      "name": "千燈ゆうひ",
+      "aliases": [
+        "千燈ゆうひ",
+        "ゆうひ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@SendoYuuhi/streams",
+      "role_id": "citizen",
+      "faction": "パチスロVCR（店員候補）",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "渋谷ハル",
+      "aliases": [
+        "渋谷ハル",
+        "渋ハル"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@ShibuyaHAL/streams",
+      "role_id": "citizen",
       "faction": "市民/探索",
       "character_name": "",
       "is_oshi": false

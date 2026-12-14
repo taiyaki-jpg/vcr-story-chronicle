@@ -3,7 +3,9 @@ chcp 65001 > nul
 cd /d "%~dp0"
 
 echo ================================================
-echo   VCR STORY Chronicle データ自動更新 (config.json)
+echo   VCR STORY Chronicle 未検証候補収集 (旧収集器)
+echo   ※ work/candidates_summary.json に出力します
+echo   ※ 正本 data/summary.json は上書きしません
 echo ================================================
 echo.
 

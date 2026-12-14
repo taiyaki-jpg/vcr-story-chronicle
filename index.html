@@ -480,6 +480,7 @@
           <div class="text-[11px] text-slate-500 mt-0.5">現在の配信・職業一覧を読み込んだJSONの内容で丸ごと置き換えます。</div>
         </button>
       </div>
+      <p class="text-[11px] text-slate-500 leading-relaxed mt-3">※手動インポートはこの画面だけの一時的な取り込みです。HTTP(S)で次にページを開くと自動同期が公開中の正本 <code>data/summary.json</code>（ローカル直開きでは <code>data/summary_data.js</code>）で配信・事件・職業を置き換えます（推し★・ミュート・視聴済み・ブックマーク・メモ・ネタバレ設定は残ります）。</p>
     </div>
   </div>
 
@@ -3646,62 +3647,55 @@
       return state.streams.length > 0 && state.streams.every((s) => sampleIds.has(s.id));
     }
 
-    function mergeExternalPayload(raw, sourceLabel) {
-      if (!raw) return;
+    // Auto-sync: the published data/summary.json (or data/summary_data.js on file://)
+    // is canonical.  roles / events / streams are REPLACED so that corrections and
+    // deletions made on GitHub reach every browser.  Personal layers (oshi stars,
+    // mutes, bookmarks, watched, memos, spoiler shield, pinnedStreams) live outside
+    // the shared data and are left untouched.  Manual JSON import (applyImport)
+    // stays a separate, explicit diff-merge / overwrite action.
+    function applyCanonicalPayload(raw, sourceLabel) {
+      if (!raw || typeof raw !== "object" || Array.isArray(raw)) return false;
+      if (!Array.isArray(raw.streams)) return false;
       const incoming = normalizeImportedPayload(raw);
-      if (!incoming.streams || incoming.streams.length === 0) return;
+      if (incoming.streams.length === 0) return false;
 
-      if (isUsingBuiltInSampleOnly()) {
-        if (incoming.roles.length > 0) state.roles = incoming.roles;
-        if (incoming.events.length > 0) state.events = incoming.events;
-        state.streams = incoming.streams;
+      const previousIds = new Set(state.streams.map((s) => s.id));
+      const wasSampleOnly = isUsingBuiltInSampleOnly();
+
+      state.roles = incoming.roles.length > 0 ? incoming.roles : structuredClone(DEFAULT_ROLES);
+      state.events = incoming.events;
+      state.streams = incoming.streams;
+
+      const ids = new Set(state.streams.map((s) => s.id));
+      if (!ids.has(state.selectedStreamId)) {
         state.selectedStreamId = state.streams[0].id;
-        state.crossSelectedIds = state.streams.map((s) => s.id);
-        state.dataSourceLabel = sourceLabel;
-        savePersistedState();
-        renderAll();
-        showToast(`${sourceLabel}を読み込みました（${incoming.streams.length}配信）`);
-        return;
       }
-
-      // Safe diff-merge preserving local manual edits and user prefs
-      const existingRoleIds = new Set(state.roles.map((r) => r.id));
-      incoming.roles.forEach((r) => {
-        if (!existingRoleIds.has(r.id)) state.roles.push(r);
-      });
-
-      const existingEventIds = new Set(state.events.map((e) => e.id));
-      incoming.events.forEach((e) => {
-        if (!existingEventIds.has(e.id)) state.events.push(e);
-      });
-
-      let addedStreams = 0;
-      let addedTopics = 0;
-      incoming.streams.forEach((incS) => {
-        const existing = state.streams.find((s) => s.id === incS.id);
-        if (!existing) {
-          state.streams.unshift(incS);
-          if (!state.crossSelectedIds.includes(incS.id)) state.crossSelectedIds.push(incS.id);
-          addedStreams++;
-          addedTopics += (incS.topics || []).length;
-        } else {
-          if (incS.is_oshi && !existing.is_oshi) existing.is_oshi = true;
-          const existingTopicIds = new Set((existing.topics || []).map((t) => t.id));
-          (incS.topics || []).forEach((t) => {
-            if (!existingTopicIds.has(t.id)) {
-              existing.topics.push(t);
-              addedTopics++;
-            }
-          });
-        }
-      });
+      if (wasSampleOnly || !Array.isArray(state.crossSelectedIds)) {
+        state.crossSelectedIds = state.streams.map((s) => s.id);
+      } else {
+        // Keep the viewer's cross-timeline selection, drop vanished ids, include new streams.
+        const kept = state.crossSelectedIds.filter((id) => ids.has(id));
+        state.streams.forEach((s) => {
+          if (!previousIds.has(s.id) && !kept.includes(s.id)) kept.push(s.id);
+        });
+        state.crossSelectedIds = kept;
+      }
+      if (state.player && state.player.streamId && !ids.has(state.player.streamId)) {
+        state.player.open = false;
+        state.player.streamId = null;
+      }
+      const days = new Set(state.streams.map((s) => s.day));
+      if (state.dayFilter !== "all" && !days.has(state.dayFilter)) state.dayFilter = "all";
+      const roleIds = new Set(state.roles.map((r) => r.id));
+      if (state.roleFilter !== "all" && !roleIds.has(state.roleFilter)) state.roleFilter = "all";
 
       state.dataSourceLabel = sourceLabel;
+      state.canonicalGeneratedAt = raw.generated_at || "";
       savePersistedState();
       renderAll();
-      if (addedStreams > 0 || addedTopics > 0) {
-        showToast(`${sourceLabel}を自動反映（+${addedStreams}配信 / +${addedTopics}シーン）`);
-      }
+      const topicCount = state.streams.reduce((acc, s) => acc + (s.topics || []).length, 0);
+      showToast(`${sourceLabel}: 正本を反映（${state.streams.length}配信 / ${topicCount}シーン）`);
+      return true;
     }
 
     async function autoLoadExternalData() {
@@ -3711,15 +3705,14 @@
           const res = await fetch("./data/summary.json", { cache: "no-store" });
           if (res.ok) {
             const raw = await res.json();
-            mergeExternalPayload(raw, "自動同期 (data/summary.json)");
-            return;
+            if (applyCanonicalPayload(raw, "自動同期 (data/summary.json)")) return;
           }
         } catch (e) {
           // Fall through to window.SUMMARY_DATA if fetch is unavailable
         }
       }
       if (typeof window.SUMMARY_DATA !== "undefined" && window.SUMMARY_DATA) {
-        mergeExternalPayload(window.SUMMARY_DATA, "ローカル自動読込 (summary_data.js)");
+        applyCanonicalPayload(window.SUMMARY_DATA, "ローカル自動読込 (summary_data.js)");
       }
     }
 

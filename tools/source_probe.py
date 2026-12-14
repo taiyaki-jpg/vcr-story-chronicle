@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+"""Source probe for daily verification (candidate data only).
+
+Everything this tool writes goes to ``work/`` (gitignored).  It never touches
+``data/summary.json``; adopting a scene into the canonical dataset still
+requires reading the time window yourself and recording it in the evidence
+ledger described in automation/DAILY_TASK.md.
+
+Subcommands
+-----------
+meta URL                     Archive id, channel, title, start, duration, chapters, caption langs.
+captions URL                 Download Japanese captions (YouTube json3) to work/.
+window FILE START END        Print timed caption/transcript lines in [START, END] seconds.
+                             START/END accept seconds or H:MM:SS. --grep REGEX filters lines.
+transcribe URL START END     Download only that audio window (needs ffmpeg) and run local ASR
+                             (faster-whisper) -> work/<id>_<start>_<end>.transcript.json with
+                             timestamps in archive seconds.  Use for Twitch VODs, which have no
+                             captions.  Keep windows short (<= 15 min) on CPU.
+chatstart URL                Estimate the YouTube archive's zero time from live-chat replay
+                             (timestampUsec - videoOffsetTimeMsec), reading only the first part.
+
+No cookies, logins, or access-control workarounds are used.  If a source refuses
+anonymous access, report it as unavailable instead of working around it.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+import statistics
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+JST = timezone(timedelta(hours=9))
+ROOT = Path(__file__).resolve().parents[1]
+WORK = ROOT / "work"
+
+
+def ytdlp() -> list[str]:
+    exe = shutil.which("yt-dlp")
+    base = [exe] if exe else [sys.executable, "-m", "yt_dlp"]
+    if shutil.which("node") and not shutil.which("deno"):
+        base += ["--js-runtimes", "node"]
+    return base
+
+
+def to_seconds(value: str) -> int:
+    if re.fullmatch(r"\d+", value):
+        return int(value)
+    parts = [int(p) for p in value.split(":")]
+    while len(parts) < 3:
+        parts.insert(0, 0)
+    h, m, s = parts
+    return h * 3600 + m * 60 + s
+
+
+def hms(seconds: float) -> str:
+    seconds = int(seconds)
+    h, rem = divmod(seconds, 3600)
+    m, s = divmod(rem, 60)
+    return f"{h:02d}:{m:02d}:{s:02d}"
+
+
+def video_id(url: str) -> str:
+    m = re.search(r"twitch\.tv/videos/(\d+)", url)
+    if m:
+        return f"tw_{m.group(1)}"
+    m = re.search(r"(?:v=|youtu\.be/|/live/)([\w-]{11})", url)
+    if m:
+        return f"yt_{m.group(1)}"
+    raise SystemExit(f"cannot identify archive id from {url}")
+
+
+def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
+    return subprocess.run(cmd, capture_output=True, text=True, **kw)
+
+
+def fetch_info(url: str) -> dict:
+    WORK.mkdir(exist_ok=True)
+    res = run(ytdlp() + ["--skip-download", "--dump-single-json", "--no-warnings", url], timeout=180)
+    if res.returncode != 0:
+        raise SystemExit(f"yt-dlp failed (source unavailable anonymously?):\n{res.stderr.strip()[-1500:]}")
+    info = json.loads(res.stdout)
+    vid = video_id(url)
+    slim = {k: info.get(k) for k in (
+        "id", "title", "channel", "channel_id", "channel_url", "uploader", "uploader_id",
+        "duration", "release_timestamp", "timestamp", "live_status", "was_live", "webpage_url",
+        "chapters")}
+    slim["caption_langs"] = sorted((info.get("subtitles") or {}).keys())
+    slim["auto_caption_ja"] = any(k.startswith("ja") for k in (info.get("automatic_captions") or {}))
+    slim["heatmap_points"] = len(info.get("heatmap") or [])
+    (WORK / f"{vid}.meta.json").write_text(json.dumps(slim, ensure_ascii=False, indent=2), encoding="utf-8")
+    return slim
+
+
+def cmd_meta(args: argparse.Namespace) -> int:
+    info = fetch_info(args.url)
+    start_ts = info.get("release_timestamp") or (info.get("timestamp") if "twitch" in args.url else None)
+    start = datetime.fromtimestamp(start_ts, JST).isoformat() if start_ts else None
+    print(f"id={info['id']} channel={info.get('channel') or info.get('uploader')} live_status={info.get('live_status')}")
+    print(f"title={info.get('title')}")
+    print(f"duration={hms(info['duration']) if info.get('duration') else None} ({info.get('duration')}s)")
+    print(f"start={start or 'UNKNOWN (YouTube: try `chatstart`; never guess a round time)'}")
+    print(f"chapters={len(info.get('chapters') or [])} heatmap_points={info['heatmap_points']}")
+    print(f"captions={info['caption_langs']} auto_ja={info['auto_caption_ja']}")
+    return 0
+
+
+def cmd_captions(args: argparse.Namespace) -> int:
+    WORK.mkdir(exist_ok=True)
+    vid = video_id(args.url)
+    res = run(ytdlp() + ["--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", "ja,ja-orig",
+                         "--sub-format", "json3", "--no-warnings", "-o", str(WORK / f"{vid}.%(ext)s"), args.url],
+              timeout=300)
+    files = sorted(WORK.glob(f"{vid}.ja*.json3"))
+    if not files:
+        print(res.stderr.strip()[-1500:])
+        print("NO CAPTIONS: archive has no Japanese captions yet (or is a Twitch VOD). Use `transcribe`.")
+        return 1
+    for f in files:
+        print(f)
+    return 0
+
+
+def load_lines(path: Path) -> list[tuple[float, str]]:
+    text = path.read_text(encoding="utf-8")
+    if path.suffix == ".json3":
+        data = json.loads(text)
+        out = []
+        for ev in data.get("events", []):
+            segs = "".join(s.get("utf8", "") for s in ev.get("segs") or []).strip()
+            if segs:
+                out.append((ev.get("tStartMs", 0) / 1000, segs.replace("\n", " ")))
+        return out
+    if path.name.endswith(".transcript.json"):
+        data = json.loads(text)
+        return [(seg["start"], seg["text"]) for seg in data["segments"]]
+    if path.suffix == ".vtt":
+        out = []
+        for m in re.finditer(r"(\d+):(\d\d):(\d\d)\.\d+ --> [^\n]+\n(.+?)(?:\n\n|\Z)", text, re.S):
+            out.append((int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]), " ".join(m[4].split())))
+        return out
+    raise SystemExit(f"unsupported file: {path}")
+
+
+def cmd_window(args: argparse.Namespace) -> int:
+    start, end = to_seconds(args.start), to_seconds(args.end)
+    if end - start > 5400:
+        raise SystemExit("window longer than 1.5h; narrow it (DAILY_TASK.md section 3)")
+    pattern = re.compile(args.grep) if args.grep else None
+    for t, line in load_lines(Path(args.file)):
+        if start <= t <= end and (not pattern or pattern.search(line)):
+            print(f"{hms(t)} ({int(t)}s) {line}")
+    return 0
+
+
+def cmd_transcribe(args: argparse.Namespace) -> int:
+    if not shutil.which("ffmpeg"):
+        raise SystemExit("ffmpeg is required for --download-sections")
+    start, end = to_seconds(args.start), to_seconds(args.end)
+    if end <= start or end - start > 1800:
+        raise SystemExit("use a window of 1..1800 seconds")
+    WORK.mkdir(exist_ok=True)
+    vid = video_id(args.url)
+    audio = WORK / f"{vid}_{start}_{end}.m4a"
+    if not audio.exists():
+        fmt = "Audio_Only/audio_only/bestaudio/worst"
+        res = run(ytdlp() + ["-f", fmt, "--download-sections", f"*{start}-{end}", "--no-warnings",
+                             "-o", str(audio), args.url], timeout=900)
+        if res.returncode != 0 or not audio.exists():
+            print(res.stderr.strip()[-1500:])
+            return 1
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        raise SystemExit("pip install faster-whisper (see .agents/environment.json)")
+    import numpy as np
+
+    # Decode with the ffmpeg CLI (PyAV builds vary and can break faster-whisper's decoder).
+    pcm = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(audio), "-f", "s16le",
+                          "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    samples = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    segments, _ = model.transcribe(samples, language="ja", vad_filter=True, beam_size=1)
+    rows = [{"start": round(start + s.start, 1), "end": round(start + s.end, 1), "text": s.text.strip()}
+            for s in segments]
+    out = WORK / f"{vid}_{start}_{end}.transcript.json"
+    out.write_text(json.dumps({"source": args.url, "window": [start, end], "model": args.model,
+                               "segments": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    for r in rows:
+        print(f"{hms(r['start'])} ({int(r['start'])}s) {r['text']}")
+    print(f"-> {out}")
+    return 0
+
+
+def cmd_chatstart(args: argparse.Namespace) -> int:
+    WORK.mkdir(exist_ok=True)
+    vid = video_id(args.url)
+    target = WORK / f"{vid}.live_chat.json"
+    proc = subprocess.Popen(ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat",
+                                       "--no-warnings", "-o", str(WORK / f"{vid}.%(ext)s"), args.url],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        proc.wait(timeout=args.seconds)
+    except subprocess.TimeoutExpired:
+        proc.terminate()
+        proc.wait()
+    files = [p for p in (target, Path(str(target) + ".part")) if p.exists()]
+    if not files:
+        print("no live chat replay available")
+        return 1
+    starts = []
+    with files[0].open(encoding="utf-8", errors="ignore") as fh:
+        for line in fh:
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            action = row.get("replayChatItemAction", {})
+            off = int(action.get("videoOffsetTimeMsec", -1))
+            if off <= 60_000:  # skip waiting-room chat at offset 0
+                continue
+            for a in action.get("actions", []):
+                for item in a.get("addChatItemAction", {}).get("item", {}).values():
+                    if item.get("timestampUsec"):
+                        starts.append(int(item["timestampUsec"]) / 1e6 - off / 1000)
+            if len(starts) >= 3000:
+                break
+    for p in files:
+        p.unlink()
+    if not starts:
+        print("live chat replay had no usable messages")
+        return 1
+    est = min(starts) if args.min else statistics.median(starts)
+    print(f"archive_zero_estimate={datetime.fromtimestamp(est, JST).isoformat(timespec='seconds')} "
+          f"(n={len(starts)}, spread={max(starts) - min(starts):.1f}s; chat latency makes this a few s late)")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("meta"); p.add_argument("url"); p.set_defaults(fn=cmd_meta)
+    p = sub.add_parser("captions"); p.add_argument("url"); p.set_defaults(fn=cmd_captions)
+    p = sub.add_parser("window"); p.add_argument("file"); p.add_argument("start"); p.add_argument("end")
+    p.add_argument("--grep"); p.set_defaults(fn=cmd_window)
+    p = sub.add_parser("transcribe"); p.add_argument("url"); p.add_argument("start"); p.add_argument("end")
+    p.add_argument("--model", default="small"); p.set_defaults(fn=cmd_transcribe)
+    p = sub.add_parser("chatstart"); p.add_argument("url"); p.add_argument("--seconds", type=int, default=40)
+    p.add_argument("--min", action="store_true", help="use earliest estimate instead of median")
+    p.set_defaults(fn=cmd_chatstart)
+    args = ap.parse_args()
+    return args.fn(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
