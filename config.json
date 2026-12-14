@@ -1,0 +1,213 @@
+{
+  "event_name": "VCR STORY",
+  "server_start_date": "2026-12-13",
+  "day_cutoff_hour": 6,
+  "title_keywords": [
+    "VCR STORY",
+    "VCRSTORY",
+    "VCR GTA",
+    "VCRGTA"
+  ],
+  "latest_per_channel": 2,
+  "max_points_per_stream": 6,
+  "output_json": "data/summary.json",
+  "output_js": "data/summary_data.js",
+  "streamers": [
+    {
+      "name": "Kamito",
+      "aliases": [
+        "かみと",
+        "Kamito",
+        "カミト"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@-kamitochannel-2486/streams",
+      "role_id": "citizen",
+      "faction": "フリーター（タイムトラベラー）",
+      "character_name": "タイムトラベラー（室町時代）",
+      "is_oshi": true
+    },
+    {
+      "name": "叶",
+      "aliases": [
+        "叶",
+        "Kanae"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Kanae/streams",
+      "role_id": "citizen",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "橘ひなの",
+      "aliases": [
+        "橘ひなの",
+        "ひなの",
+        "ひなーの"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@hinanotachiba7/streams",
+      "role_id": "police",
+      "faction": "LSPD（警察）",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "小森めと",
+      "aliases": [
+        "小森めと",
+        "めと"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Met_Komori/streams",
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "英リサ",
+      "aliases": [
+        "英リサ",
+        "リサ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Lisa_Hanabusa/streams",
+      "role_id": "gang",
+      "faction": "ママ友ギャング（候補）",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "兎咲ミミ",
+      "aliases": [
+        "兎咲ミミ",
+        "ミミ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@mimi_tosaki/streams",
+      "role_id": "gang",
+      "faction": "ママ友ギャング（候補）",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "藍沢エマ",
+      "aliases": [
+        "藍沢エマ",
+        "エマ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@AizawaEma/streams",
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "一ノ瀬うるは",
+      "aliases": [
+        "一ノ瀬うるは",
+        "のせさん"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@uruhaichinose/streams",
+      "role_id": "citizen",
+      "faction": "タクシー",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "ローレン・イロアス",
+      "aliases": [
+        "ローレン",
+        "ローレン・イロアス"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@LaurenIroas/streams",
+      "role_id": "gang",
+      "faction": "ギャング候補",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "エクス・アルビオ",
+      "aliases": [
+        "エクス・アルビオ",
+        "エビオ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@ExAlbio/streams",
+      "role_id": "gang",
+      "faction": "ギャング候補",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "小柳ロウ",
+      "aliases": [
+        "小柳ロウ",
+        "ロウ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@KoyanagiRou/streams",
+      "role_id": "gang",
+      "faction": "ギャング候補",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "不破湊",
+      "aliases": [
+        "不破湊",
+        "ふわっち"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@FuwaMinato/streams",
+      "role_id": "citizen",
+      "faction": "飲食店/スーパー",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "ぺいんと",
+      "aliases": [
+        "ぺいんと"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@peinto/streams",
+      "role_id": "gang",
+      "faction": "ギャング候補",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "薬師寺メイ",
+      "aliases": [
+        "薬師寺メイ",
+        "グッドサイエンティスト"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@YakushijiMei/streams",
+      "role_id": "citizen",
+      "faction": "飲食店5・お寿司ケーキ屋",
+      "character_name": "グッドサイエンティスト",
+      "is_oshi": false
+    },
+    {
+      "name": "柊ツルギ",
+      "aliases": [
+        "柊ツルギ",
+        "ツルギ"
+      ],
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/hiiragitsurugi/videos?filter=archives",
+      "role_id": "other",
+      "faction": "市民/探索",
+      "character_name": "",
+      "is_oshi": false
+    }
+  ]
+}
