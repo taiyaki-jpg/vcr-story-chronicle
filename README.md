@@ -37,3 +37,9 @@ VCR STORY 参加配信者のアーカイブ見どころを、**職業・組織�
 4. 数分で `https://<ユーザー名>.github.io/<リポジトリ名>/` が公開されます。
    - GitHub Pages（HTTPS）上では **YouTubeエラー153が出ずにページ内埋め込み再生** が動作します。
    - 毎日 `data/summary.json` を更新してプッシュすれば、URLを開いた友達の画面へ最新データが自動反映され、**友達それぞれの推し★・視聴済みチェックは各自のブラウザに残ります**。
+
+## 4. 毎朝の自動更新
+
+正本は全Day累積の `data/summary.json` で、`data/summary_data.js` は `python3 tools/sync_summary_js.py` で生成します。無人実行の手順は `automation/DAILY_TASK.md`、初回確認は `automation/SETUP_TASK.md`、構造検証は `tools/validate_summary.py` です。
+
+`summarize_streams.py` / `run_update.bat` はメタデータ・チャプター・ヒートマップ由来の未検証候補を作る旧収集器です。照合済み日次データの正本を上書きする用途には使わないでください。

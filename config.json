@@ -25,7 +25,7 @@
       "role_id": "citizen",
       "faction": "フリーター（タイムトラベラー）",
       "character_name": "タイムトラベラー（室町時代）",
-      "is_oshi": true
+      "is_oshi": false
     },
     {
       "name": "叶",
