@@ -75,6 +75,8 @@
       <div class="min-w-0 flex items-center gap-1.5">
         <span class="font-bold text-sm sm:text-base tracking-tight text-slate-900 truncate">VCR STORY</span>
         <span class="hidden xl:inline-block text-[11px] font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-500">Chronicle</span>
+        <span id="lastUpdatedBadge" title="正本データの最終更新時刻 (JST)"
+          class="hidden 2xl:inline-block text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/80 whitespace-nowrap"></span>
       </div>
 
       <!-- Compact View Mode Toggle -->
@@ -105,6 +107,11 @@
 
     <!-- Muted Unified Header Actions -->
     <div class="flex items-center gap-1.5 shrink-0">
+      <button id="dailyBriefBtn" type="button" title="当日の主要事件・配信者別件数を一画面で確認"
+        class="inline-flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-200 bg-white text-slate-700 text-xs font-medium hover:bg-slate-100 transition">
+        <i data-lucide="newspaper" class="w-3.5 h-3.5 text-slate-500"></i>
+        <span class="hidden md:inline">朝のまとめ</span>
+      </button>
       <button id="spoilerToggleBtn" type="button" title="未視聴トピックの要約をぼかす（ネタバレ防止）"
         class="inline-flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-200 bg-white text-slate-700 text-xs font-medium hover:bg-slate-100 transition">
         <i data-lucide="eye-off" class="w-3.5 h-3.5 text-slate-500"></i>
@@ -481,6 +488,23 @@
         </button>
       </div>
       <p class="text-[11px] text-slate-500 leading-relaxed mt-3">※手動インポートはこの画面だけの一時的な取り込みです。HTTP(S)で次にページを開くと自動同期が公開中の正本 <code>data/summary.json</code>（ローカル直開きでは <code>data/summary_data.js</code>）で配信・事件・職業を置き換えます（推し★・ミュート・視聴済み・ブックマーク・メモ・ネタバレ設定は残ります）。</p>
+    </div>
+  </div>
+
+  <!-- Daily Brief Modal -->
+  <div id="dailyBriefModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] shadow-xl border border-slate-200 flex flex-col overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h3 class="text-sm font-semibold text-slate-900">朝のまとめ（Dayダイジェスト）</h3>
+          <p id="dailyBriefMeta" class="text-[11px] text-slate-500 mt-0.5"></p>
+        </div>
+        <button id="closeDailyBriefBtn" type="button" aria-label="閉じる"
+          class="w-7 h-7 rounded-lg inline-flex items-center justify-center text-slate-500 hover:bg-slate-100 shrink-0">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="dailyBriefBody" class="p-5 overflow-y-auto space-y-4 text-xs text-slate-700"></div>
     </div>
   </div>
 
@@ -1284,6 +1308,23 @@
           ? "inline-flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-indigo-600 bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition"
           : "inline-flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-200 bg-white text-slate-700 text-xs font-medium hover:bg-slate-100 transition";
       }
+      const updBadge = document.getElementById("lastUpdatedBadge");
+      if (updBadge) {
+        const label = formatGeneratedAtJst(state.canonicalGeneratedAt);
+        updBadge.textContent = label ? `更新 ${label}` : "";
+      }
+    }
+
+    function formatGeneratedAtJst(isoStr) {
+      if (!isoStr) return "";
+      const ms = Date.parse(isoStr);
+      if (!Number.isFinite(ms)) return "";
+      const jst = new Date(ms + 9 * 3600 * 1000);
+      const mm = String(jst.getUTCMonth() + 1).padStart(2, "0");
+      const dd = String(jst.getUTCDate()).padStart(2, "0");
+      const hh = String(jst.getUTCHours()).padStart(2, "0");
+      const mi = String(jst.getUTCMinutes()).padStart(2, "0");
+      return `${mm}/${dd} ${hh}:${mi} JST`;
     }
 
     function renderFilterBars() {
@@ -3130,6 +3171,98 @@
       modal.classList.remove("flex");
     }
 
+    function openDailyBriefModal(targetDay = null) {
+      const days = Array.from(new Set(state.streams.map((s) => Number(s.day || 1)))).sort((a, b) => a - b);
+      const activeDay = targetDay != null
+        ? Number(targetDay)
+        : (typeof state.dayFilter === "number" && days.includes(state.dayFilter)
+          ? state.dayFilter
+          : (days[days.length - 1] || 1));
+
+      const dayStreams = state.streams.filter((s) => Number(s.day || 1) === activeDay);
+      const dayEvents = state.events
+        .filter((e) => Number(e.day || 1) === activeDay)
+        .sort((a, b) => (b.heat || 0) - (a.heat || 0));
+      const topicCount = dayStreams.reduce((acc, s) => acc + (s.topics || []).length, 0);
+      const upd = formatGeneratedAtJst(state.canonicalGeneratedAt);
+
+      const metaEl = document.getElementById("dailyBriefMeta");
+      if (metaEl) {
+        metaEl.textContent = `Day ${activeDay} — ${dayStreams.length}配信 / ${topicCount}シーン / ${dayEvents.length}事件` +
+          (upd ? ` ・ 最終更新 ${upd}` : "");
+      }
+
+      const bodyEl = document.getElementById("dailyBriefBody");
+      if (bodyEl) {
+        const dayTabs = days.map((d) => `
+          <button type="button" data-brief-day="${d}"
+            class="px-2.5 py-1 rounded-full text-[11px] font-medium border transition ${
+              d === activeDay
+                ? "bg-slate-900 text-white border-slate-900"
+                : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
+            }">Day ${d}</button>
+        `).join("");
+
+        const eventsHtml = dayEvents.length
+          ? dayEvents.map((ev) => `
+              <div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="font-semibold text-slate-900">${escapeHtml(ev.title)}</span>
+                  <span class="text-[11px] text-slate-500 whitespace-nowrap">${escapeHtml(ev.time_range || "")}</span>
+                </div>
+                <p class="text-[11px] text-slate-600 leading-relaxed">${escapeHtml(ev.summary || "")}</p>
+              </div>
+            `).join("")
+          : `<p class="text-slate-400">このDayのマルチPOV事件はまだ登録されていません。</p>`;
+
+        const sortedStreams = [...dayStreams].sort((a, b) => (b.topics || []).length - (a.topics || []).length);
+        const streamsHtml = sortedStreams.map((s) => `
+          <button type="button" data-brief-stream="${escapeHtml(s.id)}"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-[11px] text-slate-700 transition">
+            <span class="font-medium">${escapeHtml(s.channel || s.title)}</span>
+            <span class="px-1.5 py-0.2 rounded bg-slate-100 text-slate-500 font-semibold">${(s.topics || []).length}</span>
+          </button>
+        `).join("");
+
+        bodyEl.innerHTML = `
+          <div class="flex flex-wrap items-center gap-1.5">${dayTabs}</div>
+          <div>
+            <h4 class="text-xs font-semibold text-slate-900 mb-2">主要事件ダイジェスト（${dayEvents.length}件）</h4>
+            <div class="space-y-2">${eventsHtml}</div>
+          </div>
+          <div>
+            <h4 class="text-xs font-semibold text-slate-900 mb-2">配信者別シーン数（クリックで視点へ移動）</h4>
+            <div class="flex flex-wrap gap-1.5">${streamsHtml}</div>
+          </div>
+        `;
+
+        bodyEl.querySelectorAll("[data-brief-day]").forEach((btn) => {
+          btn.addEventListener("click", () => openDailyBriefModal(Number(btn.getAttribute("data-brief-day"))));
+        });
+        bodyEl.querySelectorAll("[data-brief-stream]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const sid = btn.getAttribute("data-brief-stream");
+            state.selectedStreamId = sid;
+            state.viewMode = "single";
+            closeDailyBriefModal();
+            savePersistedState();
+            renderAll();
+          });
+        });
+      }
+
+      const modal = document.getElementById("dailyBriefModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeDailyBriefModal() {
+      const modal = document.getElementById("dailyBriefModal");
+      if (!modal) return;
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
     function normalizeImportedPayload(raw) {
       const rawRoles = (raw && !Array.isArray(raw) && Array.isArray(raw.roles)) ? raw.roles : [];
       const rawEvents = (raw && !Array.isArray(raw) && Array.isArray(raw.events)) ? raw.events : [];
@@ -3431,6 +3564,16 @@
       document.getElementById("importModeModal").addEventListener("click", (e) => {
         if (e.target.id === "importModeModal") closeImportModeModal();
       });
+      const briefBtn = document.getElementById("dailyBriefBtn");
+      if (briefBtn) briefBtn.addEventListener("click", () => openDailyBriefModal());
+      const closeBriefBtn = document.getElementById("closeDailyBriefBtn");
+      if (closeBriefBtn) closeBriefBtn.addEventListener("click", closeDailyBriefModal);
+      const briefModal = document.getElementById("dailyBriefModal");
+      if (briefModal) {
+        briefModal.addEventListener("click", (e) => {
+          if (e.target.id === "dailyBriefModal") closeDailyBriefModal();
+        });
+      }
       document.getElementById("importMergeBtn").addEventListener("click", () => applyImport("merge"));
       document.getElementById("importOverwriteBtn").addEventListener("click", () => applyImport("overwrite"));
 
@@ -3636,6 +3779,7 @@
           closeStreamModal();
           closeRoleManagerModal();
           closeImportModeModal();
+          closeDailyBriefModal();
           closeConfirmModal();
           setMobileSidebar(false);
         }

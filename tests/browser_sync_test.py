@@ -229,6 +229,17 @@ def main() -> int:
                 "() => [state.streams.length, state.streams.reduce((a, s) => a + s.topics.length, 0), state.events.length]")
             exp = [len(old["streams"]), sum(len(s["topics"]) for s in old["streams"]), len(old["events"])]
             check(counts == exp, f"repo: real data/summary.json loads {counts} == {exp}")
+            upd_text = page.locator("#lastUpdatedBadge").text_content() or ""
+            check("更新 " in upd_text and "JST" in upd_text, f"repo: lastUpdatedBadge formatted ({upd_text})")
+            page.locator("#dailyBriefBtn").click()
+            page.wait_for_timeout(200)
+            brief_open = page.evaluate("() => !document.getElementById('dailyBriefModal').classList.contains('hidden')")
+            brief_meta = page.locator("#dailyBriefMeta").text_content() or ""
+            check(brief_open and "Day 1" in brief_meta and "19配信" in brief_meta,
+                  f"repo: dailyBriefModal opens with Day 1 summary ({brief_meta})")
+            page.locator("#closeDailyBriefBtn").click()
+            brief_closed = page.evaluate("() => document.getElementById('dailyBriefModal').classList.contains('hidden')")
+            check(brief_closed, "repo: dailyBriefModal closes cleanly")
             ctx.close()
         finally:
             httpd.shutdown()
