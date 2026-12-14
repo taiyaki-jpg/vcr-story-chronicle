@@ -1,0 +1,53 @@
+name: Validate Chronicle Data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Syntax check Python tools
+        run: |
+          python3 -m py_compile \
+            tools/sync_summary_js.py \
+            tools/validate_summary.py \
+            tools/source_probe.py \
+            summarize_streams.py
+
+      - name: Validate config.json (shared is_oshi=false)
+        run: |
+          python3 - <<'EOF'
+          import json
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          streamers = cfg.get("streamers") or []
+          assert streamers, "config.json has no streamers"
+          bad = [s.get("name") for s in streamers if s.get("is_oshi") is not False]
+          assert not bad, f"is_oshi must be false in shared config.json: {bad}"
+          urls = [s.get("url") for s in streamers]
+          assert len(urls) == len(set(urls)), "duplicate streamer URLs in config.json"
+          print(f"config.json OK ({len(streamers)} streamers)")
+          EOF
+
+      - name: Verify legacy collector canonical overwrite guard
+        run: |
+          set +e
+          python3 summarize_streams.py --out-json data/summary.json
+          rc=$?
+          set -e
+          if [ "$rc" -ne 2 ]; then
+            echo "Expected guard exit code 2, got $rc"
+            exit 1
+          fi
+          echo "Legacy collector guard OK (rc=2)"
+
+      - name: Validate canonical summary.json and summary_data.js
+        run: python3 tools/validate_summary.py

@@ -20,6 +20,8 @@ chatstart URL                Estimate the YouTube archive's zero time from live-
                              (timestampUsec - videoOffsetTimeMsec), reading only the first part.
 chatpeaks URL                Download YouTube live-chat replay to work/ and extract top activity /
                              laugh peaks as candidate timestamps (never writes to data/).
+scan                         Scan all channels in config.json (flat-playlist) for recent candidate
+                             VCR STORY archives and save the list to work/scan_*.json.
 
 No cookies, logins, or access-control workarounds are used.  If a source refuses
 anonymous access, report it as unavailable instead of working around it.
@@ -392,6 +394,116 @@ def cmd_chatpeaks(args: argparse.Namespace) -> int:
     return 0
 
 
+def _scan_one_streamer(s_cfg: dict, latest: int, keywords: list[str], include_all: bool) -> dict:
+    name = s_cfg.get("name", "")
+    url = (s_cfg.get("url") or "").strip()
+    platform = s_cfg.get("platform") or ("twitch" if "twitch.tv" in url else "youtube")
+    if not url:
+        return {"name": name, "platform": platform, "ok": False, "error": "empty url", "items": []}
+    cmd = ytdlp() + ["--flat-playlist", "--dump-json", "--no-warnings", "--playlist-end", str(latest), url]
+    try:
+        res = run(cmd, timeout=60)
+    except subprocess.TimeoutExpired:
+        return {"name": name, "platform": platform, "ok": False, "error": "timeout", "items": []}
+    if res.returncode != 0 and not res.stdout.strip():
+        err = (res.stderr.strip().splitlines() or ["yt-dlp failed"])[-1]
+        return {"name": name, "platform": platform, "ok": False, "error": err[:160], "items": []}
+    kw_lower = [k.lower() for k in keywords]
+    items = []
+    for line in res.stdout.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            ent = json.loads(line)
+        except ValueError:
+            continue
+        title = ent.get("title") or ""
+        matched = (not kw_lower) or any(k in title.lower() for k in kw_lower)
+        if not include_all and not matched:
+            continue
+        vid = str(ent.get("id") or "")
+        v_url = ent.get("webpage_url") or ent.get("url") or ""
+        if not v_url.startswith("http") and vid:
+            if platform == "twitch":
+                v_url = f"https://www.twitch.tv/videos/{vid.lstrip('v')}"
+            else:
+                v_url = f"https://www.youtube.com/watch?v={vid}"
+        dur = ent.get("duration")
+        items.append({
+            "name": name,
+            "platform": platform,
+            "role_id": s_cfg.get("role_id", "other"),
+            "id": vid,
+            "title": title,
+            "url": v_url,
+            "duration": hms(dur) if isinstance(dur, (int, float)) and dur > 0 else "",
+            "duration_sec": int(dur) if isinstance(dur, (int, float)) else None,
+            "live_status": ent.get("live_status") or "",
+            "matched": matched,
+        })
+    return {"name": name, "platform": platform, "ok": True, "error": "", "items": items}
+
+
+def cmd_scan(args: argparse.Namespace) -> int:
+    import concurrent.futures
+
+    WORK.mkdir(exist_ok=True)
+    cfg_path = Path(args.config)
+    if not cfg_path.is_absolute():
+        cfg_path = ROOT / cfg_path
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    keywords = cfg.get("title_keywords") or ["VCR STORY", "VCRSTORY", "VCR GTA", "VCRGTA"]
+    streamers = cfg.get("streamers") or []
+    if args.only:
+        needle = args.only.lower()
+        streamers = [
+            s for s in streamers
+            if needle in str(s.get("name", "")).lower()
+            or any(needle in str(a).lower() for a in (s.get("aliases") or []))
+        ]
+    if not streamers:
+        print("no matching streamers in config")
+        return 1
+
+    results = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futs = [pool.submit(_scan_one_streamer, s, args.latest, keywords, args.all) for s in streamers]
+        for fut in futs:
+            results.append(fut.result())
+
+    ok_count = sum(1 for r in results if r["ok"])
+    candidates = [it for r in results for it in r["items"]]
+    errors = [r for r in results if not r["ok"]]
+
+    stamp = datetime.now(JST).strftime("%Y%m%d_%H%M%S")
+    out = WORK / f"scan_{stamp}.json"
+    out.write_text(
+        json.dumps(
+            {
+                "scanned_at": datetime.now(JST).isoformat(timespec="seconds"),
+                "config": str(cfg_path.name),
+                "streamers_checked": len(streamers),
+                "streamers_ok": ok_count,
+                "errors": [{"name": e["name"], "error": e["error"]} for e in errors],
+                "candidates": candidates,
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+    print(f"checked={len(streamers)} ok={ok_count} errors={len(errors)} candidates={len(candidates)}")
+    for it in candidates:
+        mark = "*" if it["matched"] else " "
+        print(f"  [{mark}] {it['name']} ({it['platform']}/{it['role_id']}) {it['duration'] or '--:--:--'} | {it['title'][:56]} | {it['url']}")
+    for e in errors:
+        print(f"  [ERR] {e['name']}: {e['error']}")
+    print(f"-> {out}")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -410,6 +522,13 @@ def main() -> int:
     p.add_argument("--min-gap", type=int, default=180, help="minimum seconds between peaks (default: 180)")
     p.add_argument("--timeout", type=int, default=600, help="download timeout seconds (default: 600)")
     p.set_defaults(fn=cmd_chatpeaks)
+    p = sub.add_parser("scan", help="Scan config.json channels for candidate VCR STORY archives")
+    p.add_argument("--config", default="config.json")
+    p.add_argument("--latest", type=int, default=3, help="recent items per channel (default: 3)")
+    p.add_argument("--workers", type=int, default=4, help="parallel workers (default: 4)")
+    p.add_argument("--only", help="filter to streamers matching this substring")
+    p.add_argument("--all", action="store_true", help="include videos not matching title_keywords")
+    p.set_defaults(fn=cmd_scan)
     args = ap.parse_args()
     return args.fn(args)
 
