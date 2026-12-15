@@ -224,6 +224,13 @@ def main() -> int:
             if seconds and seconds % 1800 == 0:
                 warnings.append(f"{tid}: suspiciously round timestamp {hms(seconds)}; confirm it was directly verified")
 
+    day_topic_seconds: dict[str, int] = {}
+    for stream in streams:
+        if args.day is not None and stream.get("day") == args.day:
+            for topic in stream.get("topics") or []:
+                if topic.get("id") and isinstance(topic.get("seconds"), int):
+                    day_topic_seconds[topic["id"]] = topic["seconds"]
+
     if args.evidence:
         if args.day is None:
             err("--evidence requires --day")
@@ -240,13 +247,45 @@ def main() -> int:
                     warnings.append(f"evidence has {len(extra)} ids not in Day {args.day} JSON")
                 for tid in day_topic_ids & set(by_id):
                     row = by_id[tid]
-                    if row.get("verification") not in {"own_transcript", "own_captions", "verified_offset"}:
+                    ver = row.get("verification")
+                    if ver not in {"own_transcript", "own_captions", "verified_offset"}:
                         err(f"{tid}: evidence verification must be own_transcript, own_captions, or verified_offset")
                     checked = row.get("checked_seconds")
-                    if not (isinstance(checked, list) and len(checked) == 2 and all(isinstance(x, int) for x in checked)):
-                        err(f"{tid}: evidence checked_seconds must be [start, end]")
+                    if not (
+                        isinstance(checked, list)
+                        and len(checked) == 2
+                        and all(isinstance(x, int) and not isinstance(x, bool) for x in checked)
+                        and 0 <= checked[0] < checked[1]
+                    ):
+                        err(f"{tid}: evidence checked_seconds must be [start, end] with 0 <= start < end")
+                    else:
+                        span = checked[1] - checked[0]
+                        t_sec = day_topic_seconds.get(tid)
+                        if ver in {"own_captions", "own_transcript"} and t_sec is not None:
+                            if not (checked[0] <= t_sec <= checked[1]):
+                                err(f"{tid}: topic seconds {t_sec}s is outside checked_seconds {checked}")
+                        if ver == "own_captions" and span < 120:
+                            warnings.append(
+                                f"{tid}: checked_seconds span is only {span}s (<120s); widen pre/post context to verify speaker attribution"
+                            )
+                        elif ver == "own_transcript" and span < 60:
+                            warnings.append(
+                                f"{tid}: checked_seconds span is only {span}s (<60s); confirm speaker attribution & outcome"
+                            )
+                    if ver == "verified_offset":
+                        anchors = row.get("offset_anchors")
+                        if not isinstance(anchors, list) or len(anchors) < 3:
+                            err(f"{tid}: verified_offset requires offset_anchors with >= 3 anchors")
                     if not row.get("sources"):
                         err(f"{tid}: evidence sources are required")
+                    if not str(row.get("note") or "").strip():
+                        err(f"{tid}: evidence note is required")
+                    if args.day >= 2:
+                        sc = str(row.get("speaker_check") or "").strip()
+                        if len(sc) < 12:
+                            err(
+                                f"{tid}: evidence speaker_check (>=12 chars) is required for Day 2+ to document POV speaker attribution"
+                            )
             except Exception as exc:
                 err(f"cannot validate evidence: {exc}")
 

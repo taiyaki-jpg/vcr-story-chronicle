@@ -155,6 +155,10 @@ def cmd_window(args: argparse.Namespace) -> int:
     start, end = to_seconds(args.start), to_seconds(args.end)
     if end - start > 5400:
         raise SystemExit("window longer than 1.5h; narrow it (DAILY_TASK.md section 3)")
+    print(
+        "# NOTE: captions/ASR are NOT speaker-diarized; verify POV speaker attribution and pre/post outcome (DAILY_TASK.md §3)",
+        file=sys.stderr,
+    )
     pattern = re.compile(args.grep) if args.grep else None
     for t, line in load_lines(Path(args.file)):
         if start <= t <= end and (not pattern or pattern.search(line)):
