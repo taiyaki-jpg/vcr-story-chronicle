@@ -1,0 +1,2109 @@
+{
+  "day": 2,
+  "window_jst": [
+    "2026-12-14T06:00:00+09:00",
+    "2026-12-15T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        100,
+        195
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でログイン直後の出血ダウンと蘇生要請を確認"
+    },
+    {
+      "topic_id": "kamito_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        695,
+        795
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でプール清掃車コンビニ強盗と神楽めあとの応酬を確認"
+    },
+    {
+      "topic_id": "kamito_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1200,
+        1320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で高級住宅街ホームコースでの神楽めあ振り切りを確認"
+    },
+    {
+      "topic_id": "kamito_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1870,
+        1945
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で電話煽り発言・相手の反応・直後の一ノ瀬会話を確認"
+    },
+    {
+      "topic_id": "kamito_d2_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3775,
+        3895
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で地下炭鉱への案内・作業服着替え・パーティー開始を確認"
+    },
+    {
+      "topic_id": "kamito_d2_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4860,
+        4965
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で渋谷ハルの合流と19時半からの配信外炭鉱発言を確認"
+    },
+    {
+      "topic_id": "kamito_d2_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5745,
+        5835
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で炭鉱完了・120万獲得・インゴットの薬練り説明を確認"
+    },
+    {
+      "topic_id": "kamito_d2_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7735,
+        7855
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でかんせるからの武者カフェ甲冑許諾電話を確認"
+    },
+    {
+      "topic_id": "kamito_d2_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8095,
+        8185
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で8105売人での3人一斉売却と1000万超の換金を確認"
+    },
+    {
+      "topic_id": "kamito_d2_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9115,
+        9240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でラッキーコンパス対象外表示と一般入場への切替を確認"
+    },
+    {
+      "topic_id": "kamito_d2_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9895,
+        10035
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で甲冑での一般入場待機と抽選番号呼び出しを確認"
+    },
+    {
+      "topic_id": "kamito_d2_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11170,
+        11310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で7揃いビッグボーナスとチャンスゾーン連発の反応を確認"
+    },
+    {
+      "topic_id": "kamito_d2_13",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14245,
+        14435
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でパチンコ釘へのボヤキと薬師寺メイ着信スルーを確認"
+    },
+    {
+      "topic_id": "kamito_d2_14",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14755,
+        14990
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で寿司ケーキ屋来店・武者カフェ誤解・残り体力25%を確認"
+    },
+    {
+      "topic_id": "kamito_d2_15",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15650,
+        15810
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で4000万ガチャ消費とイブラヒム・叶とのバーディ導入を確認"
+    },
+    {
+      "topic_id": "kamito_d2_16",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16960,
+        17105
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でシヴァちゃんねるLv8確認と無限スケール宣言を確認"
+    },
+    {
+      "topic_id": "kamito_d2_17",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18920,
+        19120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕でデューク・橘ひなのへの検挙率電話調査を確認"
+    },
+    {
+      "topic_id": "kamito_d2_18",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19835,
+        20055
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で神成きゅぴによる蘇生とダイエット・体型トークを確認"
+    },
+    {
+      "topic_id": "kamito_d2_19",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21160,
+        21430
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で神楽めあらの報復荷物検査と白市民抗弁を確認"
+    },
+    {
+      "topic_id": "kamito_d2_20",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22680,
+        22980
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qZ6XREQnds4"
+      ],
+      "note": "本人自動字幕で電柱詰み・デューク緊急要請・死亡察知と自力解決を確認"
+    },
+    {
+      "topic_id": "tsurugi_d2_01",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        2220,
+        2340
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412"
+      ],
+      "note": "本人Twitch音声ASR（2220..2340s）で手錠バグ弁明・16時ファーム追及を直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d2_02",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        5220,
+        5350
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（5220..5350s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_03",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        5580,
+        5710
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（5580..5710s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_04",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        3550,
+        3620
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412"
+      ],
+      "note": "本人Twitch音声ASR（3550..3620s）でドリル6本目初貫通と努力型トークを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d2_05",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        6840,
+        7115
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（6840..7115s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_06",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        7380,
+        7500
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（7380..7500s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_07",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        9880,
+        10010
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（9880..10010s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_08",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        14350,
+        14460
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（14350..14460s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_09",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        12840,
+        12960
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412"
+      ],
+      "note": "本人Twitch音声ASR（12840..12960s）で逃走中の叫びとテクニカルチャンプ発言を直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d2_10",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        16560,
+        16700
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（16560..16700s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_11",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        19260,
+        19400
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（19260..19400s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_12",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        21240,
+        21380
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（21240..21380s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_13",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        24100,
+        24220
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（24100..24220s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_14",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        24840,
+        25100
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（24840..25100s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_15",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        26280,
+        26415
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412",
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "同席ローレン字幕（26280..26415s）＋9点検証オフセット(-2737s)で確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 2234,
+          "yt_seconds": 4972,
+          "offset": -2738,
+          "cue": "「何をしてた？」（16時合流・手錠バグ説明）"
+        },
+        {
+          "tw_seconds": 2284,
+          "yt_seconds": 5021,
+          "offset": -2737,
+          "cue": "「こっからマジで働かないとボドカさんぶち切れたから」"
+        },
+        {
+          "tw_seconds": 2303,
+          "yt_seconds": 5040,
+          "offset": -2737,
+          "cue": "ボドカ「全然いいんやけどさ、昨日約束した16時からファームする件」"
+        },
+        {
+          "tw_seconds": 12841,
+          "yt_seconds": 15578,
+          "offset": -2737,
+          "cue": "「いやこの車ヤバイもう限界だ」（レッツゲリ兄弟チェイス）"
+        },
+        {
+          "tw_seconds": 12860,
+          "yt_seconds": 15597,
+          "offset": -2737,
+          "cue": "「この車やばい、もう」（ひなの・なずな追走）"
+        },
+        {
+          "tw_seconds": 12873,
+          "yt_seconds": 15611,
+          "offset": -2738,
+          "cue": "「テクニカルチャンプ！テクニカルチャンプ！」"
+        },
+        {
+          "tw_seconds": 25001,
+          "yt_seconds": 27738,
+          "offset": -2737,
+          "cue": "「ラムチが、ラムチと一ノ瀬と一緒にやってて」（深夜薬練り場・叶同席）"
+        },
+        {
+          "tw_seconds": 25010,
+          "yt_seconds": 27747,
+          "offset": -2737,
+          "cue": "「あー確かにギャングとか分かんないもんね、枠とかがさ」"
+        },
+        {
+          "tw_seconds": 25041,
+          "yt_seconds": 27777,
+          "offset": -2736,
+          "cue": "「みんなまっすぐなんだ今回」（300個練り上げ完了）"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d2_16",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        25000,
+        25070
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2958438412"
+      ],
+      "note": "本人Twitch音声ASR（25000..25070s）で叶とのギャング抽選トーク・300個完了を直接確認"
+    },
+    {
+      "topic_id": "lauren_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30,
+        145
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で開幕モノマネと開始1分の青花採取を確認"
+    },
+    {
+      "topic_id": "lauren_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2940,
+        3060
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で所持品検査発覚とボドカへの責任転嫁発言を確認"
+    },
+    {
+      "topic_id": "lauren_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4950,
+        5075
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でツルギ・ボドカとの16時約束追及と合流を確認"
+    },
+    {
+      "topic_id": "lauren_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6275,
+        6400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でツルギへの努力型発言とドリル6本目突破を確認"
+    },
+    {
+      "topic_id": "lauren_d2_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6995,
+        7115
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で3200万換金・人質ルパン深読み逮捕・練習サーバー発言を確認"
+    },
+    {
+      "topic_id": "lauren_d2_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9880,
+        10010
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でツルギ列抜け告発と店員の割り込み対応を確認"
+    },
+    {
+      "topic_id": "lauren_d2_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14350,
+        14460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で8連チャン・ホッパーエラー・イブラヒム修理トークを確認"
+    },
+    {
+      "topic_id": "lauren_d2_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15540,
+        15680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でレッツゲリ兄弟・LoL用語チェイスを確認"
+    },
+    {
+      "topic_id": "lauren_d2_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16560,
+        16700
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でツルギ売却交渉とスーパー呼び出し裏切りを確認"
+    },
+    {
+      "topic_id": "lauren_d2_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21240,
+        21380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でローバQ後ろ投げツッコミと早口悪口詠唱を確認"
+    },
+    {
+      "topic_id": "lauren_d2_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24100,
+        24220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で悪口界隈Tier表とツルギ認定トークを確認"
+    },
+    {
+      "topic_id": "lauren_d2_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26280,
+        26415
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕でバニラ返り討ち・押収青花略奪報告と反応を確認"
+    },
+    {
+      "topic_id": "lauren_d2_13",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27700,
+        27820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h8DyHoR6vFc"
+      ],
+      "note": "本人自動字幕で叶との薬練り場合流・ギャング抽選談義を確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7200,
+        7310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕で一般入場列形成・1番祝福・接客トークを確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8150,
+        8265
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕でグランドオープン入場開始と満席ホール接客を確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10070,
+        10180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕で渋谷ハルのレバー強打通報と1000ゲームハマリを確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13180,
+        13305
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕でKamito・叶へのバーディ公式アカウント営業を確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14625,
+        14735
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕でホッパーエラー連発と筐体発砲客への出禁ツッコミを確認"
+    },
+    {
+      "topic_id": "ibrahim_d2_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17505,
+        17615
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DU3d3Murhlk"
+      ],
+      "note": "本人自動字幕で台前での餓死ダウンと「当たってる時にやめられない」発言を確認"
+    },
+    {
+      "topic_id": "hinano_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12970,
+        13095
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RgrzZjygf8w"
+      ],
+      "note": "本人自動字幕でローレン・ツルギの煽り電話とジオゲッサー特定を確認"
+    },
+    {
+      "topic_id": "hinano_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13350,
+        13470
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RgrzZjygf8w"
+      ],
+      "note": "本人自動字幕で花芽なずな連携の追跡劇と「しつこいぞ」応酬を確認"
+    },
+    {
+      "topic_id": "hinano_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16560,
+        16670
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RgrzZjygf8w"
+      ],
+      "note": "本人自動字幕でKamitoからの検挙率調査電話と応答を確認"
+    },
+    {
+      "topic_id": "hinano_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18175,
+        18290
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RgrzZjygf8w"
+      ],
+      "note": "本人自動字幕で花芽なずなとのヘリ高度調整・サーマル部屋訓練を確認"
+    },
+    {
+      "topic_id": "kanae_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2600,
+        2740
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=43mjjtWy_n0"
+      ],
+      "note": "本人自動字幕でイブラヒム・Kamitoとの熱血コヴァ校＆バーディ登録を確認"
+    },
+    {
+      "topic_id": "kanae_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5140,
+        5240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=43mjjtWy_n0"
+      ],
+      "note": "本人自動字幕で神楽めあの結婚式発言と祝福トークを確認"
+    },
+    {
+      "topic_id": "kanae_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14555,
+        14685
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=43mjjtWy_n0"
+      ],
+      "note": "本人自動字幕でローレン・ツルギとの薬練り場合流・ギャング進路会話を確認"
+    },
+    {
+      "topic_id": "kanae_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17750,
+        17880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=43mjjtWy_n0"
+      ],
+      "note": "本人自動字幕でシノビ試乗からの水没オチとフォロー発言を確認"
+    },
+    {
+      "topic_id": "uruha_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2100,
+        2230
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=s7PVYzki-Rs"
+      ],
+      "note": "本人自動字幕で神楽めあの落ち込み理由とKamito煽りツッコミを確認"
+    },
+    {
+      "topic_id": "uruha_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3010,
+        3140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=s7PVYzki-Rs"
+      ],
+      "note": "本人自動字幕で地下炭鉱初訪問と3人パーティー開始を確認"
+    },
+    {
+      "topic_id": "uruha_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7300,
+        7450
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=s7PVYzki-Rs"
+      ],
+      "note": "本人自動字幕で8105売人一斉売却と1500万獲得を確認"
+    },
+    {
+      "topic_id": "uruha_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11380,
+        11520
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=s7PVYzki-Rs"
+      ],
+      "note": "本人自動字幕でミシック当選・らむね記念撮影・正面アングルツッコミを確認"
+    },
+    {
+      "topic_id": "uruha_d2_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12260,
+        12390
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=s7PVYzki-Rs"
+      ],
+      "note": "本人自動字幕でATMロープ引っかかりと警察へのとぼけ演技を確認"
+    },
+    {
+      "topic_id": "yuuhi_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4790,
+        4910
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
+      ],
+      "note": "本人自動字幕で3人での参加確認・抽選テストとタイムテーブル確定を確認"
+    },
+    {
+      "topic_id": "yuuhi_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9590,
+        9720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
+      ],
+      "note": "本人自動字幕でグランドオープン入場誘導と押し合い注意アナウンスを確認"
+    },
+    {
+      "topic_id": "yuuhi_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10790,
+        10920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
+      ],
+      "note": "本人自動字幕でチーター台のホッパーエンプティ連発と補充対応を確認"
+    },
+    {
+      "topic_id": "meika1_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3900,
+        4020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
+      ],
+      "note": "本人自動字幕でじゃんじゃんバリバリ開店アナウンス練習を確認"
+    },
+    {
+      "topic_id": "meika1_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9600,
+        9720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
+      ],
+      "note": "本人自動字幕で割り込み応援対応と1〜19番点呼を確認"
+    },
+    {
+      "topic_id": "meika1_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10490,
+        10620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
+      ],
+      "note": "本人自動字幕で本番グランドオープンマイク宣言を確認"
+    },
+    {
+      "topic_id": "meika1_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12890,
+        13010
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
+      ],
+      "note": "本人自動字幕でチーター全台停止説明と7番台800ハマリ確認を確認"
+    },
+    {
+      "topic_id": "meika2_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4790,
+        4910
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=E1LRYsFPe4U"
+      ],
+      "note": "本人自動字幕で閉店後振り返りと紫宮るな即当てトークを確認"
+    },
+    {
+      "topic_id": "meika2_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5390,
+        5510
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=E1LRYsFPe4U"
+      ],
+      "note": "本人自動字幕で運営提案の読み上げと等価営業・設定コスト議論を確認"
+    },
+    {
+      "topic_id": "shibuhal_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5390,
+        5530
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=XiH4iVtuVdI"
+      ],
+      "note": "本人自動字幕で900〜1000回転ハマリ発狂と不具合チケット発言を確認"
+    },
+    {
+      "topic_id": "shibuhal_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5990,
+        6120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=XiH4iVtuVdI"
+      ],
+      "note": "本人自動字幕でハマリ1人目自認と天井恩恵なしツッコミを確認"
+    },
+    {
+      "topic_id": "shibuhal_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15590,
+        15720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=XiH4iVtuVdI"
+      ],
+      "note": "本人自動字幕で青花チーム作業中のクリスマス予定トークを確認"
+    },
+    {
+      "topic_id": "fuwa_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2090,
+        2200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8BUuwXB_bVE"
+      ],
+      "note": "本人自動字幕で出張アイスクリーム屋営業とストレス軽減アイス販売を確認"
+    },
+    {
+      "topic_id": "fuwa_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5990,
+        6120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8BUuwXB_bVE"
+      ],
+      "note": "本人自動字幕で8000万あみだくじ参戦・敗退・ID276送金を確認"
+    },
+    {
+      "topic_id": "fuwa_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11980,
+        12120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8BUuwXB_bVE"
+      ],
+      "note": "本人自動字幕で渋谷ハルらとのクリスマス鍋パ提案を確認"
+    },
+    {
+      "topic_id": "fuwa_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18590,
+        18725
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8BUuwXB_bVE"
+      ],
+      "note": "本人自動字幕で1億ヘリ「タケコプター」購入と9006着地即ダウンを確認"
+    },
+    {
+      "topic_id": "exalbio_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7180,
+        7310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=VJwvbZaxQhU"
+      ],
+      "note": "本人自動字幕でりりむパトカー発覚と警察ヘリ追走を確認"
+    },
+    {
+      "topic_id": "exalbio_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16180,
+        16310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=VJwvbZaxQhU"
+      ],
+      "note": "本人自動字幕で8人1000万あみだくじ開催と「伝説の賭け」発言を確認"
+    },
+    {
+      "topic_id": "exalbio_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18300,
+        18430
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=VJwvbZaxQhU"
+      ],
+      "note": "本人自動字幕で2000万ハバネロ排出とメロコ待ち受け願掛けを確認"
+    },
+    {
+      "topic_id": "exalbio_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24280,
+        24420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=VJwvbZaxQhU"
+      ],
+      "note": "本人自動字幕でフリーサ銀行逃走成功とりりむルート突破を確認"
+    },
+    {
+      "topic_id": "peinto_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2980,
+        3110
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G1iHLjom-Qw"
+      ],
+      "note": "本人自動字幕でメロコのデート弁明・750万罰金・初逮捕を確認"
+    },
+    {
+      "topic_id": "peinto_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16780,
+        16920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G1iHLjom-Qw"
+      ],
+      "note": "本人自動字幕で8000万あみだくじ挑戦と敗退・送金を確認"
+    },
+    {
+      "topic_id": "peinto_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19150,
+        19290
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G1iHLjom-Qw"
+      ],
+      "note": "本人自動字幕で手元17万円までのガチャ爆死を確認"
+    },
+    {
+      "topic_id": "peinto_d2_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20080,
+        20210
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G1iHLjom-Qw"
+      ],
+      "note": "本人自動字幕でエージェントPソロ強盗と背後追走チェイスを確認"
+    },
+    {
+      "topic_id": "ririmu_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2990,
+        3115
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7shE2joSeFM"
+      ],
+      "note": "本人自動字幕でパトカー借用反省とバニラとのやり取りを確認"
+    },
+    {
+      "topic_id": "ririmu_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10790,
+        10930
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7shE2joSeFM"
+      ],
+      "note": "本人自動字幕でオールイン発言と8人8000万あみだくじ参加を確認"
+    },
+    {
+      "topic_id": "ririmu_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18880,
+        19015
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7shE2joSeFM"
+      ],
+      "note": "本人自動字幕でフリーサ銀行全逃げ成功と「エビオ神」歓喜を確認"
+    },
+    {
+      "topic_id": "mei_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9290,
+        9430
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=d7zo9eIuCS8"
+      ],
+      "note": "本人自動字幕でKamitoからの折り返し電話とスキルツリー指南を確認"
+    },
+    {
+      "topic_id": "mei_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15290,
+        15430
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=d7zo9eIuCS8"
+      ],
+      "note": "本人自動字幕で高層ビル屋上滑り降り挑戦と転落ダウンを確認"
+    },
+    {
+      "topic_id": "mei_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15880,
+        16010
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=d7zo9eIuCS8"
+      ],
+      "note": "本人自動字幕で星4.6・1位確認と武者カフェライバル視トークを確認"
+    },
+    {
+      "topic_id": "qpi_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2400,
+        2520
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ulK1jPpY-vg"
+      ],
+      "note": "本人自動字幕で店頭端末漏れによる抽選対象外と悲鳴を確認"
+    },
+    {
+      "topic_id": "qpi_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13480,
+        13630
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ulK1jPpY-vg"
+      ],
+      "note": "本人自動字幕でKamito蘇生後の理想体型追及トークを確認"
+    },
+    {
+      "topic_id": "mimi_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7480,
+        7610
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=pnuv_DLIirA"
+      ],
+      "note": "本人自動字幕で抽選前の巻き込まれダウンと優先蘇生懇願を確認"
+    },
+    {
+      "topic_id": "mimi_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14380,
+        14510
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=pnuv_DLIirA"
+      ],
+      "note": "本人自動字幕でローレン・ツルギ隣席での熱血コヴァ校実戦を確認"
+    },
+    {
+      "topic_id": "lisa_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2980,
+        3110
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=j9QacNHqCtk"
+      ],
+      "note": "本人自動字幕でバン購入資金送金・殴り合い喧嘩・20万示談を確認"
+    },
+    {
+      "topic_id": "lisa_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11380,
+        11510
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=j9QacNHqCtk"
+      ],
+      "note": "本人自動字幕で4枠→5枠・20組中5枠の抽選枠増加確認を確認"
+    },
+    {
+      "topic_id": "lisa_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13480,
+        13610
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=j9QacNHqCtk"
+      ],
+      "note": "本人自動字幕でシングルマザー裏社会改革RPを確認"
+    },
+    {
+      "topic_id": "ema_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5380,
+        5500
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=aLc0bvEUvZY"
+      ],
+      "note": "本人自動字幕でマイホーム購入と「汚ねえ家1500万」選択を確認"
+    },
+    {
+      "topic_id": "ema_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10180,
+        10310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=aLc0bvEUvZY"
+      ],
+      "note": "本人自動字幕でギャング5枠拡大発見と就活の悩みを確認"
+    },
+    {
+      "topic_id": "ema_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17400,
+        17530
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=aLc0bvEUvZY"
+      ],
+      "note": "本人自動字幕で白波らむねへのギャング就活電話を確認"
+    },
+    {
+      "topic_id": "koyanagi_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8750,
+        8880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=U8NPJZ4Xhm0"
+      ],
+      "note": "本人自動字幕で父娘強盗RPと「コンビニよりティア低い」ツッコミを確認"
+    },
+    {
+      "topic_id": "koyanagi_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19480,
+        19610
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=U8NPJZ4Xhm0"
+      ],
+      "note": "本人自動字幕でブースティングタブレットS+レゴ車確認と周回宣言を確認"
+    },
+    {
+      "topic_id": "kagetsu_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10180,
+        10310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ux4he6mvaU"
+      ],
+      "note": "本人自動字幕でパラゴン購入と渋谷ハルとの物件・採掘トークを確認"
+    },
+    {
+      "topic_id": "kagetsu_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13780,
+        13910
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ux4he6mvaU"
+      ],
+      "note": "本人自動字幕で14番台ツルギ確認とパチスロ見学・ハイエナ談義を確認"
+    },
+    {
+      "topic_id": "kagetsu_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21580,
+        21710
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ux4he6mvaU"
+      ],
+      "note": "本人自動字幕でモンド・バニラ巡回と闇アルバイト青花収穫を確認"
+    },
+    {
+      "topic_id": "runa_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8390,
+        8510
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3sDLUifwhsc"
+      ],
+      "note": "本人自動字幕でボドカのルパンアタック被害トークと0%車修理を確認"
+    },
+    {
+      "topic_id": "runa_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12890,
+        13010
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3sDLUifwhsc"
+      ],
+      "note": "本人自動字幕で着席即ビッグボーナスと「音量大きくしちゃおうかな」発言を確認"
+    },
+    {
+      "topic_id": "haseshin_d2_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8080,
+        8210
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Vt9pNahXtPg"
+      ],
+      "note": "本人自動字幕で時速200km・ボイスニトロ接客を確認"
+    },
+    {
+      "topic_id": "haseshin_d2_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12580,
+        12710
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Vt9pNahXtPg"
+      ],
+      "note": "本人自動字幕でスーパー爆発大破と警察インパウンド要請を確認"
+    },
+    {
+      "topic_id": "haseshin_d2_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20680,
+        20810
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Vt9pNahXtPg"
+      ],
+      "note": "本人自動字幕で神成きゅぴからの1000万送金判明と深夜レギオン送迎を確認"
+    }
+  ]
+}

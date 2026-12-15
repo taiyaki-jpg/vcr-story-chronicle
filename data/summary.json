@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T21:57:29+09:00",
+  "generated_at": "2026-12-15T15:37:13+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -163,6 +163,145 @@
         "mechanic"
       ],
       "heat": 95
+    },
+    {
+      "id": "evt_day2_pachislot_grand_open",
+      "day": 2,
+      "time_range": "19:40〜25:45",
+      "title": "パチスロVCR8156店グランドオープン＆熱血コヴァ校フィーバー・渋谷ハル1000回転ハマリ",
+      "summary": "店長イブラヒム、副店長歌衣メイカ、初出勤の千燈ゆうひらが準備を重ねたパチスロVCR8156店が21:00に満を持してグランドオープン。抽選参加確認漏れで一般列へ並んだKamito・神成きゅぴらや、列抜け注意を受けた柊ツルギ・ローレンをはじめ街中から約40人が殺到した。「熱血コヴァ校」でのビッグボーナス連発や紫宮るなの即当たり、チーター玉詰まり・ホッパーエラー対応、渋谷ハルの1000回転超えハマリまで、2日目の街最大の中心地となった。",
+      "role_ids": [
+        "citizen",
+        "gang",
+        "ems",
+        "mechanic",
+        "other"
+      ],
+      "heat": 98
+    },
+    {
+      "id": "evt_day2_kamito_mea_chase",
+      "day": 2,
+      "time_range": "18:14〜23:58",
+      "title": "Kamito×神楽めあ プール清掃車強盗チェイス〜電話煽り＆深夜の報復荷物検査",
+      "summary": "プール清掃車でコンビニ強盗に入ったKamitoが神楽めあら警察と鉢合わせし、清掃で通い慣れた高級住宅街のホームコースを駆使して逃走成功。直後の電話煽りで落ち込む神楽めあを一ノ瀬うるはらが目撃する一幕を経て、深夜には神楽めあ＆シヴァちゃんねるら警察3名に囲まれ「通話煽りの報復」と称した手錠・荷物検査を受ける因縁の決着戦へ発展した。",
+      "role_ids": [
+        "citizen",
+        "police"
+      ],
+      "heat": 95
+    },
+    {
+      "id": "evt_day2_coalmine_blueflower_trio",
+      "day": 2,
+      "time_range": "19:06〜20:20",
+      "title": "Kamito・一ノ瀬うるは・白波らむね 地下炭鉱100%踏破＆8105薬一斉売却",
+      "summary": "Kamitoが一ノ瀬うるは・白波らむねを地下炭鉱バイトへ案内し、3人パーティーでレール敷設と採掘を開始。途中で配信外炭鉱を宣言した渋谷ハルとも合流しつつ進捗100%（報酬120万円）を達成した。その後は採掘した金インゴットと青花を練り上げ、8105売人ポイントで3人一斉売却を敢行して1000万円超を荒稼ぎした。",
+      "role_ids": [
+        "citizen",
+        "other"
+      ],
+      "heat": 90
+    },
+    {
+      "id": "evt_day2_boddofami_reunion_heist",
+      "day": 2,
+      "time_range": "19:26〜20:16",
+      "title": "ボッファミ再結成（16時約束ブッチ追及）＆ドリル6本目強盗・人質ボドカ逮捕劇",
+      "summary": "前日約束した16時ファームの遅刻追及と手錠バグ弁明で再合流したローレン・イロアス、柊ツルギ、ボドカの3人。春雨麗女らとの待機を経て臨んだ輸送車強盗では、ツルギがドリル6本目にして初貫通を達成し「努力型」と称賛された直後、人質役のボドカが警察に「ルパン深読み」され車ごとボコボコにされて逮捕される珍事が発生。直後にメカニック紫宮るなの元へ怒りの修理来店を果たした。",
+      "role_ids": [
+        "gang",
+        "other",
+        "mechanic"
+      ],
+      "heat": 96
+    },
+    {
+      "id": "evt_day2_retsugeri_chase",
+      "day": 2,
+      "time_range": "22:19〜22:42",
+      "title": "パトカー泥棒「レッツゲリ兄弟」vs 橘ひなの＆花芽なずな 煽り全開チェイス",
+      "summary": "パチスロ帰りのローレン・イロアスと柊ツルギが「レッツゲリ兄弟」として橘ひなの・花芽なずなら警察隊と激しいカーチェイスを展開。電話で「指名手配は負け認め」と煽りつつビデオ通話で場所が割れそうになるスリル満点の逃走劇を繰り広げ、さらにスーパーではローレンがツルギを売って助かろうとする裏切りドッキリまで勃発した。",
+      "role_ids": [
+        "gang",
+        "police",
+        "other"
+      ],
+      "heat": 95
+    },
+    {
+      "id": "evt_day2_matori_robaq_chaos",
+      "day": 2,
+      "time_range": "23:25〜25:25",
+      "title": "ボドカ「ローバQ後ろ投げ逃走」＆悪口界隈Tier表〜マトリ返り討ち青花強奪",
+      "summary": "度重なる輸送車強盗で孤立したローレンをツルギが「ボッファミは味方を見捨てねえ」と決死の救出に成功した一方、別の現場ではボドカが味方を残して1人で逃げる「ローバQ後ろ投げ」を発動しローレン・ツルギから総ツッコミ。深夜には「悪口界隈Tier表」論争や不破湊との青花場遭遇を経て、ツルギが青花場のマトリ（バニラ）を返り討ちにして押収青花を根こそぎ略奪する大暴れを見せた。",
+      "role_ids": [
+        "gang",
+        "other"
+      ],
+      "heat": 95
+    },
+    {
+      "id": "evt_day2_amidakuji_gacha",
+      "day": 2,
+      "time_range": "22:38〜23:25",
+      "title": "一撃8000万「1000万あみだくじ」＆チーム野菜 車両ガチャ全溶け地獄",
+      "summary": "スーパー周辺に集まったエクス・アルビオ、ぺいんと、魔界ノりりむ、不破湊ら8人が1人1000万円を持ち寄る超高額あみだくじを開催し大盛り上がり。その直後、資金を握ったチーム野菜（エビオ・ぺいんと・りりむ・メロコ）は車両ガチャ沼に突入し、2000万円ハバネロや手持ち17万円の破産寸前まで溶かした末、チケットを1人へ集約する「元気玉」作戦へ舵を切った。",
+      "role_ids": [
+        "gang",
+        "citizen"
+      ],
+      "heat": 92
+    },
+    {
+      "id": "evt_day2_team_yasai_fleeca",
+      "day": 2,
+      "time_range": "18:50〜24:55",
+      "title": "チーム野菜 パトカー借用騒動＆エビオ直伝ルートでフリーサ銀行全逃げ成功",
+      "summary": "ぺいんと＆メロコの輸送車強盗初逮捕や、魔界ノりりむが「警察と仲良くなりすぎて友達感覚で借りた」パトカーでヘリ追走を受ける珍騒動を経て、深夜にエクス・アルビオと魔界ノりりむがフリーサ銀行強盗へ挑戦。エビオが事前伝授した逃走ルートをりりむが見事に駆け抜け、念願の全逃げ成功に歓喜した。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 91
+    },
+    {
+      "id": "evt_day2_dark_baito_xmas",
+      "day": 2,
+      "time_range": "20:53〜24:26",
+      "title": "渋谷ハル×不破湊×叢雲カゲツ「闇アルバイト青花収穫大作戦」＆クリスマス鍋パ会議",
+      "summary": "パラゴン購入や赤花・白花物件確保を進めた渋谷ハルと叢雲カゲツが、出張アイスクリーム屋を切り盛りする不破湊らを「闇アルバイト」として青花収穫チームへ招集。警察ヘリやモンド・バニラの巡回を潜り抜けながら組織的に青花を集め、作業中の雑談では「12/24・25は全員VCR STORY配信か、オフライン鍋パか」で盛り上がった。",
+      "role_ids": [
+        "citizen",
+        "gang"
+      ],
+      "heat": 88
+    },
+    {
+      "id": "evt_day2_gang_lottery_expansion",
+      "day": 2,
+      "time_range": "20:59〜25:55",
+      "title": "ギャング設立応募殺到で抽選枠4→5枠拡大＆深夜の就活・進路会議",
+      "summary": "翌日のギャング設立あみだくじに向けて応募が殺到し、抽選枠が4枠から5枠（20組中5枠）へ急遽拡大。英リサ・兎咲ミミのママ友コンビや、ギャング応募漏れに気づいた藍沢エマの就活電話ラッシュ、さらに深夜の薬練り場で合流した叶・ローレン・柊ツルギらの進路会議まで、Day 3の勢力図を巡る動きが加速した。",
+      "role_ids": [
+        "gang",
+        "citizen",
+        "other",
+        "mechanic"
+      ],
+      "heat": 90
+    },
+    {
+      "id": "evt_day2_kamito_city_life",
+      "day": 2,
+      "time_range": "22:05〜23:45",
+      "title": "Kamitoの街中交流録（薬師寺メイの寿司ケーキ屋・神成きゅぴ蘇生トーク・警察検挙率調査）",
+      "summary": "パチスロの合間と後半、Kamitoは薬師寺メイへ電話でプール清掃スキルツリーを指南したのち紹介された寿司ケーキ屋へ餓死寸前で駆け込み「武者カフェ」誤解を解消。さらに橘ひなのら警察陣へ電話で検挙率を聞き取り調査し、プール清掃中のダウンを蘇生した救急隊・神成きゅぴとは昔の理想体型発言を掘り返され大盛り上がりとなった。",
+      "role_ids": [
+        "citizen",
+        "ems",
+        "police"
+      ],
+      "heat": 89
     }
   ],
   "streams": [
@@ -2024,6 +2163,2828 @@
           ],
           "image": "https://i.ytimg.com/vi/EXVi83TdxaU/maxresdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=EXVi83TdxaU&t=17156s"
+        }
+      ]
+    },
+    {
+      "id": "yt_qZ6XREQnds4",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "フリーター（プール清掃・炭鉱）",
+      "character_name": "タイムトラベラー（室町時代）",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】参る。【Kamito】",
+      "start_iso": "2026-12-14T18:03:06+09:00",
+      "duration": "06:57:06",
+      "url": "https://www.youtube.com/watch?v=qZ6XREQnds4",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d2_01",
+          "time_str": "00:01:40",
+          "seconds": 100,
+          "heading": "開幕ログイン直後に謎の出血死で救急隊へ救助要請",
+          "summary": "2日目のログイン直後、何もしていないのに突然出血ダウンするバグに見舞われ「無念なり」と呆然。再要請も効かない中、通りがかりの人物や救急隊へ「始まった瞬間何もしていないのに死にました」と救助を求めた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 82,
+          "tags": [
+            "ハプニング",
+            "救急隊",
+            "開幕"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=100s"
+        },
+        {
+          "id": "kamito_d2_02",
+          "time_str": "00:11:49",
+          "seconds": 709,
+          "heading": "プール清掃車でコンビニ強盗＆神楽めあ「私情ありき」鉢合わせ",
+          "summary": "プール清掃車のままコンビニ強盗へ挑んだところ神楽めあら警察隊と鉢合わせ。「プール清掃しに来たら店主が死んでいた」と苦しい言い訳を並べるも、前日の因縁を持ち出した神楽めあに「警察なんだから私情ありきだろうがよ」と詰められた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_mea_chase",
+          "involved": [
+            "神楽めあ"
+          ],
+          "heat": 93,
+          "tags": [
+            "コンビニ強盗",
+            "爆笑・コメディ",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=709s"
+        },
+        {
+          "id": "kamito_d2_03",
+          "time_str": "00:20:38",
+          "seconds": 1238,
+          "heading": "高級住宅街ホームコースを駆使して神楽めあからカーチェイス振り切り",
+          "summary": "「神楽めあだけには捕まりたくない」と必死の逃走劇を展開。プール清掃バイトで何度も通い慣れた高級住宅街のホームコースへ誘い込み、エンジン停止のピンチも乗り切って見事に振り切った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_mea_chase",
+          "involved": [
+            "神楽めあ"
+          ],
+          "heat": 90,
+          "tags": [
+            "カーチェイス",
+            "逃走成功",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=1238s"
+        },
+        {
+          "id": "kamito_d2_04",
+          "time_str": "00:31:16",
+          "seconds": 1876,
+          "heading": "逃走後に神楽めあへ電話煽り「追ってないの？追えてないの？どっちですか？」",
+          "summary": "逃走成功後、あえて神楽めあに電話をかけて「追ってないの？追えてないの？どっちですか？」と直球煽り。泣き声混じりで絶叫するめあに「ブロンズだ、気持ちいい」と大満足しつつ、そのまま一ノ瀬うるはのバイト相談へ切り替えた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_mea_chase",
+          "involved": [
+            "神楽めあ",
+            "一ノ瀬うるは"
+          ],
+          "heat": 96,
+          "tags": [
+            "神回",
+            "爆笑・コメディ",
+            "電話煽り"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=1876s"
+        },
+        {
+          "id": "kamito_d2_05",
+          "time_str": "01:03:03",
+          "seconds": 3783,
+          "heading": "一ノ瀬うるは・白波らむねを地下炭鉱へ案内し3人パーティー採掘開始",
+          "summary": "稼げるバイトを尋ねてきた一ノ瀬うるはと白波らむねを地下炭鉱へ案内。つるはし購入・作業服への着替え・エレベーター降下まで手際よくレクチャーし、「釣りの10倍は覚悟した方がいい」と3人パーティーで採掘を開始した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 88,
+          "tags": [
+            "地下炭鉱",
+            "バイト",
+            "パーティー"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=3783s"
+        },
+        {
+          "id": "kamito_d2_06",
+          "time_str": "01:21:08",
+          "seconds": 4868,
+          "heading": "地下炭鉱に渋谷ハル合流＆「19時半から配信外炭鉱」に一同驚愕",
+          "summary": "採掘中の地下炭鉱へ渋谷ハルが合流。「昨日1日中この画面だった」「19時半から30分間、真顔で配信外炭鉱になる」と語る渋谷ハルのストイックさに、Kamitoと一ノ瀬うるは・白波らむねは「才能ある」「異常者じゃん」と大爆笑した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "渋谷ハル",
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 89,
+          "tags": [
+            "地下炭鉱",
+            "爆笑・コメディ",
+            "渋谷ハル"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=4868s"
+        },
+        {
+          "id": "kamito_d2_07",
+          "time_str": "01:36:06",
+          "seconds": 5766,
+          "heading": "地下炭鉱の進捗100%達成＆報酬120万とインゴット薬練り計画",
+          "summary": "停電イベントやレール敷設を乗り越えて3人で地下炭鉱を最後まで掘り切り、報酬120万円を獲得。手元に残った大量の金インゴットを青花と1対1で薬に練って荒稼ぎする計画へ移った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 86,
+          "tags": [
+            "地下炭鉱",
+            "報酬",
+            "青花"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=5766s"
+        },
+        {
+          "id": "kamito_d2_08",
+          "time_str": "02:08:58",
+          "seconds": 7738,
+          "heading": "かんせるから電話で「武者カフェ」甲冑コンセプト許諾を求められ快諾",
+          "summary": "薬練りの合間にかんせるから着信。「武者カフェなる飲食店を経営したく、Kamito殿の甲冑衣装コンセプトの使用許諾を得たい」と時代劇口調で相談され、「間違いなく私以外に着ていない、よかろう許可する、繁盛しろよ」と快諾した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "かんせる",
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 88,
+          "tags": [
+            "RP",
+            "武者カフェ",
+            "飲食店"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=7738s"
+        },
+        {
+          "id": "kamito_d2_09",
+          "time_str": "02:15:06",
+          "seconds": 8106,
+          "heading": "8105売人ポイントで一ノ瀬うるは・白波らむねと一斉に薬売却",
+          "summary": "練り上げた青花薬を抱えて8105売人ポイントへ集合。「売った瞬間に警察通知が行くから『せーの』で一斉に売ろう」と3人同時に換金し、一撃で1000万円超の資金を手にすることに成功した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 87,
+          "tags": [
+            "青花",
+            "薬売却",
+            "金策"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=8106s"
+        },
+        {
+          "id": "kamito_d2_10",
+          "time_str": "02:32:42",
+          "seconds": 9162,
+          "heading": "パチスロVCR8156店の参加確認忘れが発覚し一般入場へ切り替え",
+          "summary": "前日に抽選チケットを取ったつもりで安心していたKamitoだが、アプリ「ラッキーコンパス」を確認すると『参加確認がなかったため対象外』の表示が。「そんな説明されてないぞ！」と嘆きつつ一般入場での参戦を決意した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 86,
+          "tags": [
+            "パチスロVCR",
+            "ハプニング",
+            "抽選"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=9162s"
+        },
+        {
+          "id": "kamito_d2_11",
+          "time_str": "02:44:57",
+          "seconds": 9897,
+          "heading": "甲冑姿でパチスロ一般入場列へ並びグランドオープン参戦",
+          "summary": "「その服装で入店拒否されないですか？」とイジられながら「許可は取ってます」と甲冑姿で一般入場列へ整列。抽選組の番号呼び出しを見守りつつ、街一番の熱気に包まれたグランドオープンを迎えた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "一般入場"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=9897s"
+        },
+        {
+          "id": "kamito_d2_12",
+          "time_str": "03:06:17",
+          "seconds": 11177,
+          "heading": "「熱血コヴァ校」で7揃いビッグボーナス＆チャンスゾーン連発に興奮",
+          "summary": "確保した「熱血コヴァ校」で7揃いビッグボーナスを引き当て、「ドリルでめっちゃチャンスゾーン行くじゃん、絶対いい台だろ！」と大盛り上がり。周囲の爆音と演出を楽しみながらST継続に挑んだ。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 89,
+          "tags": [
+            "パチスロVCR",
+            "熱血コヴァ校",
+            "ビッグボーナス"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=11177s"
+        },
+        {
+          "id": "kamito_d2_13",
+          "time_str": "03:58:06",
+          "seconds": 14286,
+          "heading": "パチンコぼったくり釘にボヤきつつ薬師寺メイからの着信をスルー",
+          "summary": "パチンコ台へ移動するも「マジ終わってるわ、ぼったくり店の釘だ」「普通なら10倍の速さでラウンド消化するぞ」とボヤキ連発。その最中に薬師寺メイから電話が鳴るも「すまん薬師寺さん、俺は今パチンコ打ってるから出れない」と潔くスルーした。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "爆笑・コメディ",
+            "薬師寺メイ"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=14286s"
+        },
+        {
+          "id": "kamito_d2_14",
+          "time_str": "04:06:07",
+          "seconds": 14767,
+          "heading": "薬師寺メイ紹介の寿司ケーキ屋へ餓死寸前で来店＆武者カフェ誤解トーク",
+          "summary": "薬師寺メイに紹介された「パティスリーお寿司」へ体力残り25%の餓死寸前で駆け込み。甲冑姿から「かんせるさんの武者カフェの方ですか？」と誤解されつつ許諾の経緯を説明し、おまけのガチケーキ付きで命を繋いだ。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "薬師寺メイ",
+            "かんせる"
+          ],
+          "heat": 89,
+          "tags": [
+            "飲食店",
+            "武者カフェ",
+            "お寿司ケーキ"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=14767s"
+        },
+        {
+          "id": "kamito_d2_15",
+          "time_str": "04:20:54",
+          "seconds": 15654,
+          "heading": "車両ガチャ4000万を無感情で溶かしイブラヒム＆叶とバーディ導入",
+          "summary": "車両ガチャを2回連続で回し「4000万なくなった、よし帰ろ」と淡々と破片変換。直後に居合わせたイブラヒム店長と叶の前でSNS「バーディ」を導入し、「イブ店長@8156店」の公式アカウントをフォローして盛り上がった。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "叶"
+          ],
+          "heat": 91,
+          "tags": [
+            "車両ガチャ",
+            "バーディ",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=15654s"
+        },
+        {
+          "id": "kamito_d2_16",
+          "time_str": "04:42:45",
+          "seconds": 16965,
+          "heading": "プール清掃ランキングでシヴァちゃんねるLv8を発見し無限スケール復帰宣言",
+          "summary": "「まずい、シヴァちゃんねるがLv8になってる！」と警察兼業ライバルの急追を発見。「目先の金ならインゴット納品だが、先を見越したら確実に給料が無限スケールするプール清掃だ」と予定変更し、清掃業への本格復帰を宣言した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "シヴァちゃんねる"
+          ],
+          "heat": 87,
+          "tags": [
+            "プール清掃",
+            "ランキング",
+            "金策"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=16965s"
+        },
+        {
+          "id": "kamito_d2_17",
+          "time_str": "05:16:26",
+          "seconds": 18986,
+          "heading": "警察34人体制の検挙率をデューク＆橘ひなのへ直電取材",
+          "summary": "警察34人体制のリアルな検挙率を探るため、デュークに続いて橘ひなのへ電話取材。「電話に出る警察は無能説」をぶつけつつ「今インパウンドの仕事中だが！」とツッコまれながら、体感50%前後の検挙率や花芽なずなの稼働事情を聞き出した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "橘ひなの",
+            "デューク",
+            "花芽なずな"
+          ],
+          "heat": 89,
+          "tags": [
+            "警察",
+            "電話取材",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=18986s"
+        },
+        {
+          "id": "kamito_d2_18",
+          "time_str": "05:30:42",
+          "seconds": 19842,
+          "heading": "プール清掃ダウンを神成きゅぴに蘇生され理想体型・恋愛観トークへ",
+          "summary": "プール清掃に夢中になりすぎて空腹・出血ダウンしたところを救急隊の神成きゅぴに蘇生してもらう。「VCRダイエット」の話から過去のApex配信で語った理想体型発言をきゅぴに掘り返され、タジタジになりつつ大盛り上がりとなった。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "神成きゅぴ"
+          ],
+          "heat": 90,
+          "tags": [
+            "救急隊",
+            "雑談",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=19842s"
+        },
+        {
+          "id": "kamito_d2_19",
+          "time_str": "05:52:45",
+          "seconds": 21165,
+          "heading": "神楽めあ＆シヴァちゃんねるら警察3名に囲まれ「通話煽りの報復」荷物検査",
+          "summary": "銀城サイネを送迎した直後、神楽めあ・シヴァちゃんねるら警察3名に包囲され「お前ずっと通話でも煽ってたよな」と報復の荷物検査＆手錠へ。「僕は白市民です、理由なく傷つけてはならない」と必死に抗弁し、無罪放免となった。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_mea_chase",
+          "involved": [
+            "神楽めあ",
+            "シヴァちゃんねる",
+            "銀城サイネ"
+          ],
+          "heat": 94,
+          "tags": [
+            "警察",
+            "爆笑・コメディ",
+            "因縁"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=21165s"
+        },
+        {
+          "id": "kamito_d2_20",
+          "time_str": "06:18:00",
+          "seconds": 22680,
+          "heading": "故障したプール清掃車を手押し運搬で電柱詰み→救助要請のデューク死亡で自力解決",
+          "summary": "故障したプール清掃車を手押しで長距離運搬するも電柱1本で完全に詰み、デュークへ緊急救助要請。番地言い間違いを訂正しようと掛け直すも着信が繋がらず「デューク道中で死んだわ」と察して結局自力で解決した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "デューク"
+          ],
+          "heat": 88,
+          "tags": [
+            "プール清掃",
+            "ハプニング",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/qZ6XREQnds4/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qZ6XREQnds4&t=22680s"
+        }
+      ]
+    },
+    {
+      "id": "tw_2958438412",
+      "platform": "twitch",
+      "day": 2,
+      "role_id": "other",
+      "faction": "ボッファミ（ギャング候補）",
+      "character_name": "",
+      "channel": "柊ツルギ (Twitch)",
+      "title": "VCR GTA4 ２日目！！ 日本で一番悪いやつら",
+      "start_iso": "2026-12-14T18:49:02+09:00",
+      "duration": "08:13:18",
+      "url": "https://www.twitch.tv/videos/2958438412",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "tsurugi_d2_01",
+          "time_str": "00:37:14",
+          "seconds": 2234,
+          "heading": "「16時からインしてた」手錠バグ弁明＆ボドカ・ローレンとボッファミ再合流",
+          "summary": "前日約束した16時ファームの遅刻を追及され、「昨日ボドカさんを助けに行って手錠バグで刑務所15分食らった」と必死に弁明。ボドカとローレンの圧にタジタジになりつつも、Day 2のボッファミ再始動を果たした。",
+          "role_id": "other",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 94,
+          "tags": [
+            "ボッファミ",
+            "爆笑・コメディ",
+            "再合流"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=0h37m14s"
+        },
+        {
+          "id": "tsurugi_d2_02",
+          "time_str": "00:41:23",
+          "seconds": 2483,
+          "heading": "ネル先遭遇＆お揃いネックレス発覚でボッファミ結束コント",
+          "summary": "ローレン・ボドカと行動中にネル先と遭遇し、パルクールで登れないローレンをイジり倒しつつ「屋上孤独死」と大騒ぎ。さらにボドカとお揃いのネックレスをつけていることが発覚し「仲間の証だった」と大盛り上がりした。",
+          "role_id": "other",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ",
+            "ネル先"
+          ],
+          "heat": 88,
+          "tags": [
+            "ボッファミ",
+            "爆笑・コメディ",
+            "遭遇"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=0h41m23s"
+        },
+        {
+          "id": "tsurugi_d2_03",
+          "time_str": "00:47:24",
+          "seconds": 2844,
+          "heading": "競輪の縁・春雨麗女と再会＆輸送車強盗の順番待ちチンチロ提案",
+          "summary": "犯罪の順番待ち現場で競輪企画以来の縁となる春雨麗女と再会。「恋の相手いるって」とローレンに煽られながら挨拶を交わし、20分待ちの列を巡って「俺分の順番をチンチロで賭けよう」と提案して場を沸かせた。",
+          "role_id": "other",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ",
+            "春雨麗女"
+          ],
+          "heat": 87,
+          "tags": [
+            "ボッファミ",
+            "春雨麗女",
+            "輸送車強盗"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=0h47m24s"
+        },
+        {
+          "id": "tsurugi_d2_04",
+          "time_str": "00:59:19",
+          "seconds": 3559,
+          "heading": "輸送車強盗デビュー戦でドリル6本目初貫通＆「努力型」と大絶賛",
+          "summary": "輸送車強盗のドリル担当デビュー戦で苦戦しつつも6本目で見事に1個目を貫通。ローレンから「お前マジで努力型なんだな」と称賛され、「100回失敗しても101回目で成功する男や、頑張る才能があんねん」と胸を張った。",
+          "role_id": "other",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 92,
+          "tags": [
+            "輸送車強盗",
+            "努力型",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=0h59m19s"
+        },
+        {
+          "id": "tsurugi_d2_05",
+          "time_str": "01:09:18",
+          "seconds": 4158,
+          "heading": "強盗逃走成功で「レッツゲリ！」絶叫＆人質ボドカ逮捕に大爆笑",
+          "summary": "輸送車強盗からローレンと合流して見事逃げ切り「レッツゲリ！」と歓喜。その裏で人質役だったボドカが警察に「ルパンの変装では」と深読みされて執拗に追われ逮捕されたと知り、「人質が追われんの激アツ」と大爆笑した。",
+          "role_id": "other",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 93,
+          "tags": [
+            "輸送車強盗",
+            "逃走成功",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=1h9m18s"
+        },
+        {
+          "id": "tsurugi_d2_06",
+          "time_str": "01:17:53",
+          "seconds": 4673,
+          "heading": "らっだぁと久々遭遇＆赤髪コンビで「警察もう強すぎる」談義",
+          "summary": "街中で久々ログインのらっだぁと遭遇し、「らっだぁ弱わ！」とローレンと赤髪2人で煽り合い。「今すぐ警察行きたいけど強い人ばかりで枠が埋まっている」と現LSPDの豪華メンバーを挙げて盛り上がった。",
+          "role_id": "other",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "らっだぁ"
+          ],
+          "heat": 87,
+          "tags": [
+            "遭遇",
+            "らっだぁ",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=1h17m53s"
+        },
+        {
+          "id": "tsurugi_d2_07",
+          "time_str": "01:59:20",
+          "seconds": 7160,
+          "heading": "パチスロVCR開店列で一瞬離脱→「最後尾＆出禁注意」の洗礼",
+          "summary": "パチスロVCR8156店のグランドオープン一般待機列で一瞬列を離れたところをローレンに即通報され、千燈ゆうひ・歌衣メイカから「並び直し」「問題行動は出禁」と厳しくツッコまれるコントを繰り広げた。",
+          "role_id": "other",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "ローレン・イロアス",
+            "千燈ゆうひ",
+            "歌衣メイカ"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=1h59m20s"
+        },
+        {
+          "id": "tsurugi_d2_08",
+          "time_str": "03:14:47",
+          "seconds": 11687,
+          "heading": "「熱血コヴァ校」8連チャン後にホッパーエラー→イブラヒム修理で遠隔疑心暗鬼",
+          "summary": "パチスロVCRで8連チャン近く快調に出していた最中にホッパーエラーが発生。イブラヒム店長に修理してもらった直後から台の挙動が急に重くなり、「イブラヒムにいじられた？」「信じろ！」とローレン・兎咲ミミの隣で大騒ぎした。",
+          "role_id": "other",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "ローレン・イロアス",
+            "イブラヒム",
+            "兎咲ミミ"
+          ],
+          "heat": 91,
+          "tags": [
+            "パチスロVCR",
+            "熱血コヴァ校",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=3h14m47s"
+        },
+        {
+          "id": "tsurugi_d2_09",
+          "time_str": "03:34:01",
+          "seconds": 12841,
+          "heading": "レッツゲリ兄弟vs橘ひなの＆花芽なずな大チェイス「この車ヤバイもう限界だ！」",
+          "summary": "ローレンと共に警察隊（橘ひなの・花芽なずな）から猛追を受け、ボロボロの車体で「いやこの車ヤバイもう限界だ！」「テクニカルチャンプ！」とLoL用語を絶叫しながらギリギリの逃走劇を繰り広げた。",
+          "role_id": "other",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "ローレン・イロアス",
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 95,
+          "tags": [
+            "神回",
+            "カーチェイス",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=3h34m1s"
+        },
+        {
+          "id": "tsurugi_d2_10",
+          "time_str": "03:52:13",
+          "seconds": 13933,
+          "heading": "ローレンの裏切り「ツルギを売るから逃して」スーパー罠を間一髪で突破",
+          "summary": "橘ひなの・花芽なずなに追い詰められたローレンが「ツルギを売るから見逃してくれ」とスーパーへ呼び出す裏切り作戦を画策。しかし現地で異変を察知して即座に逃走し、逆にローレンを乗せて振り切る展開となった。",
+          "role_id": "other",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "ローレン・イロアス",
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 91,
+          "tags": [
+            "裏切りドッキリ",
+            "カーチェイス",
+            "警察"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=3h52m13s"
+        },
+        {
+          "id": "tsurugi_d2_11",
+          "time_str": "04:36:24",
+          "seconds": 16584,
+          "heading": "孤立したローレンを「ボッファミは絶対味方を見捨てねえ」と決死のピックアップ救出",
+          "summary": "チェイス中に車を失って7205付近に潜伏したローレンからのSOSを受け、「ボッファミは絶対味方を見捨てねえ！」と宣言。警察のサイレンが響く中、30秒で現場へ駆けつけて見事ピックアップ救出を決めた。",
+          "role_id": "other",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 93,
+          "tags": [
+            "ボッファミ",
+            "救出劇",
+            "神回"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=4h36m24s"
+        },
+        {
+          "id": "tsurugi_d2_12",
+          "time_str": "05:09:51",
+          "seconds": 18591,
+          "heading": "ボドカ「ローバQ後ろ投げ逃走」目撃＆ローレンと悪口早口詠唱",
+          "summary": "輸送車強盗後のピンチでボドカが1人だけ戦線離脱したのを目撃し、「ファイトオーダーからのローバQ後ろ投げ！味方置き去り！」とローレンと爆笑追及。その後の仲直り雑談でも「ボッファミに萎え落ちの3文字はない」と盛り上がった。",
+          "role_id": "other",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 94,
+          "tags": [
+            "ボッファミ",
+            "ローバQ",
+            "爆笑・コメディ"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=5h9m51s"
+        },
+        {
+          "id": "tsurugi_d2_13",
+          "time_str": "05:56:35",
+          "seconds": 21395,
+          "heading": "「悪口界隈Tier表」でクリーン界隈を主張するも噛みまくり総ツッコミ",
+          "summary": "ローレンとの深夜雑談で「悪口界隈Tier表（ボドカ・ビジュ・ツルギ・ローレン）」の話題になり、「俺マジでクリーン界隈だよ、悪影響を受けただけ」と必死に否定するも噛み倒し、「酸素でしょ悪口」と一蹴された。",
+          "role_id": "other",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 92,
+          "tags": [
+            "悪口界隈",
+            "爆笑・コメディ",
+            "雑談"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=5h56m35s"
+        },
+        {
+          "id": "tsurugi_d2_14",
+          "time_str": "06:11:38",
+          "seconds": 22298,
+          "heading": "モンド監視下の命がけ青花採取＆「ボドカの笑顔のためなら鉄砲玉なるで」宣言",
+          "summary": "モンドの執拗な監視を潜り抜けて1本ずつ青花を集め切り、「そろそろ評価してほしい」とアピール。「ボドカさんの笑顔が見たい、そのためなら叶さん相手でもガチの鉄砲玉なるで」と熱い忠誠心（ただしラルフだけは無理）を語った。",
+          "role_id": "other",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ",
+            "Mondo"
+          ],
+          "heat": 91,
+          "tags": [
+            "青花",
+            "ボッファミ",
+            "名言"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=6h11m38s"
+        },
+        {
+          "id": "tsurugi_d2_15",
+          "time_str": "06:32:58",
+          "seconds": 23578,
+          "heading": "深夜の青花場マトリ（バニラ）を返り討ち＆押収青花を根こそぎ強奪",
+          "summary": "青花場へ張りに来たマトリ（バニラ）を返り討ちにし、バニラが他ギャングから押収していた大量の青花を根こそぎ奪ってトレーラーへ搬入。「ハングレとしてのランクが1個上がった」とローレンに凱旋報告した。",
+          "role_id": "other",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "バニラ"
+          ],
+          "heat": 96,
+          "tags": [
+            "神回",
+            "マトリ撃破",
+            "青花強奪"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=6h32m58s"
+        },
+        {
+          "id": "tsurugi_d2_16",
+          "time_str": "06:56:41",
+          "seconds": 25001,
+          "heading": "深夜の薬練り場で叶と合流＆300個練り上げ・ギャング抽選事情を情報交換",
+          "summary": "奪取分を含めた大量の青花を深夜の練り場で300個規模まで一気に加工完了。居合わせた叶から一ノ瀬うるは・白波らむねらの警察枠満員事情や翌日のギャング抽選待ち状況を聞き、Day 3への布石を整えた。",
+          "role_id": "other",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [
+            "ローレン・イロアス",
+            "叶",
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 89,
+          "tags": [
+            "薬練り",
+            "ギャング抽選",
+            "深夜"
+          ],
+          "image": "",
+          "jump_url": "https://www.twitch.tv/videos/2958438412?t=6h56m41s"
+        }
+      ]
+    },
+    {
+      "id": "yt_h8DyHoR6vFc",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "ボッファミ（ギャング候補）",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】アニキ大丈夫っすか俺アニキに一生ついていｋ【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-14T18:03:24+09:00",
+      "duration": "09:02:54",
+      "url": "https://www.youtube.com/watch?v=h8DyHoR6vFc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d2_01",
+          "time_str": "00:00:52",
+          "seconds": 52,
+          "heading": "開幕1分でボドカ異名モノマネ＆即青花ファーム始動",
+          "summary": "配信開始直後から「俺の必殺技は損切り後ろ投げリング」とボドカの異名モノマネで大爆笑を誘い、開始1分で青花採取を開始する効率厨ムーブでDay 2をスタートした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ボドカ"
+          ],
+          "heat": 88,
+          "tags": [
+            "開幕",
+            "爆笑・コメディ",
+            "青花"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=52s"
+        },
+        {
+          "id": "lauren_d2_02",
+          "time_str": "00:49:09",
+          "seconds": 2949,
+          "heading": "輸送車強盗ダウン＆警察に「ボドカに渡された」と責任転嫁",
+          "summary": "輸送車強盗でダウンし、現場で口止めを図りつつも警察の所持品検査で盗んだダイヤモンドとブラックマネーが発覚。「ボドカに渡されてやってこいと言われた」と即座になすりつけを図るも逮捕された。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ボドカ"
+          ],
+          "heat": 87,
+          "tags": [
+            "輸送車強盗",
+            "逮捕",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=2949s"
+        },
+        {
+          "id": "lauren_d2_03",
+          "time_str": "01:22:52",
+          "seconds": 4972,
+          "heading": "16時約束ブッチ追及＆ボドカ・柊ツルギとボッファミ再結成",
+          "summary": "遅れて合流した柊ツルギの手錠バグ言い訳を聞きつつ、「ボドカさん今めっちゃ優しいけど逆に切れてるから」と煽って謝罪会見へ誘導。ボドカからの「昨日約束した16時ファームの件」追及で爆笑の再結成となった。",
+          "role_id": "gang",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 93,
+          "tags": [
+            "ボッファミ",
+            "爆笑・コメディ",
+            "再合流"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=4972s"
+        },
+        {
+          "id": "lauren_d2_04",
+          "time_str": "01:44:56",
+          "seconds": 6296,
+          "heading": "ドリル6本目の柊ツルギを「努力型」と絶賛＆警察待ちぼうけ作戦",
+          "summary": "輸送車強盗でドリルに苦戦する柊ツルギを「お前マジで努力型なんだな」「警察が飽きて帰るくらい時間かけよう」と軽妙にフォローし、6本目での初貫通を祝った。",
+          "role_id": "gang",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 90,
+          "tags": [
+            "輸送車強盗",
+            "ボッファミ",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=6296s"
+        },
+        {
+          "id": "lauren_d2_05",
+          "time_str": "01:57:08",
+          "seconds": 7028,
+          "heading": "報酬3200万換金＆人質ボドカがルパン深読みで逮捕された珍事に爆笑",
+          "summary": "逃走成功して3200万円を換金し「ボッドファミリー」と結束を確認した直後、人質役のボドカが「ルパン変装」と深読みされて逮捕されたことに大爆笑。「ボドカさんが一番16時にログインして練習サーバーしろや」と裏悪口が炸裂した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 93,
+          "tags": [
+            "ボッファミ",
+            "爆笑・コメディ",
+            "悪口界隈"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=7028s"
+        },
+        {
+          "id": "lauren_d2_06",
+          "time_str": "02:44:55",
+          "seconds": 9895,
+          "heading": "パチスロVCR開店列でツルギの列抜けを即告発「さすがに最後尾っすか？」",
+          "summary": "パチスロVCR8156店のグランドオープン一般待機列で、一瞬列を外れた柊ツルギを千燈ゆうひ・歌衣メイカへ即座にチクり「割り込みはご遠慮ください」「問題行動は出禁」の注意を引き出して大笑いした。",
+          "role_id": "gang",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "柊ツルギ",
+            "千燈ゆうひ",
+            "歌衣メイカ"
+          ],
+          "heat": 89,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=9895s"
+        },
+        {
+          "id": "lauren_d2_07",
+          "time_str": "04:00:24",
+          "seconds": 14424,
+          "heading": "ホッパーエラー修理後に不調を疑うツルギに「イブラヒムを信じろ」",
+          "summary": "パチスロVCRで隣り合う兎咲ミミ・柊ツルギらと「熱血コヴァ校」を満喫中、イブラヒム店長によるホッパーエラー修理後に急失速したツルギが「いじられた」と疑い出し、「イブラヒムを信用しよう」と笑い飛ばした。",
+          "role_id": "gang",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "柊ツルギ",
+            "イブラヒム",
+            "兎咲ミミ"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "熱血コヴァ校",
+            "ホッパーエラー"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=14424s"
+        },
+        {
+          "id": "lauren_d2_08",
+          "time_str": "04:19:18",
+          "seconds": 15558,
+          "heading": "「レッツゲリ兄弟」爆誕＆橘ひなの・花芽なずなとのLoL実況風チェイス",
+          "summary": "警察に追われる中、柊ツルギと「これマジのレッツゲリ」と叫びながら限界寸前の車体で逃走。「アジールで行く」「ムンドとヨリック来た、ガンク来た！」とLoL用語全開の掛け合いでチェイスを盛り上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "柊ツルギ",
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 95,
+          "tags": [
+            "神回",
+            "カーチェイス",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=15558s"
+        },
+        {
+          "id": "lauren_d2_09",
+          "time_str": "04:37:50",
+          "seconds": 16670,
+          "heading": "警察に追い詰められ「ツルギを売るから逃して」とスーパー裏切りドッキリ",
+          "summary": "橘ひなのらに捕まりかけたローレンが「ツルギを売るから許して」と交渉し、素材不足を口実にスーパーへツルギを呼び出す裏切り計画を敢行。しかし直前でバレて逆に2人で逃げるドタバタ劇となった。",
+          "role_id": "gang",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "柊ツルギ",
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 91,
+          "tags": [
+            "裏切りドッキリ",
+            "警察",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=16670s"
+        },
+        {
+          "id": "lauren_d2_10",
+          "time_str": "05:55:28",
+          "seconds": 21328,
+          "heading": "ボドカ「ローバQ後ろ投げ」炸裂＆止まらない悪口早口詠唱",
+          "summary": "強盗現場で味方を置いて1人で逃げたボドカに対し、「ファイトオーダーからのローバQ後ろ投げ！」と大爆笑。直後に「ひげ割り込み自語り…味方置き去りローバQ後ろ投げご意見番」とノンストップの悪口早口詠唱を炸裂させた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "ボドカ",
+            "柊ツルギ"
+          ],
+          "heat": 95,
+          "tags": [
+            "神回",
+            "ローバQ",
+            "悪口界隈"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=21328s"
+        },
+        {
+          "id": "lauren_d2_11",
+          "time_str": "06:42:12",
+          "seconds": 24132,
+          "heading": "「悪口界隈Tier表」論争＆ツルギに「お前はど悪口界隈」と認定",
+          "summary": "悪口界隈の序列を「ボドカ・ビジュ・ツルギ」と分析しつつ、自分は「コラボ相手に合わせるタイプ」と主張。便乗しようとするツルギを「お前は酸素でしょ悪口」と一刀両断した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 91,
+          "tags": [
+            "悪口界隈",
+            "雑談",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=24132s"
+        },
+        {
+          "id": "lauren_d2_12",
+          "time_str": "07:18:30",
+          "seconds": 26310,
+          "heading": "ツルギのマトリ（バニラ）返り討ち＆押収青花強奪報告に「お前神だ」",
+          "summary": "青花場でマトリ（バニラ）を撃破して押収青花を根こそぎ奪いトレーラーへ運び込んだツルギの戦果報告を受け、「お前神だ！」と大興奮。そのまま放置車両のトランク漁り＆深夜の叶同席薬練りへと繋げた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_matori_robaq_chaos",
+          "involved": [
+            "柊ツルギ",
+            "バニラ"
+          ],
+          "heat": 94,
+          "tags": [
+            "マトリ撃破",
+            "青花強奪",
+            "神回"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=26310s"
+        },
+        {
+          "id": "lauren_d2_13",
+          "time_str": "07:42:10",
+          "seconds": 27730,
+          "heading": "深夜の薬練り場で叶と合流しギャング抽選＆警察枠事情を共有",
+          "summary": "大量の青花を練り上げる深夜の拠点で叶と遭遇。一ノ瀬うるは・白波らむねらが警察満員から進路を模索している話や、翌日のギャング設立抽選の行方について情報交換した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [
+            "柊ツルギ",
+            "叶",
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 88,
+          "tags": [
+            "薬練り",
+            "ギャング抽選",
+            "叶"
+          ],
+          "image": "https://i.ytimg.com/vi/h8DyHoR6vFc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h8DyHoR6vFc&t=27730s"
+        }
+      ]
+    },
+    {
+      "id": "yt_DU3d3Murhlk",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店長）",
+      "character_name": "アブラハム",
+      "channel": "イブラヒム【にじさんじ】",
+      "title": "【VCR STORY│GTA】様子見していこう②【イブラヒム/にじさんじ】",
+      "start_iso": "2026-12-14T18:46:11+09:00",
+      "duration": "08:17:56",
+      "url": "https://www.youtube.com/watch?v=DU3d3Murhlk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ibrahim_d2_01",
+          "time_str": "02:00:18",
+          "seconds": 7218,
+          "heading": "パチスロVCR8156店グランドオープン前の抽選＆一般入場列を統括",
+          "summary": "21:00のグランドオープンを前に千燈ゆうひらと連携して抽選列・一般入場列を形成。1番を引いた客を祝福しつつ「ご飯がなくなったら死ぬけど救急隊もいます」とカジノさながらの接客で開店の雰囲気を盛り上げた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "千燈ゆうひ",
+            "歌衣メイカ"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "店長"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=7218s"
+        },
+        {
+          "id": "ibrahim_d2_02",
+          "time_str": "02:16:11",
+          "seconds": 8171,
+          "heading": "ついにグランドオープン入場開始！満席のホールで接客に奔走",
+          "summary": "押し寄せる客へ「押さないでください、転倒の恐れがあります」と声を掛けながら抽選組・一般組を順次入場。「まだ台ございますよ！」と大盛況のホールを駆け回り、夢のパチスロ店を始動させた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "千燈ゆうひ",
+            "歌衣メイカ"
+          ],
+          "heat": 93,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "満員御礼"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=8171s"
+        },
+        {
+          "id": "ibrahim_d2_03",
+          "time_str": "02:48:17",
+          "seconds": 10097,
+          "heading": "「渋谷ハルが1000ゲームはまってレバー強打してる」通報＆地獄の現場確認",
+          "summary": "客から「隣の渋谷ハルさんがレバー強打してる」と報告を受け駆けつけると、1000回転超えの超大ハマリに絶望する渋谷ハルの姿が。「6でもたまに600行くもんね」と苦笑いしつつホール対応に追われた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "渋谷ハル",
+            "千燈ゆうひ"
+          ],
+          "heat": 94,
+          "tags": [
+            "パチスロVCR",
+            "爆笑・コメディ",
+            "1000回転ハマリ"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=10097s"
+        },
+        {
+          "id": "ibrahim_d2_04",
+          "time_str": "03:39:50",
+          "seconds": 13190,
+          "heading": "Kamito＆叶へ「イブ店長@8156店」バーディ公式アカウントを全力布教",
+          "summary": "「熱血コヴァ校」を絶賛する叶とKamitoを前に、「バーディ入れてます？絶対入れて！」と自身の店舗公式アカウントを熱烈営業。フォロワーを増やしつつ翌日の来店を約束させた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "Kamito",
+            "叶"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "バーディ",
+            "営業"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=13190s"
+        },
+        {
+          "id": "ibrahim_d2_05",
+          "time_str": "04:03:50",
+          "seconds": 14630,
+          "heading": "ホッパーエラー連発＆筐体へ発砲する暴れ客に「出禁です」対応",
+          "summary": "ホッパーエラーが相次ぐ中、ついに筐体へ向けて発砲した客に対し「お客様、今発砲されましたよね筐体に、出禁です」と即座にツッコミ。カオス極まる初日ホールを軽快に捌き切った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 91,
+          "tags": [
+            "パチスロVCR",
+            "ホッパーエラー",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=14630s"
+        },
+        {
+          "id": "ibrahim_d2_06",
+          "time_str": "04:51:58",
+          "seconds": 17518,
+          "heading": "大当たり中に食事を忘れて餓死する客が続出「当たってる時にやめられなくて」",
+          "summary": "スロット台に座ったまま餓死ダウンする客が発生し、「お客様本当に何してんすか！」と駆け寄るイブラヒム。「当たってる時にやめるわけにはいかなくて…」というパチンカー魂あふれる言い訳に爆笑した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 89,
+          "tags": [
+            "パチスロVCR",
+            "餓死",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/DU3d3Murhlk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DU3d3Murhlk&t=17518s"
+        }
+      ]
+    },
+    {
+      "id": "yt_RgrzZjygf8w",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "police",
+      "faction": "LSPD（警察）",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】警察頑張るぞ!(^^)!【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-14T18:43:29+09:00",
+      "duration": "08:21:46",
+      "url": "https://www.youtube.com/watch?v=RgrzZjygf8w",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d2_01",
+          "time_str": "03:36:14",
+          "seconds": 12974,
+          "heading": "パトカー泥棒ローレン＆ツルギの煽り電話に逆ジオゲッサー追跡",
+          "summary": "「指名手配は負け認めですよね？」と煽り電話をかけてきたローレン＆ツルギに対し、再通話で背景のヒントを引き出し「ジオゲッサーすぎる！西海岸の犯罪クラフト場だ！」と居場所を特定して追跡を開始した。",
+          "role_id": "police",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "花芽なずな"
+          ],
+          "heat": 94,
+          "tags": [
+            "警察",
+            "カーチェイス",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/RgrzZjygf8w/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RgrzZjygf8w&t=12974s"
+        },
+        {
+          "id": "hinano_d2_02",
+          "time_str": "03:42:33",
+          "seconds": 13353,
+          "heading": "花芽なずなと連携しレッツゲリ兄弟を猛追「しつこいぞひなの！」の応酬",
+          "summary": "花芽なずなと共に逃走するローレン＆ツルギを執念のドライブで追い詰め、「観念しなさい！」「しつこいぞひなのは！」と熱い掛け合いを展開。エンジン限界寸前までデッドヒートを繰り広げた。",
+          "role_id": "police",
+          "event_id": "evt_day2_retsugeri_chase",
+          "involved": [
+            "花芽なずな",
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 93,
+          "tags": [
+            "警察",
+            "カーチェイス",
+            "花芽なずな"
+          ],
+          "image": "https://i.ytimg.com/vi/RgrzZjygf8w/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RgrzZjygf8w&t=13353s"
+        },
+        {
+          "id": "hinano_d2_03",
+          "time_str": "04:36:10",
+          "seconds": 16570,
+          "heading": "Kamitoからの警察検挙率調査電話「デュークは雑魚っぱやね」",
+          "summary": "インパウンド業務中にKamitoから「警察34人いるけど検挙率どんなもん？」と取材電話。「割と全然逃げられてる」「デュークは50%って言ってた」「あいつは雑魚っぱやね」と息の合った毒舌トークを交わした。",
+          "role_id": "police",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "Kamito",
+            "デューク",
+            "花芽なずな"
+          ],
+          "heat": 89,
+          "tags": [
+            "警察",
+            "電話取材",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/RgrzZjygf8w/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RgrzZjygf8w&t=16570s"
+        },
+        {
+          "id": "hinano_d2_04",
+          "time_str": "05:03:01",
+          "seconds": 18181,
+          "heading": "花芽なずな直伝の警察ヘリ・サーマル索敵＆大型強盗部屋ポジション修行",
+          "summary": "将来の大型犯罪に備え、花芽なずなの指導のもと警察ヘリの高度調整とサーマル視界の点を読み取る訓練を実施。「1番部屋」「最強部屋」の位置関係を叩き込み、空の索敵スキルを磨いた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "花芽なずな"
+          ],
+          "heat": 85,
+          "tags": [
+            "警察",
+            "ヘリ訓練",
+            "花芽なずな"
+          ],
+          "image": "https://i.ytimg.com/vi/RgrzZjygf8w/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RgrzZjygf8w&t=18181s"
+        }
+      ]
+    },
+    {
+      "id": "yt_43mjjtWy_n0",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "市民/探索",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃2 今日には今日の風が吹く | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-14T21:41:53+09:00",
+      "duration": "05:19:32",
+      "url": "https://www.youtube.com/watch?v=43mjjtWy_n0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d2_01",
+          "time_str": "00:43:47",
+          "seconds": 2627,
+          "heading": "パチスロVCR前でイブラヒム店長＆Kamitoとバーディ公式アカウント登録",
+          "summary": "「みんながいない時に1人でこっそり熱血コヴァ校を打ちに来るよ」とイブラヒム店長へ宣言。イブラヒムの熱烈な勧めに応じ、Kamitoと共にバーディを導入して公式アカウントをフォローした。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "Kamito"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "バーディ",
+            "交流"
+          ],
+          "image": "https://i.ytimg.com/vi/43mjjtWy_n0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=43mjjtWy_n0&t=2627s"
+        },
+        {
+          "id": "kanae_d2_02",
+          "time_str": "01:25:57",
+          "seconds": 5157,
+          "heading": "神楽めあの「SHAKAさんと結婚式挙げることになった」宣言に祝福コント",
+          "summary": "車両ガチャ現場で神楽めあから突然「私釈迦さんと結婚式挙げることになったから！」と宣言され、「この度は本当におめでとうございます」「いい子なので大切にしてあげてください」と即座に乗っかる祝福コントを展開した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "神楽めあ",
+            "SHAKA"
+          ],
+          "heat": 90,
+          "tags": [
+            "爆笑・コメディ",
+            "神楽めあ",
+            "車両ガチャ"
+          ],
+          "image": "https://i.ytimg.com/vi/43mjjtWy_n0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=43mjjtWy_n0&t=5157s"
+        },
+        {
+          "id": "kanae_d2_03",
+          "time_str": "04:03:20",
+          "seconds": 14600,
+          "heading": "深夜の薬練り場でローレン・柊ツルギと合流しギャング進路を相談",
+          "summary": "白波らむね・一ノ瀬うるはの手伝いで訪れた薬練り場でローレン・柊ツルギと合流。警察枠が即満員になった経緯や、明日のギャング抽選結果を待つ現在の立ち位置を和やかに共有した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "一ノ瀬うるは",
+            "白波らむね"
+          ],
+          "heat": 88,
+          "tags": [
+            "薬練り",
+            "ギャング抽選",
+            "深夜"
+          ],
+          "image": "https://i.ytimg.com/vi/43mjjtWy_n0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=43mjjtWy_n0&t=14600s"
+        },
+        {
+          "id": "kanae_d2_04",
+          "time_str": "04:55:52",
+          "seconds": 17752,
+          "heading": "自慢のバイク「シノビ」試乗で水ポチャ即落ち「いいオチだった」",
+          "summary": "サーバー終了直前、新たに購入したバイク「シノビ」を試乗させたところ勢い余ってそのまま水ポチャ水没。「もう人生終わったかと思った」と焦る相手に「サーバー終われば明日ガレージに戻るよ、いいオチだった」と優しく笑った。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 89,
+          "tags": [
+            "バイク",
+            "ハプニング",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/43mjjtWy_n0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=43mjjtWy_n0&t=17752s"
+        }
+      ]
+    },
+    {
+      "id": "yt_s7PVYzki-Rs",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "市民/探索（警察・ギャング模索中）",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】今日は何をしようｶﾅ❓【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-14T18:15:35+09:00",
+      "duration": "08:18:54",
+      "url": "https://www.youtube.com/watch?v=s7PVYzki-Rs",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d2_01",
+          "time_str": "00:35:35",
+          "seconds": 2135,
+          "heading": "Kamitoの煽り電話でしぼむ神楽めあを目撃「女の子にそこまで煽るやついるんや」",
+          "summary": "合流した神楽めあが元気なく落ち込んでいる理由を尋ねると、直前のチェイスでKamitoから「追ってないの？追えてないの？」と煽られ続けたと判明。「すごい、こんなに元気なさそうなのにまだ煽ってる」と爆笑した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_mea_chase",
+          "involved": [
+            "神楽めあ",
+            "Kamito",
+            "白波らむね"
+          ],
+          "heat": 91,
+          "tags": [
+            "爆笑・コメディ",
+            "神楽めあ",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/s7PVYzki-Rs/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=s7PVYzki-Rs&t=2135s"
+        },
+        {
+          "id": "uruha_d2_02",
+          "time_str": "00:50:14",
+          "seconds": 3014,
+          "heading": "Kamito引率で白波らむねと地下炭鉱バイト初体験",
+          "summary": "「ここだったんだ、Kamitoさんに連れてきてもらってよかった」と白波らむねと共に初めて地下炭鉱へ。つるはし購入から作業服着替え、エレベーター降下まで教わりながら3人パーティー採掘に挑んだ。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "Kamito",
+            "白波らむね"
+          ],
+          "heat": 87,
+          "tags": [
+            "地下炭鉱",
+            "バイト",
+            "パーティー"
+          ],
+          "image": "https://i.ytimg.com/vi/s7PVYzki-Rs/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=s7PVYzki-Rs&t=3014s"
+        },
+        {
+          "id": "uruha_d2_03",
+          "time_str": "02:02:43",
+          "seconds": 7363,
+          "heading": "8105売人でKamito・白波らむねと薬を一斉売却し1500万円獲得",
+          "summary": "炭鉱インゴットと青花から作った薬を8105売人へ持ち込み、3人揃って「せーの」で一斉売却。「40個ぐらいで1500万になった！めっちゃ稼げるんだけど」と破格の効率に目を輝かせた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_coalmine_blueflower_trio",
+          "involved": [
+            "Kamito",
+            "白波らむね"
+          ],
+          "heat": 88,
+          "tags": [
+            "青花",
+            "薬売却",
+            "金策"
+          ],
+          "image": "https://i.ytimg.com/vi/s7PVYzki-Rs/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=s7PVYzki-Rs&t=7363s"
+        },
+        {
+          "id": "uruha_d2_04",
+          "time_str": "03:09:57",
+          "seconds": 11397,
+          "heading": "車両ガチャで超高レア「ミシック（X80プロト）」神引き＆記念撮影会",
+          "summary": "白波らむねと回した車両ガチャでまさかのミシック枠「X80プロト」を引き当てる神引き。「ラムチが当てたことにしていいよ」と記念撮影するも、リスナーから「正面アングルはセンスがない」と総ツッコミを受けた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "白波らむね"
+          ],
+          "heat": 92,
+          "tags": [
+            "車両ガチャ",
+            "ミシック",
+            "神引き"
+          ],
+          "image": "https://i.ytimg.com/vi/s7PVYzki-Rs/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=s7PVYzki-Rs&t=11397s"
+        },
+        {
+          "id": "uruha_d2_05",
+          "time_str": "03:25:36",
+          "seconds": 12336,
+          "heading": "ATM強盗でロープが引っかかり警察へ「車がATMに引っかかって困ってるんです」",
+          "summary": "「絶対捕まらない」との噂を検証すべく白波らむねとATM引っこ抜き強盗へ挑むも、運悪く警察が即到着。「ATMに車が引っかかっちゃってマジ困ってるんです」と苦し紛れの白市民演技で乗り切ろうとして大爆笑になった。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "白波らむね"
+          ],
+          "heat": 90,
+          "tags": [
+            "ATM強盗",
+            "爆笑・コメディ",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/s7PVYzki-Rs/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=s7PVYzki-Rs&t=12336s"
+        }
+      ]
+    },
+    {
+      "id": "yt__GI7VRoXj6Q",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店員）",
+      "character_name": "",
+      "channel": "千燈ゆうひ",
+      "title": "【VCR STORY】パチスロVCR8156店初出勤！！！！【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "start_iso": "2026-12-14T18:20:13+09:00",
+      "duration": "03:30:56",
+      "url": "https://www.youtube.com/watch?v=_GI7VRoXj6Q",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yuuhi_d2_01",
+          "time_str": "01:20:21",
+          "seconds": 4821,
+          "heading": "パチスロVCR初出勤＆イブラヒム・歌衣メイカと抽選システム最終テスト",
+          "summary": "サンタコス制服を整えてパチスロVCR8156店へ初出勤。イブラヒム店長・歌衣メイカ副店長と共に「まとめて参加確認→即時抽選」の導線を3人で実地テストし、20:30締切の本番スケジュールを固めた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 87,
+          "tags": [
+            "パチスロVCR",
+            "初出勤",
+            "開店準備"
+          ],
+          "image": "https://i.ytimg.com/vi/_GI7VRoXj6Q/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_GI7VRoXj6Q&t=4821s"
+        },
+        {
+          "id": "yuuhi_d2_02",
+          "time_str": "02:39:55",
+          "seconds": 9595,
+          "heading": "グランドオープン入場誘導「走らずゆっくり進んでください！」大盛況対応",
+          "summary": "21:00の開店を迎え、整理番号1番から順番に客を誘導。「揉めないでください」「走らずゆっくり進んでください」「押さないでください！」と本物のホール店員さながらの丁寧なアナウンスで長蛇の列を捌き切った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "接客"
+          ],
+          "image": "https://i.ytimg.com/vi/_GI7VRoXj6Q/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_GI7VRoXj6Q&t=9595s"
+        },
+        {
+          "id": "yuuhi_d2_03",
+          "time_str": "02:59:53",
+          "seconds": 10793,
+          "heading": "チーター台ホッパーエンプティ連発地獄を全力メダル補充で奔走",
+          "summary": "開店直後から看板機種「チーター」でベル成立のたびにホッパーエンプティが頻発するトラブルが発生。「お待たせいたしました、今補充いたします！」と店内を走り回り、座ったまま補充する応急処置で客を支え続けた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "ホッパーエラー",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/_GI7VRoXj6Q/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_GI7VRoXj6Q&t=10793s"
+        }
+      ]
+    },
+    {
+      "id": "yt_uCLMXZ18Hfw",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（副店長）",
+      "character_name": "",
+      "channel": "メイカちゃんねる",
+      "title": "【VCR STORY】パチスロ副店長。オープン前作業【歌衣メイカ】",
+      "start_iso": "2026-12-14T18:09:11+09:00",
+      "duration": "03:40:37",
+      "url": "https://www.youtube.com/watch?v=uCLMXZ18Hfw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "meika1_d2_01",
+          "time_str": "01:05:26",
+          "seconds": 3926,
+          "heading": "「じゃんじゃんバリバリ！」開店前マイクパフォーマンス猛特訓",
+          "summary": "パチンコ店内放送を参考に「さあさあ皆様いらっしゃいませ！じゃんじゃんバリバリ！右を見てもスロット、左を見てもスロット」と迫真の開店前アナウンスを練習し、副店長としての気合を注入した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "千燈ゆうひ"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "開店準備",
+            "副店長"
+          ],
+          "image": "https://i.ytimg.com/vi/uCLMXZ18Hfw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=uCLMXZ18Hfw&t=3926s"
+        },
+        {
+          "id": "meika1_d2_02",
+          "time_str": "02:40:23",
+          "seconds": 9623,
+          "heading": "開店列の割り込み騒動へ応援出動＆整理番号1〜19番を次々点呼",
+          "summary": "待機列で発生した柊ツルギらの割り込み騒動に「応援お願いします！」「問題発生しますと出禁になります」とマイク片手に出動。そのまま再整列の番号点呼を手際よく仕切った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "千燈ゆうひ"
+          ],
+          "heat": 89,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "整列"
+          ],
+          "image": "https://i.ytimg.com/vi/uCLMXZ18Hfw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=uCLMXZ18Hfw&t=9623s"
+        },
+        {
+          "id": "meika1_d2_03",
+          "time_str": "02:55:15",
+          "seconds": 10515,
+          "heading": "満員のホールで「じゃんじゃんバリバリ！」本番グランドオープン宣言",
+          "summary": "練習の成果を解き放ち、大勢の客が詰めかけた店内で「本日ここに堂々開店いたしましたVCR8156！コインを入れてレバーを叩いてじゃんじゃんバリバリ！」と高らかにグランドオープンを宣言した。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "千燈ゆうひ"
+          ],
+          "heat": 92,
+          "tags": [
+            "パチスロVCR",
+            "グランドオープン",
+            "神回"
+          ],
+          "image": "https://i.ytimg.com/vi/uCLMXZ18Hfw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=uCLMXZ18Hfw&t=10515s"
+        },
+        {
+          "id": "meika1_d2_04",
+          "time_str": "03:35:26",
+          "seconds": 12926,
+          "heading": "チーター全滅で休憩札＆7番台800回転超えハマリを目撃",
+          "summary": "玉詰まり頻発によりチーター全台を稼働停止（休憩札）とした事情を客へ謝罪しつつ、管理画面から7番台の800回転超えハマリを確認して「結局わかんねえもんだな」と唸った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "千燈ゆうひ",
+            "渋谷ハル"
+          ],
+          "heat": 87,
+          "tags": [
+            "パチスロVCR",
+            "ハプニング",
+            "7番台"
+          ],
+          "image": "https://i.ytimg.com/vi/uCLMXZ18Hfw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=uCLMXZ18Hfw&t=12926s"
+        }
+      ]
+    },
+    {
+      "id": "yt_E1LRYsFPe4U",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（副店長）",
+      "character_name": "",
+      "channel": "メイカちゃんねる",
+      "title": "【VCR STORY】パチスロ副店長。夜勤入ります【歌衣メイカ】",
+      "start_iso": "2026-12-15T00:11:58+09:00",
+      "duration": "02:49:15",
+      "url": "https://www.youtube.com/watch?v=E1LRYsFPe4U",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "meika2_d2_01",
+          "time_str": "01:20:05",
+          "seconds": 4805,
+          "heading": "閉店後振り返り「3000万負けた客の隣で紫宮るなが即当てして爆笑」",
+          "summary": "夜勤閉店後、イブラヒム店長と初日営業を総括。「この設定で3000万負けた客の横で、紫宮がさっと座った瞬間に当てたのが面白すぎた」「やっぱ徳があるんだな」と初日の名場面を笑い合った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "紫宮るな"
+          ],
+          "heat": 86,
+          "tags": [
+            "パチスロVCR",
+            "閉店振り返り",
+            "紫宮るな"
+          ],
+          "image": "https://i.ytimg.com/vi/E1LRYsFPe4U/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=E1LRYsFPe4U&t=4805s"
+        },
+        {
+          "id": "meika2_d2_02",
+          "time_str": "01:30:19",
+          "seconds": 5419,
+          "heading": "運営提案を受け等価営業＆設定5・6導入コストのガチ経営会議",
+          "summary": "運営からの高レート・設定5・6費用調整の提案を受け、イブラヒム店長と本気の経営シミュレーション会議。「今は等価営業で客有利だから、設定6の費用リスクを店側がどう持つか」とDay 3以降の戦略を練り上げた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム"
+          ],
+          "heat": 85,
+          "tags": [
+            "パチスロVCR",
+            "経営会議",
+            "Day3準備"
+          ],
+          "image": "https://i.ytimg.com/vi/E1LRYsFPe4U/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=E1LRYsFPe4U&t=5419s"
+        }
+      ]
+    },
+    {
+      "id": "yt_XiH4iVtuVdI",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "市民/マイニング・闇バイト幹事",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】マイニングシミュレーター VCR STORY day2-2【GTA Ⅴ】",
+      "start_iso": "2026-12-14T20:00:37+09:00",
+      "duration": "07:01:13",
+      "url": "https://www.youtube.com/watch?v=XiH4iVtuVdI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibuhal_d2_01",
+          "time_str": "01:30:27",
+          "seconds": 5427,
+          "heading": "パチスロVCRで900〜1000回転超大ハマリ「1500まで当たらなかったら店長行く」",
+          "summary": "「熱血コヴァ校」で隣が次々当たるのを横目に1人だけ900回転超の無抽選地獄へ突入。「絶対設定1だって！」「この台壊れてる、不具合チケット発行してくるわ」と発狂し、イブラヒム店長にも通報される伝説のハマリ回となった。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム"
+          ],
+          "heat": 95,
+          "tags": [
+            "パチスロVCR",
+            "1000回転ハマリ",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/XiH4iVtuVdI/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=XiH4iVtuVdI&t=5427s"
+        },
+        {
+          "id": "shibuhal_d2_02",
+          "time_str": "01:40:28",
+          "seconds": 6028,
+          "heading": "初日1000ゲームハマリ最速記録を自認＆「天井の恩恵なし」に絶望",
+          "summary": "「初日1000ゲームハマリは誰よりも1人目だろう」「天井の恩恵ないのかよ！」と苦悶しながら、周囲の楽しそうな歓声を羨む悲哀たっぷりの実況でコメント欄を沸かせた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "天井",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/XiH4iVtuVdI/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=XiH4iVtuVdI&t=6028s"
+        },
+        {
+          "id": "shibuhal_d2_03",
+          "time_str": "04:21:33",
+          "seconds": 15693,
+          "heading": "闇アルバイト青花収穫チームで「クリスマスは全員VCR STORYか鍋パか」会議",
+          "summary": "不破湊・叢雲カゲツらと組織的な青花収穫を進める道中、「皆さんはクリスマス何してるんですか？」の質問から全員「VCR STORY配信」と回答。不破湊の「俺んちで鍋パしよう」提案に大盛り上がりした。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_dark_baito_xmas",
+          "involved": [
+            "不破湊",
+            "叢雲カゲツ"
+          ],
+          "heat": 88,
+          "tags": [
+            "青花",
+            "雑談",
+            "クリスマス"
+          ],
+          "image": "https://i.ytimg.com/vi/XiH4iVtuVdI/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=XiH4iVtuVdI&t=15693s"
+        }
+      ]
+    },
+    {
+      "id": "yt_8BUuwXB_bVE",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "飲食店3（出張アイスクリーム屋）",
+      "character_name": "",
+      "channel": "不破 湊 / Fuwa Minato【にじさんじ】",
+      "title": "【VCR STORY】お金を稼ぎますゾ～ｗ【不破湊/にじさんじ】",
+      "start_iso": "2026-12-14T21:01:27+09:00",
+      "duration": "05:59:44",
+      "url": "https://www.youtube.com/watch?v=8BUuwXB_bVE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "fuwa_d2_01",
+          "time_str": "00:35:08",
+          "seconds": 2108,
+          "heading": "「電話1本で駆けつける出張アイスクリーム屋」ストレス解消アイスを売り込み",
+          "summary": "飲食店を切り盛りしつつ「電話1本ですぐに駆けつける出張アイスクリーム屋です」と営業全開。タバコ同等のストレス軽減効果を持つ新作アイスやバーガーを次々さばき、街の胃袋を掴んだ。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 85,
+          "tags": [
+            "飲食店",
+            "出張販売",
+            "営業"
+          ],
+          "image": "https://i.ytimg.com/vi/8BUuwXB_bVE/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=8BUuwXB_bVE&t=2108s"
+        },
+        {
+          "id": "fuwa_d2_02",
+          "time_str": "01:40:12",
+          "seconds": 6012,
+          "heading": "一撃8000万「1000万あみだくじ」参戦＆7000万勝者へ潔く即送金",
+          "summary": "エクス・アルビオ、ぺいんと、魔界ノりりむら総勢8人による1人1000万円賭けのあみだくじへ「俺かけるわ！」と即参戦。2番で惜しくも敗れるも、勝者ID276へ潔く1000万円を即送金して盛り上げた。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "ぺいんと",
+            "エクス・アルビオ",
+            "魔界ノりりむ"
+          ],
+          "heat": 92,
+          "tags": [
+            "あみだくじ",
+            "ギャンブル",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/8BUuwXB_bVE/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=8BUuwXB_bVE&t=6012s"
+        },
+        {
+          "id": "fuwa_d2_03",
+          "time_str": "03:20:42",
+          "seconds": 12042,
+          "heading": "渋谷ハルら闇バイト組と青花収穫＆「24・25日は全員集まって鍋パしよう」",
+          "summary": "渋谷ハル・叢雲カゲツらの青花収穫へ闇バイト参戦しつつ、クリスマスの過ごし方で大談義。「配信すると逆に怪しまれるから、ここにいるメンバー全員で集まって鍋パしよう」と提案して笑いを誘った。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_dark_baito_xmas",
+          "involved": [
+            "渋谷ハル",
+            "叢雲カゲツ"
+          ],
+          "heat": 88,
+          "tags": [
+            "青花",
+            "クリスマス",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/8BUuwXB_bVE/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=8BUuwXB_bVE&t=12042s"
+        },
+        {
+          "id": "fuwa_d2_04",
+          "time_str": "05:10:24",
+          "seconds": 18624,
+          "heading": "1億円で念願の1人乗りヘリ「夢のタケコプター」購入→着地即爆発ダウン",
+          "summary": "貯めた資金で1億円の小型ヘリを購入し「ドラえもん道具来た！夢のタケコプター来た！」と大はしゃぎで集合場所9006へ飛行。しかし着地操作が覚束ずそのまま墜落・仲間ごと巻き込んでダウンし「スタンドバイミー感ある」と爆笑オチをつけた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 93,
+          "tags": [
+            "神回",
+            "ヘリ購入",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/8BUuwXB_bVE/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=8BUuwXB_bVE&t=18624s"
+        }
+      ]
+    },
+    {
+      "id": "yt_VJwvbZaxQhU",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "チーム野菜（ギャング候補）",
+      "character_name": "",
+      "channel": "エクス・アルビオ -Ex Albio-",
+      "title": "あの日を乗り越えてギャングになる覚悟が決まる日！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+      "start_iso": "2026-12-14T18:08:16+09:00",
+      "duration": "08:56:23",
+      "url": "https://www.youtube.com/watch?v=VJwvbZaxQhU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "exalbio_d2_01",
+          "time_str": "02:01:00",
+          "seconds": 7260,
+          "heading": "魔界ノりりむのパトカー盗難がヘリにバレて大パニック「返すからごめんなさい！」",
+          "summary": "青花採取中に魔界ノりりむが乗り回していたパトカーを警察ヘリに上空から捕捉され、「バレた！パトカー泥棒は絶対許さんって言ってる！」と大爆笑しながら必死に返却を促した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_team_yasai_fleeca",
+          "involved": [
+            "魔界ノりりむ",
+            "ぺいんと"
+          ],
+          "heat": 90,
+          "tags": [
+            "チーム野菜",
+            "パトカー",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/VJwvbZaxQhU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VJwvbZaxQhU&t=7260s"
+        },
+        {
+          "id": "exalbio_d2_02",
+          "time_str": "04:30:13",
+          "seconds": 16213,
+          "heading": "「伝説の賭け始まった」不破湊ら巻き込み8人・一撃8000万あみだくじ開催",
+          "summary": "ぺいんと・魔界ノりりむらに不破湊も合流させ、総勢8人×1000万円の「伝説の賭け」あみだくじを仕切り、「1人勝ちガチ？」と大盛り上がりでスーパー前を賭場に変えた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "ぺいんと",
+            "魔界ノりりむ",
+            "不破湊"
+          ],
+          "heat": 91,
+          "tags": [
+            "あみだくじ",
+            "ギャンブル",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/VJwvbZaxQhU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VJwvbZaxQhU&t=16213s"
+        },
+        {
+          "id": "exalbio_d2_03",
+          "time_str": "05:05:42",
+          "seconds": 18342,
+          "heading": "車両ガチャで「300万で買える2000万のハバネロ」を引き当て待ち受け願掛け",
+          "summary": "チーム野菜で1億4000万円を分配して車両ガチャ祭りへ突入。2000万円かけて店売り300万円のハバネロを引き当て絶叫し、「待ち受けをメロコにしてなかったからだ」と謎の願掛けに走った。",
+          "role_id": "gang",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "ぺいんと",
+            "魔界ノりりむ",
+            "メロコ"
+          ],
+          "heat": 90,
+          "tags": [
+            "車両ガチャ",
+            "爆笑・コメディ",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/VJwvbZaxQhU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VJwvbZaxQhU&t=18342s"
+        },
+        {
+          "id": "exalbio_d2_04",
+          "time_str": "06:44:44",
+          "seconds": 24284,
+          "heading": "直伝の最強逃走ルートで魔界ノりりむと共にフリーサ銀行全逃げ成功",
+          "summary": "魔界ノりりむと挑んだフリーサ銀行強盗で、自らも警察を振り切りつつ、事前伝授したルートを走り抜けた魔界ノりりむの全逃げ成功を無線で確認。「良かったでしょルート、マジかりりむチェイス成功！」と喜びを爆発させた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_team_yasai_fleeca",
+          "involved": [
+            "魔界ノりりむ",
+            "ぺいんと",
+            "メロコ"
+          ],
+          "heat": 92,
+          "tags": [
+            "フリーサ銀行",
+            "逃走成功",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/VJwvbZaxQhU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VJwvbZaxQhU&t=24284s"
+        }
+      ]
+    },
+    {
+      "id": "yt_G1iHLjom-Qw",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "チーム野菜（ギャング候補）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】とりあえず、お金稼ごっか? DAY.2【ぺいんと】",
+      "start_iso": "2026-12-14T18:01:14+09:00",
+      "duration": "09:02:06",
+      "url": "https://www.youtube.com/watch?v=G1iHLjom-Qw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d2_01",
+          "time_str": "00:50:08",
+          "seconds": 3008,
+          "heading": "輸送車強盗でメロコ「デートしてただけ」人質弁明むなしく罰金750万の初逮捕",
+          "summary": "メロコと挑んだ輸送車強盗で捕まり、メロコが「ぺんちゃんとデートしてただけ！人質だから！」と必死に言い張るも「デートはしてないです」と即否定。罰金750万円の初逮捕となり「かつての仲間にやられた」と嘆いた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_team_yasai_fleeca",
+          "involved": [
+            "メロコ"
+          ],
+          "heat": 90,
+          "tags": [
+            "輸送車強盗",
+            "初逮捕",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/G1iHLjom-Qw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G1iHLjom-Qw&t=3008s"
+        },
+        {
+          "id": "peinto_d2_02",
+          "time_str": "04:40:20",
+          "seconds": 16820,
+          "heading": "一撃8000万あみだくじに「俺の勝ちか」と参戦→ハズレで1000万献上",
+          "summary": "エクス・アルビオ、魔界ノりりむ、不破湊らと8人参加の1000万円あみだくじへ挑み、「ファイヤーしたい！」と祈るも痛恨のハズレ。7000万円の臨時収入を得た勝者へ1000万円を振り込んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "エクス・アルビオ",
+            "魔界ノりりむ",
+            "不破湊"
+          ],
+          "heat": 90,
+          "tags": [
+            "あみだくじ",
+            "ギャンブル",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/G1iHLjom-Qw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G1iHLjom-Qw&t=16820s"
+        },
+        {
+          "id": "peinto_d2_03",
+          "time_str": "05:20:17",
+          "seconds": 19217,
+          "heading": "車両ガチャで手元17万円の破産寸前まで全溶け「ギャンブル向いてないかも」",
+          "summary": "スーパーカーを狙ってチーム野菜と車両ガチャを連打するも、手持ちが17万円まで減る壊滅状態に。「ハスみたいなお金しか残らない」「誕生日おめでとう、金くれ」と悲鳴を上げながら仲間からチケットを集約した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "エクス・アルビオ",
+            "魔界ノりりむ",
+            "メロコ"
+          ],
+          "heat": 91,
+          "tags": [
+            "車両ガチャ",
+            "破産",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/G1iHLjom-Qw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G1iHLjom-Qw&t=19217s"
+        },
+        {
+          "id": "peinto_d2_04",
+          "time_str": "05:35:06",
+          "seconds": 20106,
+          "heading": "「エージェントP」ソロ強盗でエビオ直伝技を披露するも背後ビタ付け追走",
+          "summary": "資金回復のため「エージェントP」と名乗りソロコンビニ強盗へ出撃。初日にエビオが見せた技を真似て鮮やかに飛び出すも、警察に真後ろへ張り付かれ「なんでついてきてんの！こんなカス車のせいでごめんなさい」と絶叫チェイスになった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [],
+          "heat": 88,
+          "tags": [
+            "コンビニ強盗",
+            "カーチェイス",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/G1iHLjom-Qw/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G1iHLjom-Qw&t=20106s"
+        }
+      ]
+    },
+    {
+      "id": "yt_7shE2joSeFM",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "チーム野菜（ギャング候補）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗悪いコトしちゃうもんねっ！！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-14T19:37:27+09:00",
+      "duration": "07:25:51",
+      "url": "https://www.youtube.com/watch?v=7shE2joSeFM",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d2_01",
+          "time_str": "00:50:00",
+          "seconds": 3000,
+          "heading": "パトカー盗難を反省「警察と仲良くなりすぎて友達感覚で車借りてたわ」",
+          "summary": "パトカー無断拝借でバニラら警察から説教を受け、「取ると新人が怒られちゃうから」「ちょっと警察と仲良くなりすぎて距離感間違えた、友達感覚で借りてたわ」と独特の反省コメントで笑いを誘った。",
+          "role_id": "gang",
+          "event_id": "evt_day2_team_yasai_fleeca",
+          "involved": [
+            "バニラ",
+            "エクス・アルビオ"
+          ],
+          "heat": 90,
+          "tags": [
+            "パトカー",
+            "爆笑・コメディ",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/7shE2joSeFM/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7shE2joSeFM&t=3000s"
+        },
+        {
+          "id": "ririmu_d2_02",
+          "time_str": "03:01:02",
+          "seconds": 10862,
+          "heading": "「オールインでしょ！」不破湊・エビオ・ぺいんとらと8人1000万あみだくじ",
+          "summary": "1人1000万円のあみだくじに「オールインでしょ！」とノリノリで参加し、通りかかった不破湊も「当たり前だろ1000万かけるよね」と巻き込んで8人・総額8000万円の大勝負へ発展させた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_amidakuji_gacha",
+          "involved": [
+            "不破湊",
+            "エクス・アルビオ",
+            "ぺいんと"
+          ],
+          "heat": 90,
+          "tags": [
+            "あみだくじ",
+            "ギャンブル",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/7shE2joSeFM/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7shE2joSeFM&t=10862s"
+        },
+        {
+          "id": "ririmu_d2_03",
+          "time_str": "05:15:34",
+          "seconds": 18934,
+          "heading": "「あのルート神！エビオ神！」直伝ルートでフリーサ銀行初全逃げ成功",
+          "summary": "エクス・アルビオと共に挑んだフリーサ銀行強盗で、教えられた高速下抜けルートを完璧に走り切って警察を撒くことに成功。「逃げ切れたかも！あのルート神！嬉しいんだけど！」と大歓喜した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_team_yasai_fleeca",
+          "involved": [
+            "エクス・アルビオ",
+            "ぺいんと",
+            "メロコ"
+          ],
+          "heat": 92,
+          "tags": [
+            "フリーサ銀行",
+            "逃走成功",
+            "チーム野菜"
+          ],
+          "image": "https://i.ytimg.com/vi/7shE2joSeFM/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7shE2joSeFM&t=18934s"
+        }
+      ]
+    },
+    {
+      "id": "yt_d7zo9eIuCS8",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "飲食店5・お寿司ケーキ屋（パティスリーお寿司）",
+      "character_name": "グッドサイエンティスト",
+      "channel": "Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー",
+      "title": "【VCR GTA】２日目！今日はバイトとプール掃除と交友関係広げるぞ！【薬師寺メイ/VCR STORY】",
+      "start_iso": "2026-12-14T19:29:43+09:00",
+      "duration": "07:34:17",
+      "url": "https://www.youtube.com/watch?v=d7zo9eIuCS8",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mei_d2_01",
+          "time_str": "02:35:31",
+          "seconds": 9331,
+          "heading": "Kamitoからの折り返し電話でプール清掃スキルツリー＆バイト手順を教わる",
+          "summary": "初のプール清掃バイトで現地に着くも仕事開始方法が分からず困惑していたところ、Kamitoから折り返し着信。F1メニューの市民コンテンツからスキルツリーを開く手順まで丁寧に教わり、無事プール清掃デビューを果たした。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 88,
+          "tags": [
+            "プール清掃",
+            "バイト",
+            "電話"
+          ],
+          "image": "https://i.ytimg.com/vi/d7zo9eIuCS8/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=d7zo9eIuCS8&t=9331s"
+        },
+        {
+          "id": "mei_d2_02",
+          "time_str": "04:15:25",
+          "seconds": 15325,
+          "heading": "高層ビル屋上ヘリ観光から無謀なダイブ挑戦→即転落ダウン",
+          "summary": "店長コンプサウルスらとヘリ観光で街一番の高層ビル屋上へ降り立ち、「左がちょろくて右がやべえ」と屋上滑り降りに挑戦するも即座に転落死。「すいません落ちちゃいました！」と屋上コントを繰り広げた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "コンプサウルス"
+          ],
+          "heat": 87,
+          "tags": [
+            "ハプニング",
+            "ヘリ",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/d7zo9eIuCS8/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=d7zo9eIuCS8&t=15325s"
+        },
+        {
+          "id": "mei_d2_03",
+          "time_str": "04:25:14",
+          "seconds": 15914,
+          "heading": "お寿司ケーキ屋フーディ星4.6・1位獲得＆「武者カフェ」ライバル視トーク",
+          "summary": "帰還中のヘリで店舗レビューアプリの評価が星4.6で堂々の1位だと判明。「まず武者カフェとかいう店潰さなきゃ」「ちゃんとKamitoさんから許諾も得たのに！」と飲食店ライバル談義で盛り上がった。",
+          "role_id": "citizen",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "コンプサウルス",
+            "Kamito"
+          ],
+          "heat": 88,
+          "tags": [
+            "飲食店",
+            "武者カフェ",
+            "星4.6"
+          ],
+          "image": "https://i.ytimg.com/vi/d7zo9eIuCS8/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=d7zo9eIuCS8&t=15914s"
+        }
+      ]
+    },
+    {
+      "id": "yt_ulK1jPpY-vg",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "ems",
+      "faction": "救急隊",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】今日はパチが来るらしいよお！！【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-14T19:50:59+09:00",
+      "duration": "07:11:43",
+      "url": "https://www.youtube.com/watch?v=ulK1jPpY-vg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d2_01",
+          "time_str": "00:40:37",
+          "seconds": 2437,
+          "heading": "パチスロ抽選で端末操作漏れが発覚し悲鳴「スマホだけじゃダメなの！？」",
+          "summary": "楽しみにしていたパチスロVCR8156店の抽選にスマホだけで申し込んだところ、店頭端末の参加確認が抜けており対象外に。「知らなくてできなかった！」と絶叫しつつ、65台あるから一般入場で並び打ちしようと切り替えた。",
+          "role_id": "ems",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 87,
+          "tags": [
+            "パチスロVCR",
+            "抽選",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/ulK1jPpY-vg/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ulK1jPpY-vg&t=2437s"
+        },
+        {
+          "id": "qpi_d2_02",
+          "time_str": "03:45:08",
+          "seconds": 13508,
+          "heading": "Kamitoを蘇生しつつ過去の理想体型発言を直撃追及「150cm40kg台でしょ？」",
+          "summary": "プール清掃でダウンしたKamitoを蘇生した流れで、「昔のApex配信で言ってた理想体型」をピンポイントで掘り返す直球トークを展開。「細すぎるのは良くない、大人になった」と必死に釈明するKamitoとの掛け合いで沸かせた。",
+          "role_id": "ems",
+          "event_id": "evt_day2_kamito_city_life",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 91,
+          "tags": [
+            "救急隊",
+            "雑談",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/ulK1jPpY-vg/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ulK1jPpY-vg&t=13508s"
+        }
+      ]
+    },
+    {
+      "id": "yt_pnuv_DLIirA",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "ママ友ギャング（候補）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#02 今日は朝一並ぶためにきた 【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-14T18:01:59+09:00",
+      "duration": "06:58:23",
+      "url": "https://www.youtube.com/watch?v=pnuv_DLIirA",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d2_01",
+          "time_str": "02:05:02",
+          "seconds": 7502,
+          "heading": "パチスロ抽選直前に爆発巻き込まれダウン「手が震えてきてます早く起こして！」",
+          "summary": "「朝一並ぶため」に準備していたパチスロVCR8156店の抽選直前、駐車場の爆発事故に巻き込まれてダウン。「パチンコ屋に行かないといけなくて！依存症で手が震えてきてます！」と救急隊へ必死に優先蘇生を懇願した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "爆笑・コメディ",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/pnuv_DLIirA/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=pnuv_DLIirA&t=7502s"
+        },
+        {
+          "id": "mimi_d2_02",
+          "time_str": "04:00:10",
+          "seconds": 14410,
+          "heading": "パチスロVCRでローレン＆ツルギの隣で「熱血コヴァ校」白熱実戦",
+          "summary": "念願のパチスロVCRでローレン・イロアスと柊ツルギのすぐ隣に座り、「監督寝ないで！レインボーになれ！」と「熱血コヴァ校」の演出に一喜一憂しながら長時間実戦を満喫した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 88,
+          "tags": [
+            "パチスロVCR",
+            "熱血コヴァ校",
+            "並び打ち"
+          ],
+          "image": "https://i.ytimg.com/vi/pnuv_DLIirA/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=pnuv_DLIirA&t=14410s"
+        }
+      ]
+    },
+    {
+      "id": "yt_j9QacNHqCtk",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "ママ友ギャング（候補）",
+      "character_name": "",
+      "channel": "英リサ.Hanabusa Lisa",
+      "title": "【VCR STORY】今日はギャンブルやりたい🎶🎶　# 2 【ぶいすぽっ！/英リサ】",
+      "start_iso": "2026-12-14T22:42:44+09:00",
+      "duration": "04:16:51",
+      "url": "https://www.youtube.com/watch?v=j9QacNHqCtk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lisa_d2_01",
+          "time_str": "00:50:33",
+          "seconds": 3033,
+          "heading": "兎咲ミミと青花用バン共同購入直後に殴り合い喧嘩→医療費20万示談",
+          "summary": "兎咲ミミと資金を出し合って大容量バンを購入した直後、駐車場でボコボコに殴り合うトラブルが勃発。「うちが一番最初に殴って喧嘩売ってたの」「足りないだろうけど20万送った」と即座に医療費示談して爆笑した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "兎咲ミミ"
+          ],
+          "heat": 87,
+          "tags": [
+            "ママ友ギャング",
+            "爆笑・コメディ",
+            "バン購入"
+          ],
+          "image": "https://i.ytimg.com/vi/j9QacNHqCtk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9QacNHqCtk&t=3033s"
+        },
+        {
+          "id": "lisa_d2_02",
+          "time_str": "03:10:14",
+          "seconds": 11414,
+          "heading": "ギャング抽選枠が4→5枠（20組中5枠）へ拡大された看板を兎咲ミミと確認",
+          "summary": "翌日のギャングあみだくじに向けて現地を確認すると、応募殺到に伴い抽選枠が4枠から5枠へ増加。「20枠中5枠だから結局1/4か！」と気づきつつ、当選後のメンバー構成に胸を膨らませた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [
+            "兎咲ミミ"
+          ],
+          "heat": 90,
+          "tags": [
+            "ギャング抽選",
+            "ママ友ギャング",
+            "速報"
+          ],
+          "image": "https://i.ytimg.com/vi/j9QacNHqCtk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9QacNHqCtk&t=11414s"
+        },
+        {
+          "id": "lisa_d2_03",
+          "time_str": "03:45:29",
+          "seconds": 13529,
+          "heading": "薬練り場で警察経験者へ「シングルマザーだから裏から社会を変えたい」RP",
+          "summary": "薬練り場で居合わせた相手に「公務員の給料じゃシングルマザーはやっていけない、子育てしやすい社会を裏から変えたい」「ミミさんだけが唯一一緒に育ててくれる友達」と迫真のママ友RPを披露した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "兎咲ミミ"
+          ],
+          "heat": 88,
+          "tags": [
+            "ママ友ギャング",
+            "RP",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/j9QacNHqCtk/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9QacNHqCtk&t=13529s"
+        }
+      ]
+    },
+    {
+      "id": "yt_aLc0bvEUvZY",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "フリー（ギャング就活中）",
+      "character_name": "",
+      "channel": "藍沢エマ / Aizawa Ema",
+      "title": "【VCR STORY】#2 おっ【ぶいすぽっ！/ 藍沢エマ】",
+      "start_iso": "2026-12-14T18:09:04+09:00",
+      "duration": "08:54:49",
+      "url": "https://www.youtube.com/watch?v=aLc0bvEUvZY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ema_d2_01",
+          "time_str": "01:30:02",
+          "seconds": 5402,
+          "heading": "念願のマイホーム購入！内装6000万に驚き「汚ねえ家1500万でいいです」",
+          "summary": "物件購入に踏み切りマイホームを獲得。いつかハウジングに凝りたいと夢を語るも、「普通の家6000万、汚ねえ家1500万」の内装価格表を見て即座に「汚ねえ家でいいです！」と堅実な決断を下した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [],
+          "heat": 86,
+          "tags": [
+            "ハウジング",
+            "マイホーム",
+            "金策"
+          ],
+          "image": "https://i.ytimg.com/vi/aLc0bvEUvZY/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=aLc0bvEUvZY&t=5402s"
+        },
+        {
+          "id": "ema_d2_02",
+          "time_str": "02:50:50",
+          "seconds": 10250,
+          "heading": "ギャング応募枠5枠拡大を発見＆初めてのギャング就活ムーブに大悩み",
+          "summary": "自身は応募していなかったためギャング就活を進める中、くじの応募枠が5枠へ増えた告知を発見。「複数お声がけした方がいいのかな？こういうの初めてすぎてムーブが分からない」と就活に頭を悩ませた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [],
+          "heat": 88,
+          "tags": [
+            "ギャング抽選",
+            "就活",
+            "Day3準備"
+          ],
+          "image": "https://i.ytimg.com/vi/aLc0bvEUvZY/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=aLc0bvEUvZY&t=10250s"
+        },
+        {
+          "id": "ema_d2_03",
+          "time_str": "04:52:02",
+          "seconds": 17522,
+          "heading": "白波らむね・兎咲ミミらぶいすぽ勢ギャンボス候補へ就活直電ラッシュ",
+          "summary": "「結果出てからだと遅いかな」と勇気を出して白波らむねへ電話し、続いて兎咲ミミへも「もし受かったら考えてもらえたら…」と就活アピールを敢行。Day 3の抽選発表へ向けた布石を打った。",
+          "role_id": "gang",
+          "event_id": "evt_day2_gang_lottery_expansion",
+          "involved": [
+            "白波らむね",
+            "兎咲ミミ"
+          ],
+          "heat": 87,
+          "tags": [
+            "ギャング抽選",
+            "就活",
+            "ぶいすぽ"
+          ],
+          "image": "https://i.ytimg.com/vi/aLc0bvEUvZY/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=aLc0bvEUvZY&t=17522s"
+        }
+      ]
+    },
+    {
+      "id": "yt_U8NPJZ4Xhm0",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "ギャング候補（ブースティング）",
+      "character_name": "",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "title": "【VCR STORY】初雪【小柳ロウ/にじさんじ】",
+      "start_iso": "2026-12-14T18:05:46+09:00",
+      "duration": "08:55:36",
+      "url": "https://www.youtube.com/watch?v=U8NPJZ4Xhm0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "koyanagi_d2_01",
+          "time_str": "02:26:03",
+          "seconds": 8763,
+          "heading": "「父ちゃんはもう長くないんだ」父娘コンビニ強盗RP→娘に放置されオチ",
+          "summary": "コンビニ強盗へ挑む相手と即興で「父ちゃんの医療費を稼ぐ娘」RPを開始。人質確保の手順を優しく見守るも、最後に「死んだのに普通にコンビニ優先！俺コンビニよりティア低い」とツッコんで笑わせた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [],
+          "heat": 88,
+          "tags": [
+            "RP",
+            "コンビニ強盗",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/U8NPJZ4Xhm0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=U8NPJZ4Xhm0&t=8763s"
+        },
+        {
+          "id": "koyanagi_d2_02",
+          "time_str": "05:25:36",
+          "seconds": 19536,
+          "heading": "ブースティングタブレットにS+レゴカー出現！爆速レベル上げ周回へ",
+          "summary": "車両解体ブースティングを黙々と周回する中、ボブから「S+のレゴの車が出てるよ」と連絡を受け画面を確認。「ガチで欲しい！爆速で回すっすわ」とレベル36目標へアクセル全開となった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [],
+          "heat": 86,
+          "tags": [
+            "ブースティング",
+            "S+車両",
+            "周回"
+          ],
+          "image": "https://i.ytimg.com/vi/U8NPJZ4Xhm0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=U8NPJZ4Xhm0&t=19536s"
+        }
+      ]
+    },
+    {
+      "id": "yt_7ux4he6mvaU",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "gang",
+      "faction": "ギャング候補（渋谷ハル組）",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】今日は何の日 day2【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-14T18:03:06+09:00",
+      "duration": "08:58:47",
+      "url": "https://www.youtube.com/watch?v=7ux4he6mvaU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d2_01",
+          "time_str": "02:51:13",
+          "seconds": 10273,
+          "heading": "渋谷ハルと念願のスポーツカー「パラゴン」購入＆鉱山ファーム加速",
+          "summary": "貯めた資金を出し合って憧れのスポーツカー「パラゴン」を購入。「お金がなくなりました、仕方ない今日も掘ろうな」と渋谷ハルと誓い合い、赤花・白花物件も確保して機動力ある金策体制を築いた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_dark_baito_xmas",
+          "involved": [
+            "渋谷ハル"
+          ],
+          "heat": 86,
+          "tags": [
+            "車購入",
+            "パラゴン",
+            "金策"
+          ],
+          "image": "https://i.ytimg.com/vi/7ux4he6mvaU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7ux4he6mvaU&t=10273s"
+        },
+        {
+          "id": "kagetsu_d2_02",
+          "time_str": "03:50:02",
+          "seconds": 13802,
+          "heading": "パチスロVCR見学で14番台の柊ツルギ遭遇＆ハイエナ戦略トーク",
+          "summary": "大賑わいのパチスロVCR8156店へ立ち寄り、14番台で打つ柊ツルギや仲間たちの稼働を見学。「ギャンブル詳しくないけどハイエナするなら後半」と独自の理論を展開して笑わせた。",
+          "role_id": "gang",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "柊ツルギ"
+          ],
+          "heat": 85,
+          "tags": [
+            "パチスロVCR",
+            "見学",
+            "ハイエナ"
+          ],
+          "image": "https://i.ytimg.com/vi/7ux4he6mvaU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7ux4he6mvaU&t=13802s"
+        },
+        {
+          "id": "kagetsu_d2_03",
+          "time_str": "06:00:21",
+          "seconds": 21621,
+          "heading": "闇アルバイト青花収穫中にモンド・バニラ巡回＆手荷物検査ピンチ",
+          "summary": "渋谷ハル・不破湊らと進めた闇アルバイト青花採取の最中、モンドやバニラら警察が立て続けに巡回。「1人空腹でダウンした」「バニラさんに手荷物検査受けて終わったかも」とスリル満点の収穫作戦を指揮した。",
+          "role_id": "gang",
+          "event_id": "evt_day2_dark_baito_xmas",
+          "involved": [
+            "渋谷ハル",
+            "不破湊",
+            "Mondo",
+            "バニラ"
+          ],
+          "heat": 88,
+          "tags": [
+            "青花",
+            "闇アルバイト",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/7ux4he6mvaU/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7ux4he6mvaU&t=21621s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3sDLUifwhsc",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "紫宮るな /shinomiya runa",
+      "title": "【 VCR STORY 】本日も【 ぶいすぽっ！/紫宮るな 】",
+      "start_iso": "2026-12-14T17:54:45+09:00",
+      "duration": "09:08:18",
+      "url": "https://www.youtube.com/watch?v=3sDLUifwhsc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "runa_d2_01",
+          "time_str": "02:20:01",
+          "seconds": 8401,
+          "heading": "「ルパン深読みアタック」で車体0%のボドカ修理来店に対応",
+          "summary": "メカニック勤務中、ほぼ全パーツが耐久0%までボコボコになった車でボドカが来店。「人質だったのにルパンカーがいるとか言って死ぬほどアタックされた、警察許せない」と憤るボドカの車を丁寧に修理＆足回り相談に乗った。",
+          "role_id": "mechanic",
+          "event_id": "evt_day2_boddofami_reunion_heist",
+          "involved": [
+            "ボドカ"
+          ],
+          "heat": 89,
+          "tags": [
+            "メカニック",
+            "ボドカ",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/3sDLUifwhsc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3sDLUifwhsc&t=8401s"
+        },
+        {
+          "id": "runa_d2_02",
+          "time_str": "03:35:15",
+          "seconds": 12915,
+          "heading": "パチスロVCRで1回も当たらない客の隣に着席即ビッグボーナス「音量大きくしちゃおうかな」",
+          "summary": "休憩がてら訪れたパチスロVCRで、開店から一度も当たっていない隣の客を横目に着席即ビッグボーナス。「ちょっと音量大きくしちゃおうかな」「当たったことあります？」と無邪気な煽りで周囲を爆笑させた。",
+          "role_id": "mechanic",
+          "event_id": "evt_day2_pachislot_grand_open",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 91,
+          "tags": [
+            "パチスロVCR",
+            "即当たり",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/3sDLUifwhsc/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3sDLUifwhsc&t=12915s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Vt9pNahXtPg",
+      "platform": "youtube",
+      "day": 2,
+      "role_id": "citizen",
+      "faction": "タクシー（エッサホイ車）",
+      "character_name": "",
+      "channel": "ハセシン / HASESHIN",
+      "title": "【VCR STORY】やっほ～！全力前進で街を駆け巡るゾォオ!!!!  今宵も元気を届けに来ました。【ハセシン】",
+      "start_iso": "2026-12-14T20:05:31+09:00",
+      "duration": "06:57:51",
+      "url": "https://www.youtube.com/watch?v=Vt9pNahXtPg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "haseshin_d2_01",
+          "time_str": "02:15:10",
+          "seconds": 8110,
+          "heading": "「ハセシンボイスニトロ搭載！」時速200km爆速エッサホイ車で街中送迎",
+          "summary": "2日目も世界に一台の人力車「エッサホイ車」で島中を爆走。「僕の声によって速度が変わる、ハセシンボイスニトロ搭載で直線最速200km！」とハイテンションな接客と良心的価格で乗客を笑顔にした。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 88,
+          "tags": [
+            "エッサホイ車",
+            "タクシー",
+            "爆笑・コメディ"
+          ],
+          "image": "https://i.ytimg.com/vi/Vt9pNahXtPg/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Vt9pNahXtPg&t=8110s"
+        },
+        {
+          "id": "haseshin_d2_02",
+          "time_str": "03:30:05",
+          "seconds": 12605,
+          "heading": "スーパー駐車場の大爆発に巻き込まれ相棒エッサホイ車が大破→警察インパウンド救出",
+          "summary": "スーパー駐車場の大規模爆発に巻き込まれて唯一無二の人力車が大破し「俺もう仕事できへんねん泣きそう」と絶望。警察に爆速インパウンドを頼み込み、メカニック修理を経て復活を遂げた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [],
+          "heat": 87,
+          "tags": [
+            "エッサホイ車",
+            "ハプニング",
+            "爆発"
+          ],
+          "image": "https://i.ytimg.com/vi/Vt9pNahXtPg/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Vt9pNahXtPg&t=12605s"
+        },
+        {
+          "id": "haseshin_d2_03",
+          "time_str": "05:44:52",
+          "seconds": 20692,
+          "heading": "神成きゅぴから謎の1000万円サプライズ送金「犯人突き止めたらキュピちゃんでした」",
+          "summary": "送迎中に突然口座へ1000万円が振り込まれ、送り主を突き止めたところ救急隊・神成きゅぴからの太っ腹サプライズだったと判明。深夜のレギオン送迎でも横転ギリギリの爆走ドライブで街を沸かせた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "神成きゅぴ"
+          ],
+          "heat": 88,
+          "tags": [
+            "エッサホイ車",
+            "神成きゅぴ",
+            "サプライズ"
+          ],
+          "image": "https://i.ytimg.com/vi/Vt9pNahXtPg/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Vt9pNahXtPg&t=20692s"
         }
       ]
     }
