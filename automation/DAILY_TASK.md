@@ -98,7 +98,7 @@ YouTube自動字幕（`ja.json3`）およびWhisper ASRには**話者分離（�
 
 - `verification` は `own_transcript`、`own_captions`、`verified_offset` のいずれか。
 - `checked_seconds` は `[start, end]`（`own_captions` / `own_transcript` は必ず `start <= topic.seconds <= end` を満たし、`own_captions` は前後文脈確認のため原則120秒幅以上）。
-- `speaker_check` は**必須（Day 2以降、`validate_summary.py` で機械検証）**。なぜ他人の声ではなく本人帰属と判断したか（一人称・独白・応答往復・確定結果・別視点突合の根拠）を具体的に記録します。
+- `speaker_check` は**必須（Day 2以降、`validate_summary.py` で機械検証）**。なぜ他人の声ではなく本人帰属と判断したか（一人称・独白・応答往復・確定結果・別視点突合の根拠）を具体的に記録します。**「広窓で一人称・応答往復および前後文脈の結果との整合を確認」のような定型文だけでは不可**で、そのトピック固有の手がかり（引用した発言とその秒数、呼びかけ→応答の対応、確定した結果のいずれか）を最低1つ含めてください（Day 2監査で118件中91件が定型文のみとなり、第三者が帰属判断を追えなかったため）。
 - `verified_offset` の場合は `offset_anchors` に3点以上の対応時刻も入れます（`validate_summary.py` で機械検証）。
 
 ## 4. マルチPOV事件
