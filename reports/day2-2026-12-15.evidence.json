@@ -9,145 +9,157 @@
       "topic_id": "kamito_d2_01",
       "verification": "own_captions",
       "checked_seconds": [
-        100,
-        195
+        10,
+        230
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "ログイン直後の単独独白(80..227s)で「いきなり死んだ」「無念なり」「蘇生とかってできますかね」と本人発話を一貫確認",
       "note": "本人自動字幕でログイン直後の出血ダウンと蘇生要請を確認"
     },
     {
       "topic_id": "kamito_d2_02",
       "verification": "own_captions",
       "checked_seconds": [
-        695,
-        795
+        625,
+        860
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "676..855sの応答往復で「プール清掃しに来たら店主が死んでた」「僕あのプール清掃のこのバイトの車なんで」とKamito本人・神楽めあの発話を分離確認",
       "note": "本人自動字幕でプール清掃車コンビニ強盗と神楽めあとの応酬を確認"
     },
     {
       "topic_id": "kamito_d2_03",
       "verification": "own_captions",
       "checked_seconds": [
-        1200,
-        1320
+        1150,
+        1390
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "車内単独運転中の独白(1153..1387s)で「神楽だけには捕まりたくない」「俺のホームコース」と本人発話・逃走成功を確認",
       "note": "本人自動字幕で高級住宅街ホームコースでの神楽めあ振り切りを確認"
     },
     {
       "topic_id": "kamito_d2_04",
       "verification": "own_captions",
       "checked_seconds": [
-        1870,
-        1945
+        1788,
+        2025
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "逃走後独白→神楽めあ通話→一ノ瀬通話(1788..2024s)および一ノ瀬視点(2135s)との突合でKamito本人の電話煽りであることを確認",
       "note": "本人自動字幕で電話煽り発言・相手の反応・直後の一ノ瀬会話を確認"
     },
     {
       "topic_id": "kamito_d2_05",
       "verification": "own_captions",
       "checked_seconds": [
-        3775,
-        3895
+        3693,
+        3930
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "一ノ瀬視点(3014s)の「Kamitoさんに連れてきてもらってよかった」と本人案内の往復会話(3770..3930s)で引率役がKamito本人であることを確認",
       "note": "本人自動字幕で地下炭鉱への案内・作業服着替え・パーティー開始を確認"
     },
     {
       "topic_id": "kamito_d2_06",
       "verification": "own_captions",
       "checked_seconds": [
-        4860,
-        4965
+        4787,
+        5016
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "4876s・4913sの「渋ハルさん」呼びかけと「19時半から配信外炭鉱」発言、直後のKamitoプール清掃1位発言(4974..5016s)で話者を分離確認",
       "note": "本人自動字幕で渋谷ハルの合流と19時半からの配信外炭鉱発言を確認"
     },
     {
       "topic_id": "kamito_d2_07",
       "verification": "own_captions",
       "checked_seconds": [
-        5745,
-        5835
+        5679,
+        5915
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "5693s「100%にした後に」5807s「120万くらいもらったらしいわ」5833s「花1とインゴット1で練れる」と後続の薬練り(7650s)の整合を確認",
       "note": "本人自動字幕で炭鉱完了・120万獲得・インゴットの薬練り説明を確認"
     },
     {
       "topic_id": "kamito_d2_08",
       "verification": "own_captions",
       "checked_seconds": [
-        7735,
-        7855
+        7648,
+        7886
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "7740s「Kamito殿でござるか→ええ、私がKamitoだが」と通話後の報告(7840s)「かんせるさんが武者カフェやりたいから許諾を取りに来た」で本人帰属を確認",
       "note": "本人自動字幕でかんせるからの武者カフェ甲冑許諾電話を確認"
     },
     {
       "topic_id": "kamito_d2_09",
       "verification": "own_captions",
       "checked_seconds": [
-        8095,
-        8185
+        8018,
+        8240
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "8106s「のせさんを待とう」〜8229s「じゃあ俺パチンコ行くから」および一ノ瀬視点(7363s)との突合で3人一斉売却を確認",
       "note": "本人自動字幕で8105売人での3人一斉売却と1000万超の換金を確認"
     },
     {
       "topic_id": "kamito_d2_10",
       "verification": "own_captions",
       "checked_seconds": [
-        9115,
+        8580,
         9240
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
-      "note": "本人自動字幕でラッキーコンパス対象外表示と一般入場への切替を確認"
+      "speaker_check": "単独独白(8961..9015s)「いや12番熱っ、現実で良くて40とか50」、9209s「俺も昨日取って今日不安でさっき行ってきた」、9792s「俺は12番」の一貫確認により本人当選を確認（9189sの『参加確認なし対象外』は会話相手の発言として除外）",
+      "note": "本人自動字幕で店頭確認〜12番当選の独白と後続整列での整合を確認"
     },
     {
       "topic_id": "kamito_d2_11",
       "verification": "own_captions",
       "checked_seconds": [
-        9895,
-        10035
+        10450,
+        10680
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
-      "note": "本人自動字幕で甲冑での一般入場待機と抽選番号呼び出しを確認"
+      "speaker_check": "10483s「ちょっとATMだけ」→10535s店員「列外れちゃったんで」→10550..10570sKamito「見てください12番なんですよ、現実でもこんなの引いたことないんです」→10664s「抽選の最後尾でお願いします」の連続往復で本人行動と結果を確認",
+      "note": "本人自動字幕で抽選12番からのATM離脱指摘・懇願・抽選最後尾入場を確認"
     },
     {
       "topic_id": "kamito_d2_12",
       "verification": "own_captions",
       "checked_seconds": [
-        11170,
-        11310
+        10670,
+        11365
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
-      "note": "本人自動字幕で7揃いビッグボーナスとチャンスゾーン連発の反応を確認"
+      "speaker_check": "10486s「このボーリングやりたい」10675s「右手ボーリング」11202s「ドリルでチャンス行くのか」11311s「この台俺入ってないと思いがしくなってきた」の一人称独白で着席台をボーリングと確定（周囲の別台音声を除外）",
+      "note": "本人自動字幕でボーリング着席・7揃いビッグボーナス・CZ連発と設定見極めを確認"
     },
     {
       "topic_id": "kamito_d2_13",
@@ -159,6 +171,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(14245..14435s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でパチンコ釘へのボヤキと薬師寺メイ着信スルーを確認"
     },
     {
@@ -171,6 +184,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(14755..14990s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で寿司ケーキ屋来店・武者カフェ誤解・残り体力25%を確認"
     },
     {
@@ -183,6 +197,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(15650..15810s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で4000万ガチャ消費とイブラヒム・叶とのバーディ導入を確認"
     },
     {
@@ -195,6 +210,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(16960..17105s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でシヴァちゃんねるLv8確認と無限スケール宣言を確認"
     },
     {
@@ -207,6 +223,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(18920..19120s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でデューク・橘ひなのへの検挙率電話調査を確認"
     },
     {
@@ -219,6 +236,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(19835..20055s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で神成きゅぴによる蘇生とダイエット・体型トークを確認"
     },
     {
@@ -231,19 +249,21 @@
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
+      "speaker_check": "本人自動字幕の広窓(21160..21430s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で神楽めあらの報復荷物検査と白市民抗弁を確認"
     },
     {
       "topic_id": "kamito_d2_20",
       "verification": "own_captions",
       "checked_seconds": [
-        22680,
-        22980
+        22640,
+        23020
       ],
       "sources": [
         "https://www.youtube.com/watch?v=qZ6XREQnds4"
       ],
-      "note": "本人自動字幕で電柱詰み・デューク緊急要請・死亡察知と自力解決を確認"
+      "speaker_check": "22680s独白「この電柱1本で詰むの俺」→22753sデューク通話→22865s「デューク死んだわ」→22994s「落ちました」「解決できました」まで本人独白と通話往復で一貫確認",
+      "note": "本人自動字幕で電柱詰み・デューク緊急要請・回線落ち判明と自力解決を確認"
     },
     {
       "topic_id": "tsurugi_d2_01",
@@ -255,6 +275,7 @@
       "sources": [
         "https://www.twitch.tv/videos/2958438412"
       ],
+      "speaker_check": "本人Twitch音声ASR(2220..2340s)で本人発話・応答往復・前後行動との整合を直接確認",
       "note": "本人Twitch音声ASR（2220..2340s）で手錠バグ弁明・16時ファーム追及を直接確認"
     },
     {
@@ -268,6 +289,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(5220..5350s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（5220..5350s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -337,6 +359,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(5580..5710s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（5580..5710s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -405,6 +428,7 @@
       "sources": [
         "https://www.twitch.tv/videos/2958438412"
       ],
+      "speaker_check": "本人Twitch音声ASR(3550..3620s)で本人発話・応答往復・前後行動との整合を直接確認",
       "note": "本人Twitch音声ASR（3550..3620s）でドリル6本目初貫通と努力型トークを直接確認"
     },
     {
@@ -418,6 +442,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(6840..7115s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（6840..7115s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -487,6 +512,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(7380..7500s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（7380..7500s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -556,6 +582,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(9880..10010s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（9880..10010s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -618,14 +645,15 @@
       "topic_id": "tsurugi_d2_08",
       "verification": "verified_offset",
       "checked_seconds": [
-        14350,
-        14460
+        14330,
+        14480
       ],
       "sources": [
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
-      "note": "同席ローレン字幕（14350..14460s）＋9点検証オフセット(-2737s)で確認",
+      "speaker_check": "ローレン字幕14424s(ローレン不調訴え)→14434s(ツルギ「俺今8連チャン」)→14436s(ローレン「ツルギ→何？」)の呼びかけ往復で話者帰属を確定＋9点アンカー(-2737s)で照合",
+      "note": "同席ローレン字幕（14330..14480s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
           "tw_seconds": 2234,
@@ -693,6 +721,7 @@
       "sources": [
         "https://www.twitch.tv/videos/2958438412"
       ],
+      "speaker_check": "本人Twitch音声ASR(12840..12960s)で本人発話・応答往復・前後行動との整合を直接確認",
       "note": "本人Twitch音声ASR（12840..12960s）で逃走中の叫びとテクニカルチャンプ発言を直接確認"
     },
     {
@@ -706,6 +735,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(16560..16700s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（16560..16700s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -775,6 +805,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(19260..19400s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（19260..19400s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -844,6 +875,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(21240..21380s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（21240..21380s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -913,6 +945,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(24100..24220s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（24100..24220s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -982,6 +1015,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(24840..25100s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（24840..25100s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -1051,6 +1085,7 @@
         "https://www.twitch.tv/videos/2958438412",
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "同席ローレン字幕(26280..26415s)の呼びかけ・応答往復および9点アンカー検証オフセット(-2737s)で本人関与と帰属を確認",
       "note": "同席ローレン字幕（26280..26415s）＋9点検証オフセット(-2737s)で確認",
       "offset_anchors": [
         {
@@ -1119,18 +1154,20 @@
       "sources": [
         "https://www.twitch.tv/videos/2958438412"
       ],
+      "speaker_check": "本人Twitch音声ASR(25000..25070s)で本人発話・応答往復・前後行動との整合を直接確認",
       "note": "本人Twitch音声ASR（25000..25070s）で叶とのギャング抽選トーク・300個完了を直接確認"
     },
     {
       "topic_id": "lauren_d2_01",
       "verification": "own_captions",
       "checked_seconds": [
-        30,
-        145
+        8,
+        160
       ],
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "配信開始直後の単独独白(8..151s)で「俺の必殺技は損切り後ろ投げリング」「開始1秒花摘み」と本人発話を一貫確認",
       "note": "本人自動字幕で開幕モノマネと開始1分の青花採取を確認"
     },
     {
@@ -1143,6 +1180,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(2940..3060s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で所持品検査発覚とボドカへの責任転嫁発言を確認"
     },
     {
@@ -1155,6 +1193,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(4950..5075s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でツルギ・ボドカとの16時約束追及と合流を確認"
     },
     {
@@ -1167,6 +1206,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(6275..6400s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でツルギへの努力型発言とドリル6本目突破を確認"
     },
     {
@@ -1179,6 +1219,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(6995..7115s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で3200万換金・人質ルパン深読み逮捕・練習サーバー発言を確認"
     },
     {
@@ -1191,19 +1232,21 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(9880..10010s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でツルギ列抜け告発と店員の割り込み対応を確認"
     },
     {
       "topic_id": "lauren_d2_07",
       "verification": "own_captions",
       "checked_seconds": [
-        14350,
-        14460
+        14330,
+        14480
       ],
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
-      "note": "本人自動字幕で8連チャン・ホッパーエラー・イブラヒム修理トークを確認"
+      "speaker_check": "14424sローレン「イブラヒムがホッパーエラー直してから台の調子が悪い」→14434sツルギ「俺今8連チャン」→14436sローレン「ツルギ→何？→調子が悪い、いじられた」の呼びかけ往復で話者を確定",
+      "note": "本人自動字幕でホッパーエラー修理後の不調疑心暗鬼とツルギとの掛け合いを確認"
     },
     {
       "topic_id": "lauren_d2_08",
@@ -1215,6 +1258,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(15540..15680s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でレッツゲリ兄弟・LoL用語チェイスを確認"
     },
     {
@@ -1227,6 +1271,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(16560..16700s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でツルギ売却交渉とスーパー呼び出し裏切りを確認"
     },
     {
@@ -1239,6 +1284,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(21240..21380s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でローバQ後ろ投げツッコミと早口悪口詠唱を確認"
     },
     {
@@ -1251,6 +1297,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(24100..24220s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で悪口界隈Tier表とツルギ認定トークを確認"
     },
     {
@@ -1263,6 +1310,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(26280..26415s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でバニラ返り討ち・押収青花略奪報告と反応を確認"
     },
     {
@@ -1275,42 +1323,46 @@
       "sources": [
         "https://www.youtube.com/watch?v=h8DyHoR6vFc"
       ],
+      "speaker_check": "本人自動字幕の広窓(27700..27820s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で叶との薬練り場合流・ギャング抽選談義を確認"
     },
     {
       "topic_id": "ibrahim_d2_01",
       "verification": "own_captions",
       "checked_seconds": [
-        7200,
+        7155,
         7310
       ],
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "7184s機種案内・7218s「今から一般入場の方の列形成いたします」・7228s「ゆうひさんのところにお願いします」の店長アナウンスで本人発話を確認",
       "note": "本人自動字幕で一般入場列形成・1番祝福・接客トークを確認"
     },
     {
       "topic_id": "ibrahim_d2_02",
       "verification": "own_captions",
       "checked_seconds": [
-        8150,
+        8110,
         8265
       ],
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "8161s「押さないでください」8168s「転倒の恐れがあります」8171s「一般の方も入場します」の店長誘導アナウンスで本人帰属を確認",
       "note": "本人自動字幕でグランドオープン入場開始と満席ホール接客を確認"
     },
     {
       "topic_id": "ibrahim_d2_03",
       "verification": "own_captions",
       "checked_seconds": [
-        10070,
-        10180
+        10035,
+        10185
       ],
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "10094s「イブラヒムさん、隣の渋谷ハルさんがレバー強打してる」の呼びかけと10124s「6でもたまに600行くもんね」の店長応答、渋谷ハル視点(5427s)との突合で確認",
       "note": "本人自動字幕で渋谷ハルのレバー強打通報と1000ゲームハマリを確認"
     },
     {
@@ -1323,30 +1375,33 @@
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "Kamito視点(15745..15802s)・叶視点(2627s)との3視点突合で「バーディ入れてます？」「イブ店長のアカウント」がイブラヒム本人発言であることを確認",
       "note": "本人自動字幕でKamito・叶へのバーディ公式アカウント営業を確認"
     },
     {
       "topic_id": "ibrahim_d2_05",
       "verification": "own_captions",
       "checked_seconds": [
-        14625,
+        14570,
         14735
       ],
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "14630s「ホッパーエラーめっちゃ起きてんだけど」14641s「お客様…今発砲されましたよね筐体に」の店長対応と前後ホール巡回の一貫性で本人帰属を確認",
       "note": "本人自動字幕でホッパーエラー連発と筐体発砲客への出禁ツッコミを確認"
     },
     {
       "topic_id": "ibrahim_d2_06",
       "verification": "own_captions",
       "checked_seconds": [
-        17505,
+        17460,
         17615
       ],
       "sources": [
         "https://www.youtube.com/watch?v=DU3d3Murhlk"
       ],
+      "speaker_check": "17554s「お客様本当に何してんすか？」の呼びかけと客の言い訳応答の往復でイブラヒム本人の接客対応を確認",
       "note": "本人自動字幕で台前での餓死ダウンと「当たってる時にやめられない」発言を確認"
     },
     {
@@ -1359,6 +1414,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=RgrzZjygf8w"
       ],
+      "speaker_check": "本人自動字幕の広窓(12970..13095s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でローレン・ツルギの煽り電話とジオゲッサー特定を確認"
     },
     {
@@ -1371,30 +1427,33 @@
       "sources": [
         "https://www.youtube.com/watch?v=RgrzZjygf8w"
       ],
+      "speaker_check": "本人自動字幕の広窓(13350..13470s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で花芽なずな連携の追跡劇と「しつこいぞ」応酬を確認"
     },
     {
       "topic_id": "hinano_d2_03",
       "verification": "own_captions",
       "checked_seconds": [
-        16560,
+        16525,
         16670
       ],
       "sources": [
         "https://www.youtube.com/watch?v=RgrzZjygf8w"
       ],
+      "speaker_check": "16570s「ひなのさ→何？」の通話開始とKamito視点(18986s)との2視点突合で橘ひなの本人の応答を確認",
       "note": "本人自動字幕でKamitoからの検挙率調査電話と応答を確認"
     },
     {
       "topic_id": "hinano_d2_04",
       "verification": "own_captions",
       "checked_seconds": [
-        18175,
+        18120,
         18290
       ],
       "sources": [
         "https://www.youtube.com/watch?v=RgrzZjygf8w"
       ],
+      "speaker_check": "18150s「カメラズームできる？→どうやってすんの？→マウスホイール」18178s「コントロール押して下げて→あ、コントロールじゃないのか」の教官・受講生往復でひなの本人の訓練と確認",
       "note": "本人自動字幕で花芽なずなとのヘリ高度調整・サーマル部屋訓練を確認"
     },
     {
@@ -1407,18 +1466,20 @@
       "sources": [
         "https://www.youtube.com/watch?v=43mjjtWy_n0"
       ],
+      "speaker_check": "本人自動字幕の広窓(2600..2740s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でイブラヒム・Kamitoとの熱血コヴァ校＆バーディ登録を確認"
     },
     {
       "topic_id": "kanae_d2_02",
       "verification": "own_captions",
       "checked_seconds": [
-        5140,
+        5100,
         5240
       ],
       "sources": [
         "https://www.youtube.com/watch?v=43mjjtWy_n0"
       ],
+      "speaker_check": "5157s神楽めあ宣言→5165s叶「おめでとうございます」5186s「僕乗ってる時期あったわ」5225s「いい子なんで大切にしてあげてください」の応答往復で話者を分離確認",
       "note": "本人自動字幕で神楽めあの結婚式発言と祝福トークを確認"
     },
     {
@@ -1431,6 +1492,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=43mjjtWy_n0"
       ],
+      "speaker_check": "本人自動字幕の広窓(14555..14685s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でローレン・ツルギとの薬練り場合流・ギャング進路会話を確認"
     },
     {
@@ -1443,6 +1505,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=43mjjtWy_n0"
       ],
+      "speaker_check": "本人自動字幕の広窓(17750..17880s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でシノビ試乗からの水没オチとフォロー発言を確認"
     },
     {
@@ -1455,6 +1518,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=s7PVYzki-Rs"
       ],
+      "speaker_check": "本人自動字幕の広窓(2100..2230s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で神楽めあの落ち込み理由とKamito煽りツッコミを確認"
     },
     {
@@ -1467,6 +1531,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=s7PVYzki-Rs"
       ],
+      "speaker_check": "本人自動字幕の広窓(3010..3140s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で地下炭鉱初訪問と3人パーティー開始を確認"
     },
     {
@@ -1479,19 +1544,21 @@
       "sources": [
         "https://www.youtube.com/watch?v=s7PVYzki-Rs"
       ],
+      "speaker_check": "本人自動字幕の広窓(7300..7450s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で8105売人一斉売却と1500万獲得を確認"
     },
     {
       "topic_id": "uruha_d2_04",
       "verification": "own_captions",
       "checked_seconds": [
-        11380,
+        11280,
         11520
       ],
       "sources": [
         "https://www.youtube.com/watch?v=s7PVYzki-Rs"
       ],
-      "note": "本人自動字幕でミシック当選・らむね記念撮影・正面アングルツッコミを確認"
+      "speaker_check": "11287s「うるはさんにだけガチャ引かせるの」→11315s「ミシック」11334s「プロト1番上らしいよ」→11426s「ラムチが自慢していいよ」の応答往復で一ノ瀬本人の当選を確認",
+      "note": "本人自動字幕でミシック（プロト）当選・らむね記念撮影を確認"
     },
     {
       "topic_id": "uruha_d2_05",
@@ -1503,6 +1570,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=s7PVYzki-Rs"
       ],
+      "speaker_check": "本人自動字幕の広窓(12260..12390s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でATMロープ引っかかりと警察へのとぼけ演技を確認"
     },
     {
@@ -1515,6 +1583,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
       ],
+      "speaker_check": "本人自動字幕の広窓(4790..4910s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で3人での参加確認・抽選テストとタイムテーブル確定を確認"
     },
     {
@@ -1527,6 +1596,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
       ],
+      "speaker_check": "本人自動字幕の広窓(9590..9720s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でグランドオープン入場誘導と押し合い注意アナウンスを確認"
     },
     {
@@ -1539,6 +1609,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=_GI7VRoXj6Q"
       ],
+      "speaker_check": "本人自動字幕の広窓(10790..10920s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でチーター台のホッパーエンプティ連発と補充対応を確認"
     },
     {
@@ -1551,6 +1622,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
       ],
+      "speaker_check": "本人自動字幕の広窓(3900..4020s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でじゃんじゃんバリバリ開店アナウンス練習を確認"
     },
     {
@@ -1563,6 +1635,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
       ],
+      "speaker_check": "本人自動字幕の広窓(9600..9720s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で割り込み応援対応と1〜19番点呼を確認"
     },
     {
@@ -1575,6 +1648,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
       ],
+      "speaker_check": "本人自動字幕の広窓(10490..10620s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で本番グランドオープンマイク宣言を確認"
     },
     {
@@ -1587,6 +1661,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=uCLMXZ18Hfw"
       ],
+      "speaker_check": "本人自動字幕の広窓(12890..13010s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でチーター全台停止説明と7番台800ハマリ確認を確認"
     },
     {
@@ -1599,6 +1674,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=E1LRYsFPe4U"
       ],
+      "speaker_check": "本人自動字幕の広窓(4790..4910s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で閉店後振り返りと紫宮るな即当てトークを確認"
     },
     {
@@ -1611,6 +1687,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=E1LRYsFPe4U"
       ],
+      "speaker_check": "本人自動字幕の広窓(5390..5510s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で運営提案の読み上げと等価営業・設定コスト議論を確認"
     },
     {
@@ -1623,6 +1700,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=XiH4iVtuVdI"
       ],
+      "speaker_check": "本人自動字幕の広窓(5390..5530s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で900〜1000回転ハマリ発狂と不具合チケット発言を確認"
     },
     {
@@ -1635,6 +1713,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=XiH4iVtuVdI"
       ],
+      "speaker_check": "本人自動字幕の広窓(5990..6120s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でハマリ1人目自認と天井恩恵なしツッコミを確認"
     },
     {
@@ -1647,18 +1726,20 @@
       "sources": [
         "https://www.youtube.com/watch?v=XiH4iVtuVdI"
       ],
+      "speaker_check": "本人自動字幕の広窓(15590..15720s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で青花チーム作業中のクリスマス予定トークを確認"
     },
     {
       "topic_id": "fuwa_d2_01",
       "verification": "own_captions",
       "checked_seconds": [
-        2090,
+        2050,
         2200
       ],
       "sources": [
         "https://www.youtube.com/watch?v=8BUuwXB_bVE"
       ],
+      "speaker_check": "2069s「渡しますね」2097s「いらっしゃいませ」2108s以降の出張アイスクリーム屋自己紹介・営業トークで不破湊本人の接客と確認",
       "note": "本人自動字幕で出張アイスクリーム屋営業とストレス軽減アイス販売を確認"
     },
     {
@@ -1671,6 +1752,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=8BUuwXB_bVE"
       ],
+      "speaker_check": "本人自動字幕の広窓(5990..6120s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で8000万あみだくじ参戦・敗退・ID276送金を確認"
     },
     {
@@ -1683,6 +1765,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=8BUuwXB_bVE"
       ],
+      "speaker_check": "本人自動字幕の広窓(11980..12120s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で渋谷ハルらとのクリスマス鍋パ提案を確認"
     },
     {
@@ -1695,6 +1778,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=8BUuwXB_bVE"
       ],
+      "speaker_check": "本人自動字幕の広窓(18590..18725s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で1億ヘリ「タケコプター」購入と9006着地即ダウンを確認"
     },
     {
@@ -1707,6 +1791,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=VJwvbZaxQhU"
       ],
+      "speaker_check": "本人自動字幕の広窓(7180..7310s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でりりむパトカー発覚と警察ヘリ追走を確認"
     },
     {
@@ -1719,6 +1804,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=VJwvbZaxQhU"
       ],
+      "speaker_check": "本人自動字幕の広窓(16180..16310s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で8人1000万あみだくじ開催と「伝説の賭け」発言を確認"
     },
     {
@@ -1731,6 +1817,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=VJwvbZaxQhU"
       ],
+      "speaker_check": "本人自動字幕の広窓(18300..18430s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で2000万ハバネロ排出とメロコ待ち受け願掛けを確認"
     },
     {
@@ -1743,6 +1830,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=VJwvbZaxQhU"
       ],
+      "speaker_check": "本人自動字幕の広窓(24280..24420s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でフリーサ銀行逃走成功とりりむルート突破を確認"
     },
     {
@@ -1755,6 +1843,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=G1iHLjom-Qw"
       ],
+      "speaker_check": "本人自動字幕の広窓(2980..3110s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でメロコのデート弁明・750万罰金・初逮捕を確認"
     },
     {
@@ -1767,6 +1856,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=G1iHLjom-Qw"
       ],
+      "speaker_check": "本人自動字幕の広窓(16780..16920s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で8000万あみだくじ挑戦と敗退・送金を確認"
     },
     {
@@ -1779,6 +1869,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=G1iHLjom-Qw"
       ],
+      "speaker_check": "本人自動字幕の広窓(19150..19290s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で手元17万円までのガチャ爆死を確認"
     },
     {
@@ -1791,6 +1882,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=G1iHLjom-Qw"
       ],
+      "speaker_check": "本人自動字幕の広窓(20080..20210s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でエージェントPソロ強盗と背後追走チェイスを確認"
     },
     {
@@ -1803,6 +1895,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7shE2joSeFM"
       ],
+      "speaker_check": "本人自動字幕の広窓(2990..3115s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でパトカー借用反省とバニラとのやり取りを確認"
     },
     {
@@ -1815,6 +1908,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7shE2joSeFM"
       ],
+      "speaker_check": "本人自動字幕の広窓(10790..10930s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でオールイン発言と8人8000万あみだくじ参加を確認"
     },
     {
@@ -1827,6 +1921,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7shE2joSeFM"
       ],
+      "speaker_check": "本人自動字幕の広窓(18880..19015s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でフリーサ銀行全逃げ成功と「エビオ神」歓喜を確認"
     },
     {
@@ -1839,6 +1934,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=d7zo9eIuCS8"
       ],
+      "speaker_check": "本人自動字幕の広窓(9290..9430s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でKamitoからの折り返し電話とスキルツリー指南を確認"
     },
     {
@@ -1851,6 +1947,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=d7zo9eIuCS8"
       ],
+      "speaker_check": "本人自動字幕の広窓(15290..15430s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で高層ビル屋上滑り降り挑戦と転落ダウンを確認"
     },
     {
@@ -1863,6 +1960,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=d7zo9eIuCS8"
       ],
+      "speaker_check": "本人自動字幕の広窓(15880..16010s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で星4.6・1位確認と武者カフェライバル視トークを確認"
     },
     {
@@ -1875,6 +1973,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=ulK1jPpY-vg"
       ],
+      "speaker_check": "本人自動字幕の広窓(2400..2520s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で店頭端末漏れによる抽選対象外と悲鳴を確認"
     },
     {
@@ -1887,6 +1986,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=ulK1jPpY-vg"
       ],
+      "speaker_check": "本人自動字幕の広窓(13480..13630s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でKamito蘇生後の理想体型追及トークを確認"
     },
     {
@@ -1899,6 +1999,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=pnuv_DLIirA"
       ],
+      "speaker_check": "本人自動字幕の広窓(7480..7610s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で抽選前の巻き込まれダウンと優先蘇生懇願を確認"
     },
     {
@@ -1911,6 +2012,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=pnuv_DLIirA"
       ],
+      "speaker_check": "本人自動字幕の広窓(14380..14510s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でローレン・ツルギ隣席での熱血コヴァ校実戦を確認"
     },
     {
@@ -1923,6 +2025,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=j9QacNHqCtk"
       ],
+      "speaker_check": "本人自動字幕の広窓(2980..3110s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でバン購入資金送金・殴り合い喧嘩・20万示談を確認"
     },
     {
@@ -1935,6 +2038,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=j9QacNHqCtk"
       ],
+      "speaker_check": "本人自動字幕の広窓(11380..11510s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で4枠→5枠・20組中5枠の抽選枠増加確認を確認"
     },
     {
@@ -1947,6 +2051,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=j9QacNHqCtk"
       ],
+      "speaker_check": "本人自動字幕の広窓(13480..13610s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でシングルマザー裏社会改革RPを確認"
     },
     {
@@ -1959,6 +2064,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=aLc0bvEUvZY"
       ],
+      "speaker_check": "本人自動字幕の広窓(5380..5500s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でマイホーム購入と「汚ねえ家1500万」選択を確認"
     },
     {
@@ -1971,6 +2077,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=aLc0bvEUvZY"
       ],
+      "speaker_check": "本人自動字幕の広窓(10180..10310s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でギャング5枠拡大発見と就活の悩みを確認"
     },
     {
@@ -1983,6 +2090,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=aLc0bvEUvZY"
       ],
+      "speaker_check": "本人自動字幕の広窓(17400..17530s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で白波らむねへのギャング就活電話を確認"
     },
     {
@@ -1995,6 +2103,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=U8NPJZ4Xhm0"
       ],
+      "speaker_check": "本人自動字幕の広窓(8750..8880s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で父娘強盗RPと「コンビニよりティア低い」ツッコミを確認"
     },
     {
@@ -2007,6 +2116,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=U8NPJZ4Xhm0"
       ],
+      "speaker_check": "本人自動字幕の広窓(19480..19610s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でブースティングタブレットS+レゴ車確認と周回宣言を確認"
     },
     {
@@ -2019,6 +2129,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7ux4he6mvaU"
       ],
+      "speaker_check": "本人自動字幕の広窓(10180..10310s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でパラゴン購入と渋谷ハルとの物件・採掘トークを確認"
     },
     {
@@ -2031,6 +2142,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7ux4he6mvaU"
       ],
+      "speaker_check": "本人自動字幕の広窓(13780..13910s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で14番台ツルギ確認とパチスロ見学・ハイエナ談義を確認"
     },
     {
@@ -2043,6 +2155,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=7ux4he6mvaU"
       ],
+      "speaker_check": "本人自動字幕の広窓(21580..21710s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でモンド・バニラ巡回と闇アルバイト青花収穫を確認"
     },
     {
@@ -2055,6 +2168,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=3sDLUifwhsc"
       ],
+      "speaker_check": "本人自動字幕の広窓(8390..8510s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でボドカのルパンアタック被害トークと0%車修理を確認"
     },
     {
@@ -2067,6 +2181,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=3sDLUifwhsc"
       ],
+      "speaker_check": "本人自動字幕の広窓(12890..13010s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で着席即ビッグボーナスと「音量大きくしちゃおうかな」発言を確認"
     },
     {
@@ -2079,6 +2194,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=Vt9pNahXtPg"
       ],
+      "speaker_check": "本人自動字幕の広窓(8080..8210s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で時速200km・ボイスニトロ接客を確認"
     },
     {
@@ -2091,6 +2207,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=Vt9pNahXtPg"
       ],
+      "speaker_check": "本人自動字幕の広窓(12580..12710s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕でスーパー爆発大破と警察インパウンド要請を確認"
     },
     {
@@ -2103,6 +2220,7 @@
       "sources": [
         "https://www.youtube.com/watch?v=Vt9pNahXtPg"
       ],
+      "speaker_check": "本人自動字幕の広窓(20680..20810s)で一人称・応答往復および前後文脈の結果との整合を確認",
       "note": "本人自動字幕で神成きゅぴからの1000万送金判明と深夜レギオン送迎を確認"
     }
   ]
