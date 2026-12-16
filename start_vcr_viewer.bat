@@ -15,14 +15,14 @@ echo.
 where py >nul 2>nul
 if %errorlevel%==0 (
   start "" /b cmd /c "timeout /t 1 /nobreak >nul & start %URL%"
-  py -3 -m http.server %PORT% --bind 127.0.0.1
+  py -3 tools\live_radar_server.py --port %PORT%
   goto :end
 )
 
 where python >nul 2>nul
 if %errorlevel%==0 (
   start "" /b cmd /c "timeout /t 1 /nobreak >nul & start %URL%"
-  python -m http.server %PORT% --bind 127.0.0.1
+  python tools\live_radar_server.py --port %PORT%
   goto :end
 )
 

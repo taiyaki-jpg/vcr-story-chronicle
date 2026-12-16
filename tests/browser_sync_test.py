@@ -223,6 +223,8 @@ def main() -> int:
         try:
             ctx = browser.new_context()
             page = ctx.new_page()
+            repo_errors: list[str] = []
+            page.on("pageerror", lambda e: repo_errors.append(str(e)))
             page.goto(f"{base}/index.html")
             wait_synced(page, "自動同期")
             counts = page.evaluate(
@@ -231,15 +233,141 @@ def main() -> int:
             check(counts == exp, f"repo: real data/summary.json loads {counts} == {exp}")
             upd_text = page.locator("#lastUpdatedBadge").text_content() or ""
             check("更新 " in upd_text and "JST" in upd_text, f"repo: lastUpdatedBadge formatted ({upd_text})")
+
+            latest_day = max(int(s.get("day", 1)) for s in old["streams"])
+            latest_day_streams = sum(1 for s in old["streams"] if int(s.get("day", 1)) == latest_day)
             page.locator("#dailyBriefBtn").click()
             page.wait_for_timeout(200)
             brief_open = page.evaluate("() => !document.getElementById('dailyBriefModal').classList.contains('hidden')")
             brief_meta = page.locator("#dailyBriefMeta").text_content() or ""
-            check(brief_open and "Day 1" in brief_meta and "19配信" in brief_meta,
-                  f"repo: dailyBriefModal opens with Day 1 summary ({brief_meta})")
+            check(brief_open and f"Day {latest_day}" in brief_meta and f"{latest_day_streams}配信" in brief_meta,
+                  f"repo: dailyBriefModal opens with Day {latest_day} summary ({brief_meta})")
             page.locator("#closeDailyBriefBtn").click()
             brief_closed = page.evaluate("() => document.getElementById('dailyBriefModal').classList.contains('hidden')")
             check(brief_closed, "repo: dailyBriefModal closes cleanly")
+
+            # --- Explore & Live (Route A + Route B) real-browser checks ---
+            mock_radar = {
+                "polled_at": "2026-12-16T21:15:00+09:00",
+                "vcr_live_count": 2,
+                "total_yt_viewers": 36719,
+                "alerts": [
+                    {"reason": "葛葉 が急上昇 +4,200人", "url": "https://www.youtube.com/watch?v=test_kuzuha"},
+                ],
+                "flow": {
+                    "window_seconds": 180,
+                    "gainers": [
+                        {"name": "葛葉", "delta": 4200, "pct": 15, "url": "https://www.youtube.com/watch?v=test_kuzuha"},
+                    ],
+                    "losers": [
+                        {"name": "Kamito", "delta": -900},
+                    ],
+                },
+                "live_streams": [
+                    {
+                        "name": "葛葉", "role_id": "gang", "is_vcr": True, "viewers": 32000, "delta": 4200,
+                        "title": "【VCR STORY】Day 4 ギャング動き出し", "url": "https://www.youtube.com/watch?v=test_kuzuha",
+                        "thumbnail": "",
+                    },
+                    {
+                        "name": "柊ツルギ", "role_id": "gang", "is_vcr": True, "viewers": None, "delta": None,
+                        "title": "VCR STORY 抗争準備", "url": "https://www.twitch.tv/hiiragitsurugi",
+                        "thumbnail": "",
+                    },
+                ],
+            }
+            page.route(
+                "**/api/live-radar*",
+                lambda route: route.fulfill(
+                    status=200,
+                    content_type="application/json",
+                    body=json.dumps(mock_radar, ensure_ascii=False),
+                ),
+            )
+
+            # Tab 1: Live Radar + Spoiler-free 3-line Catchup
+            page.locator("#modeExploreBtn").click()
+            page.wait_for_selector("text=LIVE レーダー稼働中", timeout=5000)
+            live_text = page.locator("#timelineContent").inner_text()
+            check("LIVE レーダー稼働中" in live_text and "36,719人" in live_text,
+                  "explore/live: renders /api/live-radar header and total viewers")
+            check("葛葉 が急上昇 +4,200人" in live_text and "+4,200 (+15%)" in live_text and "-900" in live_text,
+                  "explore/live: renders surge alerts and viewer flow gainers/losers")
+            check("柊ツルギ" in live_text and "LIVE" in live_text,
+                  "explore/live: renders Twitch live stream honestly as LIVE")
+
+            # Move catchup slider to 22:00 (1320 mins) and check 3-line summary updates
+            page.locator("#catchupTimeSlider").fill("1320")
+            page.locator("#catchupTimeSlider").dispatch_event("input")
+            page.wait_for_timeout(150)
+            catchup_text = page.locator("#timelineContent").inner_text()
+            check("21:00 〜 22:00" in catchup_text and "22:00 JST" in catchup_text,
+                  "explore/live: catchup slider updates 60-min spoiler-free window")
+
+            # Tab 2: Mood Gacha & POV Diagnosis
+            page.locator('[data-explore-tab="gacha"]').click()
+            page.wait_for_timeout(150)
+            page.locator("#spinGachaBtn").click()
+            page.wait_for_selector("#gachaResultCard", timeout=5000)
+            gacha_text = page.locator("#gachaResultCard").inner_text()
+            check(bool(gacha_text.strip()) and "[object Object]" not in gacha_text,
+                  "explore/gacha: spin produces a valid scene card without [object Object]")
+            page.locator("#diagVibeSelect").select_option("crime")
+            page.wait_for_timeout(150)
+            diag_text = page.locator("#timelineContent").inner_text()
+            check("#1" in diag_text and "まず見る1本目" in diag_text,
+                  "explore/gacha: POV diagnosis ranks top streamers for selected vibe")
+
+            # Tab 3: Other-POV Reverse Lookup
+            page.locator('[data-explore-tab="reverse"]').click()
+            page.wait_for_timeout(150)
+            page.locator('#reversePersonSelect').select_option("Kamito")
+            page.wait_for_timeout(150)
+            rev_text = page.locator("#timelineContent").inner_text()
+            check("Kamito 視点" not in rev_text and "[object Object]" not in rev_text and "件ヒット" in rev_text,
+                  "explore/reverse: excludes target's own POV and formats timestamps cleanly")
+            page.locator('[data-reverse-kind="rumor"]').click()
+            page.wait_for_timeout(100)
+            page.locator('[data-reverse-kind="direct"]').click()
+            page.wait_for_timeout(100)
+            check("直接遭遇" in page.locator("#timelineContent").inner_text(),
+                  "explore/reverse: direct/rumor filter toggles cleanly")
+
+            # Tab 4: Faction Roster Board
+            page.locator('[data-explore-tab="roster"]').click()
+            page.wait_for_timeout(150)
+            roster_text = page.locator("#timelineContent").inner_text()
+            check("勢力ロスター戦力ボード" in roster_text and "ストーブリーグ" in roster_text,
+                  "explore/roster: renders faction board and cross-Day transfers")
+            page.locator('[data-roster-day="1"]').click()
+            page.wait_for_timeout(150)
+            check("勢力ロスター戦力ボード" in page.locator("#timelineContent").inner_text(),
+                  "explore/roster: switches Day snapshot cleanly")
+
+            # Tab 5: Cross-Day Story Arcs & Personal Flag Memos
+            page.locator('[data-explore-tab="arcs"]').click()
+            page.wait_for_timeout(150)
+            arcs_text = page.locator("#timelineContent").inner_text()
+            check("Day横断・連続ストーリー" in arcs_text and "Day 1 →" in arcs_text,
+                  "explore/arcs: auto-detects multi-Day story arcs")
+            flag_note = "テスト伏線: Day 1 ラーメン屋フラグ"
+            page.locator("#newFlagInput").fill(flag_note)
+            page.locator("#addFlagForm button[type='submit']").click()
+            page.wait_for_timeout(150)
+            check(flag_note in page.locator("#timelineContent").inner_text(),
+                  "explore/arcs: new flag memo added")
+            page.locator("[data-toggle-flag]").first.click()
+            page.wait_for_timeout(150)
+            check("回収済" in page.locator("#timelineContent").inner_text(),
+                  "explore/arcs: flag memo toggles to resolved")
+
+            # Reload and verify flag memo persists in separate localStorage key
+            page.reload()
+            wait_synced(page, "自動同期")
+            persisted_flags = page.evaluate("() => JSON.parse(localStorage.getItem('streamlog_vcr_flag_memos_v1') || '[]')")
+            check(len(persisted_flags) == 1 and persisted_flags[0].get("text") == flag_note and persisted_flags[0].get("resolved") is True,
+                  "explore/arcs: flag memos persist across reload in dedicated storage key")
+            check(not repo_errors, f"repo+explore: no page errors {repo_errors[:2]}")
             ctx.close()
         finally:
             httpd.shutdown()

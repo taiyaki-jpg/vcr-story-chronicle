@@ -93,6 +93,10 @@
           class="px-2.5 py-1 rounded-md text-xs font-medium transition text-slate-500 hover:text-slate-800">
           横断タイムライン
         </button>
+        <button id="modeExploreBtn" type="button"
+          class="px-2.5 py-1 rounded-md text-xs font-medium transition text-slate-500 hover:text-slate-800">
+          発見・ライブ
+        </button>
       </div>
     </div>
 
@@ -156,6 +160,7 @@
         <button id="mobileModeStoryBtn" type="button" class="flex-1 h-8 rounded-lg text-xs font-medium bg-slate-800 text-white">ストーリー</button>
         <button id="mobileModeSingleBtn" type="button" class="flex-1 h-8 rounded-lg text-xs font-medium bg-slate-100 text-slate-600">配信者別</button>
         <button id="mobileModeCrossBtn" type="button" class="flex-1 h-8 rounded-lg text-xs font-medium bg-slate-100 text-slate-600">横断</button>
+        <button id="mobileModeExploreBtn" type="button" class="flex-1 h-8 rounded-lg text-xs font-medium bg-slate-100 text-slate-600">発見</button>
       </div>
 
       <!-- Day Selector Strip (6:00 AM boundary) -->
@@ -791,12 +796,35 @@
     let pendingConfirmAction = null;
     let pendingImportData = null;
 
+    const STORAGE_KEY_FLAGS = "streamlog_vcr_flag_memos_v1";
+
     let state = {
       roles: structuredClone(DEFAULT_ROLES),
       events: structuredClone(DEFAULT_EVENTS),
       streams: structuredClone(SAMPLE_STREAMS),
       selectedStreamId: SAMPLE_STREAMS[0].id,
-      viewMode: "story", // "story" | "single" | "cross"
+      viewMode: "story", // "story" | "single" | "cross" | "explore"
+      exploreTab: "live", // "live" | "gacha" | "reverse" | "roster" | "arcs"
+      gachaMood: "all",
+      gachaDay: "all",
+      gachaUnwatchedOnly: false,
+      gachaPick: null,
+      diagVibe: "comedy",
+      diagRole: "all",
+      diagPlatform: "all",
+      reversePerson: "",
+      reverseKind: "all", // "all" | "direct" | "rumor"
+      reverseDay: "all",
+      rosterDay: "latest", // "latest" | number
+      catchupDay: null,
+      catchupMinute: 22 * 60 + 30, // JST minutes from 00:00 (22:30 = 1350, 25:00 = 1500)
+      flagMemos: [], // [{ id, text, resolved, createdAt }]
+      liveRadar: {
+        probed: false,
+        available: false,
+        loading: false,
+        data: null
+      },
       crossSelectedIds: SAMPLE_STREAMS.map((s) => s.id),
       dayFilter: "all", // "all" | number
       roleFilter: "all", // "all" | role_id
@@ -831,6 +859,22 @@
       },
       mobileSidebarOpen: false
     };
+
+    function loadFlagMemos() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_FLAGS);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) state.flagMemos = parsed;
+        }
+      } catch (e) {}
+    }
+
+    function saveFlagMemos() {
+      try {
+        localStorage.setItem(STORAGE_KEY_FLAGS, JSON.stringify(state.flagMemos));
+      } catch (e) {}
+    }
 
     function getStreamerKey(stream) {
       return String((stream && (stream.channel || stream.id)) || "").trim();
@@ -917,6 +961,7 @@
       } catch (e) {
         // Ignore storage errors
       }
+      loadFlagMemos();
     }
 
     function savePersistedState() {
@@ -1292,17 +1337,21 @@
       const stBtn = document.getElementById("modeStoryBtn");
       const sBtn = document.getElementById("modeSingleBtn");
       const cBtn = document.getElementById("modeCrossBtn");
+      const eBtn = document.getElementById("modeExploreBtn");
       const mstBtn = document.getElementById("mobileModeStoryBtn");
       const msBtn = document.getElementById("mobileModeSingleBtn");
       const mcBtn = document.getElementById("mobileModeCrossBtn");
+      const meBtn = document.getElementById("mobileModeExploreBtn");
       const spBtn = document.getElementById("spoilerToggleBtn");
 
       if (stBtn) stBtn.className = state.viewMode === "story" ? activeDesk : idleDesk;
       if (sBtn) sBtn.className = state.viewMode === "single" ? activeDesk : idleDesk;
       if (cBtn) cBtn.className = state.viewMode === "cross" ? activeDesk : idleDesk;
+      if (eBtn) eBtn.className = state.viewMode === "explore" ? activeDesk : idleDesk;
       if (mstBtn) mstBtn.className = state.viewMode === "story" ? activeMob : idleMob;
       if (msBtn) msBtn.className = state.viewMode === "single" ? activeMob : idleMob;
       if (mcBtn) mcBtn.className = state.viewMode === "cross" ? activeMob : idleMob;
+      if (meBtn) meBtn.className = state.viewMode === "explore" ? activeMob : idleMob;
       if (spBtn) {
         spBtn.className = state.spoilerShield
           ? "inline-flex items-center gap-1.5 h-9 px-2.5 rounded-lg border border-indigo-600 bg-indigo-600 text-white text-xs font-medium hover:bg-indigo-700 transition"
@@ -2640,6 +2689,1156 @@
       if (window.lucide) window.lucide.createIcons();
     }
 
+    // =========================================================================
+    // Explore & Live Workspace (Route A + Route B)
+    // =========================================================================
+
+    function normalizePersonLabel(raw) {
+      const ch = String(raw || "").trim();
+      if (!ch) return "";
+      if (/kamito|かみと|カミト/i.test(ch)) return "Kamito";
+      if (ch.includes("柊ツルギ") || ch === "ツルギ") return "柊ツルギ";
+      if (ch.includes("ローレン")) return "ローレン・イロアス";
+      if (ch.includes("ボドカ")) return "ボドカ";
+      if (ch.includes("不破")) return "不破湊";
+      if (ch.includes("イブラヒム")) return "イブラヒム";
+      if (ch.includes("千燈ゆうひ") || ch === "ゆうひ") return "千燈ゆうひ";
+      if (ch.includes("英リサ")) return "英リサ";
+      if (ch.includes("橘ひなの") || ch === "ひなの") return "橘ひなの";
+      if (/kanae/i.test(ch) || ch === "叶") return "叶";
+      if (/kuzuha/i.test(ch) || ch.includes("葛葉")) return "葛葉";
+      if (ch.includes("エクス・アルビオ") || ch === "エビオ") return "エクス・アルビオ";
+      if (ch.includes("小柳ロウ") || ch === "小柳") return "小柳ロウ";
+      if (ch.includes("小森めと") || ch.includes("Met Channel")) return "小森めと";
+      if (ch.includes("藍沢エマ")) return "藍沢エマ";
+      if (ch.includes("一ノ瀬うるは")) return "一ノ瀬うるは";
+      if (ch.includes("兎咲ミミ")) return "兎咲ミミ";
+      if (ch.includes("ぺいんと")) return "ぺいんと";
+      if (ch.includes("薬師寺メイ")) return "薬師寺メイ";
+      if (ch.includes("渋谷ハル")) return "渋谷ハル";
+      if (ch.includes("歌衣メイカ") || ch.includes("メイカちゃんねる") || ch === "メイカ") return "歌衣メイカ";
+      if (ch.includes("神成きゅぴ")) return "神成きゅぴ";
+      if (ch.includes("紫宮るな")) return "紫宮るな";
+      if (ch.includes("花芽なずな")) return "花芽なずな";
+      if (ch.includes("魔界ノりりむ")) return "魔界ノりりむ";
+      if (ch.includes("伊波ライ")) return "伊波ライ";
+      if (ch.includes("叢雲カゲツ")) return "叢雲カゲツ";
+      if (ch.includes("ハセシン") || /haseshin/i.test(ch)) return "ハセシン";
+      if (ch.includes("ゆらぎゆら")) return "ゆらぎゆら";
+      if (ch.includes("白雪レイド")) return "白雪レイド";
+      if (ch.includes("わいわい")) return "わいわい";
+      if (ch.includes("赤見かるび")) return "赤見かるび";
+      if (/shaka/i.test(ch) || ch.includes("釈迦")) return "SHAKA";
+      return ch.split(/[\/【(（]/)[0].trim() || ch;
+    }
+
+    function getCanonicalStreamerName(stream) {
+      return normalizePersonLabel(stream && stream.channel);
+    }
+
+    function getPersonTokens(name) {
+      const clean = normalizePersonLabel(name);
+      const lower = clean.toLowerCase();
+      const set = new Set([lower]);
+      const noSpace = lower.replace(/[\s　]+/g, "");
+      if (noSpace.length >= 2) set.add(noSpace);
+      if (lower.includes("kamito") || lower.includes("かみと")) { set.add("kamito"); set.add("かみと"); set.add("カミト"); }
+      if (lower.includes("ツルギ")) { set.add("ツルギ"); set.add("柊ツルギ"); }
+      if (lower.includes("ローレン")) { set.add("ローレン"); set.add("ローレン・イロアス"); }
+      if (lower.includes("ボドカ")) { set.add("ボドカ"); }
+      if (lower.includes("不破")) { set.add("不破湊"); set.add("不破 湊"); set.add("ふわっち"); }
+      if (lower.includes("イブラヒム")) { set.add("イブラヒム"); set.add("アブラハム"); }
+      if (lower.includes("ゆうひ")) { set.add("千燈ゆうひ"); set.add("ゆうひ"); }
+      if (lower.includes("英リサ")) { set.add("英リサ"); }
+      if (lower.includes("ひなの")) { set.add("橘ひなの"); set.add("ひなの"); }
+      if (lower === "叶" || lower.includes("kanae")) { set.add("叶"); set.add("kanae"); }
+      if (lower.includes("葛葉") || lower.includes("kuzuha")) { set.add("葛葉"); set.add("kuzuha"); }
+      if (lower.includes("エクス") || lower.includes("エビオ")) { set.add("エクス・アルビオ"); set.add("エビオ"); }
+      if (lower.includes("小柳")) { set.add("小柳ロウ"); }
+      if (lower.includes("小森めと")) { set.add("小森めと"); }
+      if (lower.includes("藍沢エマ")) { set.add("藍沢エマ"); }
+      if (lower.includes("一ノ瀬うるは")) { set.add("一ノ瀬うるは"); set.add("のせさん"); }
+      if (lower.includes("兎咲ミミ")) { set.add("兎咲ミミ"); }
+      if (lower.includes("薬師寺メイ")) { set.add("薬師寺メイ"); set.add("グッドサイエンティスト"); }
+      if (lower.includes("渋谷ハル")) { set.add("渋谷ハル"); set.add("渋ハル"); }
+      if (lower.includes("メイカ")) { set.add("歌衣メイカ"); set.add("メイカ"); }
+      if (lower.includes("きゅぴ")) { set.add("神成きゅぴ"); set.add("きゅぴ"); }
+      if (lower.includes("紫宮")) { set.add("紫宮るな"); }
+      if (lower.includes("なずな")) { set.add("花芽なずな"); }
+      if (lower.includes("りりむ")) { set.add("魔界ノりりむ"); set.add("りりむ"); }
+      if (lower.includes("伊波")) { set.add("伊波ライ"); }
+      if (lower.includes("カゲツ")) { set.add("叢雲カゲツ"); set.add("カゲツ"); }
+      if (lower.includes("ハセシン")) { set.add("ハセシン"); set.add("haseshin"); }
+      if (lower.includes("ゆらぎ")) { set.add("ゆらぎゆら"); }
+      if (lower.includes("レイド")) { set.add("白雪レイド"); }
+      if (lower.includes("かるび")) { set.add("赤見かるび"); set.add("かるび"); }
+      if (lower.includes("shaka") || lower.includes("釈迦")) { set.add("shaka"); set.add("釈迦"); }
+      return Array.from(set).filter((t) => t.length >= 2 || t === "叶");
+    }
+
+    function getTopicJstMinuteOfDay(stream, seconds) {
+      const startMs = getStreamStartMs(stream);
+      if (!Number.isFinite(startMs)) return null;
+      const ms = startMs + Number(seconds || 0) * 1000;
+      const jst = new Date(ms + 9 * 3600 * 1000);
+      let mins = jst.getUTCHours() * 60 + jst.getUTCMinutes();
+      if (mins < 6 * 60) mins += 24 * 60; // 00:00..05:59 -> 24:00..29:59
+      return mins;
+    }
+
+    function formatExtendedClock(mins) {
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
+    }
+
+    let liveRadarAutoTimer = null;
+
+    async function fetchLiveRadar(forceRefresh = false) {
+      if (window.location.protocol === "file:") {
+        state.liveRadar.probed = true;
+        state.liveRadar.available = false;
+        return;
+      }
+      if (state.liveRadar.loading) return;
+      state.liveRadar.loading = true;
+      if (state.viewMode === "explore" && state.exploreTab === "live") renderTimeline();
+      try {
+        const res = await fetch(`./api/live-radar${forceRefresh ? "?refresh=1" : ""}`, { cache: "no-store" });
+        if (res.ok) {
+          const ct = res.headers.get("content-type") || "";
+          if (ct.includes("application/json")) {
+            const data = await res.json();
+            state.liveRadar = { probed: true, available: true, loading: false, data };
+            if (!liveRadarAutoTimer) {
+              liveRadarAutoTimer = setInterval(() => {
+                if (document.visibilityState === "visible" && state.viewMode === "explore" && state.exploreTab === "live" && state.liveRadar.available) {
+                  fetchLiveRadar(false);
+                }
+              }, 60000);
+            }
+            if (state.viewMode === "explore" && state.exploreTab === "live") renderTimeline();
+            return;
+          }
+        }
+      } catch (e) {}
+      state.liveRadar.probed = true;
+      state.liveRadar.available = false;
+      state.liveRadar.loading = false;
+      if (state.viewMode === "explore" && state.exploreTab === "live") renderTimeline();
+    }
+
+    function renderExploreLiveTab() {
+      const days = Array.from(new Set(state.streams.map((s) => Number(s.day || 1)))).sort((a, b) => a - b);
+      const activeDay = (state.catchupDay && days.includes(state.catchupDay)) ? state.catchupDay : (days[days.length - 1] || 1);
+      state.catchupDay = activeDay;
+
+      // 1. Local Live Radar section (#1 + #37)
+      let liveHtml = "";
+      if (state.liveRadar.available && state.liveRadar.data) {
+        const d = state.liveRadar.data;
+        const vcrLive = (d.live_streams || []).filter((s) => s.is_vcr);
+        const otherLive = (d.live_streams || []).filter((s) => !s.is_vcr);
+        const alerts = d.alerts || [];
+        const gainers = (d.flow && d.flow.gainers) || [];
+        const losers = (d.flow && d.flow.losers) || [];
+        const polled = formatGeneratedAtJst(d.polled_at) || "取得済み";
+
+        liveHtml = `
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-xs font-semibold">
+                  <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+                  LIVE レーダー稼働中
+                </span>
+                <span class="text-xs text-slate-600 font-medium">VCR配信中 ${d.vcr_live_count}枠 / YT合計同接 ${Number(d.total_yt_viewers || 0).toLocaleString()}人</span>
+                <span class="text-[11px] text-slate-400">(${escapeHtml(polled)})</span>
+              </div>
+              <button id="refreshLiveRadarBtn" type="button"
+                class="inline-flex items-center gap-1.5 h-8 px-3 rounded-lg border border-slate-200 bg-white text-xs font-medium text-slate-700 hover:bg-slate-100 transition">
+                <i data-lucide="refresh-cw" class="w-3.5 h-3.5 ${state.liveRadar.loading ? "animate-spin" : ""}"></i>
+                <span>今すぐ更新</span>
+              </button>
+            </div>
+
+            ${alerts.length > 0 ? `
+              <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 space-y-1.5">
+                <div class="text-xs font-bold text-amber-900 flex items-center gap-1.5">
+                  <i data-lucide="flame" class="w-3.5 h-3.5 text-amber-600"></i>
+                  <span>イベント発生・同接急増アラート</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${alerts.map((a) => `
+                    <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener"
+                      class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white border border-amber-300 text-xs text-amber-900 hover:bg-amber-100 transition">
+                      <span class="font-semibold">${escapeHtml(a.reason)}</span>
+                    </a>
+                  `).join("")}
+                </div>
+              </div>
+            ` : ""}
+
+            ${(gainers.length > 0 || losers.length > 0) ? `
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div class="p-3 rounded-xl bg-emerald-50/60 border border-emerald-200/80">
+                  <div class="text-[11px] font-bold text-emerald-800 mb-1.5">↑ 視聴者流入（直近${Math.max(1, Math.round((d.flow.window_seconds || 60) / 60))}分）</div>
+                  <div class="space-y-1">
+                    ${gainers.length ? gainers.map((g) => `
+                      <div class="flex items-center justify-between text-xs">
+                        <a href="${escapeHtml(g.url)}" target="_blank" rel="noopener" class="font-medium text-slate-800 hover:underline">${escapeHtml(g.name)}</a>
+                        <span class="font-semibold text-emerald-700">+${Number(g.delta).toLocaleString()} (+${g.pct}%)</span>
+                      </div>
+                    `).join("") : `<p class="text-[11px] text-slate-400">大きな流入なし</p>`}
+                  </div>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div class="text-[11px] font-bold text-slate-700 mb-1.5">↓ 視聴者流出・配信終了</div>
+                  <div class="space-y-1">
+                    ${losers.length ? losers.map((l) => `
+                      <div class="flex items-center justify-between text-xs">
+                        <span class="font-medium text-slate-700">${escapeHtml(l.name)}</span>
+                        <span class="font-semibold text-rose-600">${Number(l.delta).toLocaleString()}</span>
+                      </div>
+                    `).join("") : `<p class="text-[11px] text-slate-400">大きな流出なし</p>`}
+                  </div>
+                </div>
+              </div>
+            ` : `<p class="text-[11px] text-slate-400">※視聴者大移動フローは2〜3分後に比較データが溜まると自動表示されます。</p>`}
+
+            <div>
+              <h4 class="text-xs font-bold text-slate-900 mb-2">現在 VCR STORY 配信中（${vcrLive.length}枠）</h4>
+              ${vcrLive.length ? `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                  ${vcrLive.map((s) => `
+                    <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener"
+                      class="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 hover:border-slate-400 hover:bg-slate-50 transition">
+                      <div class="w-16 h-10 rounded-lg bg-slate-100 overflow-hidden shrink-0 flex items-center justify-center">
+                        ${s.thumbnail ? `<img src="${escapeHtml(s.thumbnail)}" alt="" class="w-full h-full object-cover" />` : `<span class="text-[10px] font-bold text-purple-700">Twitch</span>`}
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-center gap-1.5">
+                          <span class="text-xs font-bold text-slate-900 truncate">${escapeHtml(s.name)}</span>
+                          ${renderRoleBadge(s.role_id, "xs")}
+                          <span class="ml-auto text-[11px] font-bold ${typeof s.viewers === "number" ? "text-rose-600" : "text-purple-600"} whitespace-nowrap">
+                            ${typeof s.viewers === "number" ? `${s.viewers.toLocaleString()}人` : "LIVE"}
+                          </span>
+                          ${typeof s.delta === "number" && Math.abs(s.delta) >= 100 ? `
+                            <span class="text-[10px] font-semibold ${s.delta > 0 ? "text-emerald-600" : "text-slate-400"}">${s.delta > 0 ? "+" : ""}${s.delta}</span>
+                          ` : ""}
+                        </div>
+                        <p class="text-[11px] text-slate-500 truncate mt-0.5">${escapeHtml(s.title)}</p>
+                      </div>
+                    </a>
+                  `).join("")}
+                </div>
+              ` : `<p class="text-xs text-slate-500">現在 VCR STORY のライブ配信は検出されていません（${otherLive.length}枠が別配信中）。</p>`}
+            </div>
+          </div>
+        `;
+      } else {
+        liveHtml = `
+          <div class="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+            <div class="flex items-center gap-2">
+              <i data-lucide="radio" class="w-4 h-4 text-slate-400 shrink-0"></i>
+              <span><strong>リアルタイム同接レーダー・大移動フロー</strong>はローカル起動（<code>start_vcr_viewer.bat</code> / <code>.command</code>）時に自動有効化されます。</span>
+            </div>
+            ${window.location.protocol !== "file:" ? `
+              <button id="refreshLiveRadarBtn" type="button" class="px-2.5 py-1 rounded-lg border border-slate-300 bg-white text-[11px] font-medium hover:bg-slate-100">再接続</button>
+            ` : ""}
+          </div>
+        `;
+      }
+
+      // 2. Archive Heat Wave + Spoiler-free 3-line Catchup (#13 + #61)
+      const dayStreams = state.streams.filter((s) => Number(s.day || 1) === activeDay);
+      const allDayItems = [];
+      for (const s of dayStreams) {
+        for (const t of (s.topics || [])) {
+          const mins = getTopicJstMinuteOfDay(s, t.seconds);
+          if (mins !== null) allDayItems.push({ stream: s, topic: t, mins });
+        }
+      }
+      const minBin = 17 * 60; // 17:00
+      const maxBin = 28 * 60; // 28:00 (04:00)
+      const buckets = [];
+      for (let b = minBin; b < maxBin; b += 30) {
+        const items = allDayItems.filter((it) => it.mins >= b && it.mins < b + 30);
+        const maxHeat = items.reduce((m, it) => Math.max(m, it.topic.heat || 70), 0);
+        buckets.push({ start: b, count: items.length, maxHeat });
+      }
+      const peakCount = Math.max(1, ...buckets.map((b) => b.count));
+
+      const cursor = Math.min(maxBin, Math.max(minBin + 30, state.catchupMinute));
+      const windowItems = allDayItems
+        .filter((it) => it.mins >= cursor - 60 && it.mins <= cursor)
+        .sort((a, b) => (b.topic.heat || 0) - (a.topic.heat || 0));
+      // Pick top 3 distinct events/streams so the 3-line summary is diverse
+      const top3 = [];
+      const seenKey = new Set();
+      for (const it of windowItems) {
+        const key = it.topic.event_id || `${it.stream.id}:${Math.floor(it.mins / 15)}`;
+        if (seenKey.has(key)) continue;
+        seenKey.add(key);
+        top3.push(it);
+        if (top3.length >= 3) break;
+      }
+      const hiddenFutureCount = allDayItems.filter((it) => it.mins > cursor).length;
+
+      return `
+        <div class="space-y-4">
+          ${liveHtml}
+
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-bold text-slate-900">途中合流3行サマリー（ネタバレなし）＆ 1日の熱狂ウェーブ</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">選んだ時刻より「直前60分間」の出来事だけを3行で表示。未来の展開（${hiddenFutureCount}件）は完全封印します。</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-1">
+                ${days.map((d) => `
+                  <button type="button" data-catchup-day="${d}"
+                    class="px-2.5 py-1 rounded-full text-xs font-medium border transition ${
+                      d === activeDay ? "bg-slate-900 text-white border-slate-900" : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
+                    }">Day ${d}</button>
+                `).join("")}
+              </div>
+            </div>
+
+            <!-- 30-min Heat Wave Bars -->
+            <div class="pt-1">
+              <div class="flex items-end gap-1 h-24 px-1 border-b border-slate-200">
+                ${buckets.map((b) => {
+                  const pct = b.count ? Math.max(14, Math.round((b.count / peakCount) * 100)) : 4;
+                  const isFuture = b.start >= cursor;
+                  const isWin = b.start >= cursor - 60 && b.start < cursor;
+                  const barCls = isWin
+                    ? "bg-indigo-600 hover:bg-indigo-700"
+                    : (isFuture ? "bg-slate-200 hover:bg-slate-300" : "bg-slate-400 hover:bg-slate-500");
+                  return `
+                    <button type="button" data-wave-min="${b.start + 30}" title="${formatExtendedClock(b.start)}〜 (${b.count}シーン)"
+                      class="flex-1 flex flex-col items-center justify-end h-full group">
+                      <div class="w-full rounded-t ${barCls} transition-all" style="height:${pct}%"></div>
+                    </button>
+                  `;
+                }).join("")}
+              </div>
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1 px-1">
+                <span>17:00</span><span>19:30</span><span>22:00</span><span>24:30</span><span>27:30</span>
+              </div>
+            </div>
+
+            <!-- Time Slider -->
+            <div class="flex items-center gap-3 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5">
+              <span class="text-xs font-semibold text-slate-700 whitespace-nowrap">現在視聴時刻:</span>
+              <input id="catchupTimeSlider" type="range" min="${minBin + 30}" max="${maxBin}" step="15" value="${cursor}"
+                class="flex-1 accent-indigo-600" />
+              <span class="text-sm font-bold text-indigo-700 tabular-nums whitespace-nowrap">${formatExtendedClock(cursor)} JST</span>
+            </div>
+
+            <!-- 3-Line Catchup Cards -->
+            <div class="space-y-2">
+              <div class="text-xs font-semibold text-slate-700">直前60分（${formatExtendedClock(cursor - 60)} 〜 ${formatExtendedClock(cursor)}）の3行キャッチアップ</div>
+              ${top3.length ? top3.map((it, idx) => {
+                const jump = it.topic.jump_url || buildJumpUrl(it.stream.url, it.topic.seconds);
+                return `
+                  <div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center gap-2.5">
+                    <div class="flex items-center gap-2 shrink-0">
+                      <span class="w-6 h-6 rounded-full bg-indigo-600 text-white text-xs font-bold inline-flex items-center justify-center">${idx + 1}</span>
+                      <span class="text-[11px] font-bold text-slate-500 tabular-nums">${formatExtendedClock(it.mins)}</span>
+                      <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700">${escapeHtml(getCanonicalStreamerName(it.stream))}</span>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <div class="text-xs font-bold text-slate-900">${escapeHtml(it.topic.heading)}</div>
+                      <p class="text-[11px] text-slate-600 line-clamp-2 mt-0.5">${escapeHtml(it.topic.summary)}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <button type="button" data-explore-play="${escapeHtml(it.stream.id)}|${escapeHtml(it.topic.id)}"
+                        class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[11px] font-medium hover:bg-slate-700">再生</button>
+                      <a href="${escapeHtml(jump)}" target="_blank" rel="noopener"
+                        class="px-2.5 py-1 rounded-lg border border-slate-200 bg-white text-[11px] text-slate-700 hover:bg-slate-100">元配信</a>
+                    </div>
+                  </div>
+                `;
+              }).join("") : `
+                <div class="p-4 rounded-xl border border-dashed border-slate-200 text-center text-xs text-slate-400">
+                  ${formatExtendedClock(cursor - 60)}〜${formatExtendedClock(cursor)} の記録シーンはありません。スライダーを盛り上がりバーのある時間帯へ動かしてください。
+                </div>
+              `}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function pickGachaTopic() {
+      const moodRules = {
+        all: () => true,
+        comedy: (s, t) => /爆笑|コメディ|笑|ボケ|ツッコミ|ネタ|茶番|カオス|珍|面白/.test(`${t.heading} ${t.summary} ${(t.tags || []).join(" ")}`),
+        crime: (s, t) => /強盗|犯罪|チェイス|抗争|銃撃|襲撃|警察|逮捕|銀行|コンビニ|ATM|ギャング/.test(`${t.heading} ${t.summary} ${(t.tags || []).join(" ")}`),
+        drama: (s, t) => (t.heat || 0) >= 88 || /神回|感動|決意|誕生|結成|ドラマ|面接|説得|約束/.test(`${t.heading} ${t.summary} ${(t.tags || []).join(" ")}`),
+        chill: (s, t) => /店|飲食|パチスロ|釣り|タクシー|メカニック|商売|雑談|交流|新人|スーパー/.test(`${t.heading} ${t.summary} ${(t.tags || []).join(" ")}`),
+        chaos: (s, t) => /パニック|遭難|水没|餓死|爆死|流出|バグ|カオス|飛び蹴り|絶叫/.test(`${t.heading} ${t.summary} ${(t.tags || []).join(" ")}`),
+        oshi: (s, t) => {
+          const toks = getOshiMatchTokens();
+          if (isStreamOshi(s)) return true;
+          const hay = `${t.heading} ${t.summary} ${(t.involved || []).join(" ")}`.toLowerCase();
+          return toks.some((tk) => hay.includes(tk));
+        }
+      };
+      const matchFn = moodRules[state.gachaMood] || moodRules.all;
+      const pool = [];
+      for (const s of state.streams) {
+        if (isStreamMuted(s)) continue;
+        if (state.gachaDay !== "all" && Number(s.day) !== Number(state.gachaDay)) continue;
+        for (const t of (s.topics || [])) {
+          if (state.gachaUnwatchedOnly && state.watched[t.id]) continue;
+          if (matchFn(s, t)) pool.push({ streamId: s.id, topicId: t.id });
+        }
+      }
+      if (pool.length === 0) {
+        state.gachaPick = null;
+        showToast("条件に合うシーンがありませんでした（条件を緩めてみてください）");
+        return;
+      }
+      // Avoid immediate repeat when possible
+      const prevId = state.gachaPick && state.gachaPick.topicId;
+      const filtered = pool.length > 1 ? pool.filter((x) => x.topicId !== prevId) : pool;
+      state.gachaPick = filtered[Math.floor(Math.random() * filtered.length)];
+    }
+
+    function renderExploreGachaTab() {
+      const days = Array.from(new Set(state.streams.map((s) => Number(s.day || 1)))).sort((a, b) => a - b);
+      const moods = [
+        ["all", "おまかせ"],
+        ["comedy", "爆笑・コント"],
+        ["crime", "犯罪・銃撃戦"],
+        ["drama", "神回・ドラマ"],
+        ["chill", "商売・ほのぼの"],
+        ["chaos", "カオス・珍事"],
+        ["oshi", "★推し関連"]
+      ];
+
+      let pickedStream = null;
+      let pickedTopic = null;
+      if (state.gachaPick) {
+        pickedStream = state.streams.find((s) => s.id === state.gachaPick.streamId);
+        if (pickedStream) pickedTopic = (pickedStream.topics || []).find((t) => t.id === state.gachaPick.topicId);
+      }
+
+      // POV Diagnosis (#18) scoring
+      const byPerson = new Map();
+      for (const s of state.streams) {
+        if (isStreamMuted(s)) continue;
+        if (state.diagPlatform !== "all" && s.platform !== state.diagPlatform) continue;
+        const name = getCanonicalStreamerName(s);
+        if (!byPerson.has(name)) {
+          byPerson.set(name, { name, streams: [], topics: [], roles: new Set(), platform: s.platform });
+        }
+        const rec = byPerson.get(name);
+        rec.streams.push(s);
+        rec.roles.add(s.role_id);
+        for (const t of (s.topics || [])) rec.topics.push({ stream: s, topic: t });
+      }
+      const vibeRe = {
+        comedy: /爆笑|コメディ|笑|カオス|ボケ|ツッコミ|パニック|珍/,
+        crime: /強盗|犯罪|抗争|銃撃|チェイス|警察|逮捕|ギャング|襲撃/,
+        drama: /神回|結成|面接|約束|ドラマ|仲間|救出|感動|合流/,
+        chill: /店|飲食|パチスロ|釣り|商売|メカニック|タクシー|交流|新人/
+      }[state.diagVibe] || /./;
+
+      const diagRanked = Array.from(byPerson.values()).map((rec) => {
+        if (state.diagRole !== "all" && !rec.roles.has(state.diagRole)) return null;
+        if (rec.topics.length === 0) return null;
+        let vibeHits = 0;
+        let maxHeat = 0;
+        let best = rec.topics[0];
+        for (const it of rec.topics) {
+          const txt = `${it.topic.heading} ${it.topic.summary} ${(it.topic.tags || []).join(" ")}`;
+          const hit = vibeRe.test(txt);
+          if (hit) vibeHits++;
+          const h = (it.topic.heat || 75) + (hit ? 15 : 0);
+          if (h > maxHeat) { maxHeat = h; best = it; }
+        }
+        const score = vibeHits * 12 + Math.min(rec.topics.length, 20) * 1.5 + maxHeat * 0.4;
+        return { ...rec, vibeHits, score, best, latestStream: rec.streams[rec.streams.length - 1] };
+      }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 3);
+
+      return `
+        <div class="space-y-4">
+          <!-- #54 Mood Gacha -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-bold text-slate-900">今の気分で1枠ガチャ</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">気分を選んでボタン1発で、照合済みアーカイブからおすすめシーンを1本引き当てます。</p>
+              </div>
+              <button id="spinGachaBtn" type="button"
+                class="inline-flex items-center gap-1.5 h-9 px-4 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 shadow-xs transition">
+                <i data-lucide="dices" class="w-4 h-4"></i>
+                <span>ガチャを回す！</span>
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${moods.map(([id, label]) => `
+                <button type="button" data-gacha-mood="${id}"
+                  class="px-3 py-1 rounded-full text-xs font-medium border transition ${
+                    state.gachaMood === id
+                      ? "bg-slate-900 text-white border-slate-900"
+                      : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
+                  }">${label}</button>
+              `).join("")}
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-xs text-slate-600">
+              <label class="inline-flex items-center gap-1.5">
+                <span>対象Day:</span>
+                <select id="gachaDaySelect" class="h-7 px-2 rounded-lg border border-slate-200 bg-white text-xs">
+                  <option value="all" ${state.gachaDay === "all" ? "selected" : ""}>全Day</option>
+                  ${days.map((d) => `<option value="${d}" ${String(state.gachaDay) === String(d) ? "selected" : ""}>Day ${d}</option>`).join("")}
+                </select>
+              </label>
+              <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                <input id="gachaUnwatchedCheck" type="checkbox" ${state.gachaUnwatchedOnly ? "checked" : ""} class="rounded border-slate-300" />
+                <span>未視聴シーンだけから引く</span>
+              </label>
+            </div>
+
+            ${pickedStream && pickedTopic ? (() => {
+              const jump = pickedTopic.jump_url || buildJumpUrl(pickedStream.url, pickedTopic.seconds);
+              const clock = computeTopicRealClock(pickedStream, pickedTopic.seconds);
+              return `
+                <div id="gachaResultCard" class="p-4 rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 space-y-2.5">
+                  <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                    <span class="px-2 py-0.5 rounded-full bg-indigo-600 text-white font-bold">Day ${pickedStream.day}</span>
+                    <span class="font-bold text-slate-900">${escapeHtml(pickedStream.channel)}</span>
+                    ${renderRoleBadge(pickedTopic.role_id || pickedStream.role_id, "xs")}
+                    <span class="text-slate-500 tabular-nums">${escapeHtml(pickedTopic.time_str)}${clock && clock.shortLabel ? ` (${escapeHtml(clock.shortLabel)})` : ""}</span>
+                    ${typeof pickedTopic.heat === "number" ? `<span class="ml-auto font-bold text-rose-600">🔥 ${pickedTopic.heat}</span>` : ""}
+                  </div>
+                  <h4 class="text-sm font-bold text-slate-900">${escapeHtml(pickedTopic.heading)}</h4>
+                  <p class="text-xs text-slate-700 leading-relaxed">${escapeHtml(pickedTopic.summary)}</p>
+                  <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                    <button type="button" data-explore-play="${escapeHtml(pickedStream.id)}|${escapeHtml(pickedTopic.id)}"
+                      class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-slate-700">
+                      <i data-lucide="play" class="w-3.5 h-3.5"></i><span>ページ内再生</span>
+                    </button>
+                    <a href="${escapeHtml(jump)}" target="_blank" rel="noopener"
+                      class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-medium text-slate-700 hover:bg-slate-100">
+                      <span>元配信を開く</span>
+                    </a>
+                    <button type="button" id="spinGachaAgainBtn"
+                      class="px-3 py-1.5 rounded-lg border border-indigo-200 bg-white text-xs font-medium text-indigo-700 hover:bg-indigo-50">もう1回回す</button>
+                  </div>
+                </div>
+              `;
+            })() : `
+              <div class="p-6 rounded-xl border border-dashed border-slate-200 text-center text-xs text-slate-400">
+                上の「ガチャを回す！」を押すと、今の気分に合う1シーンをランダム選出します。
+              </div>
+            `}
+          </div>
+
+          <!-- #18 Recommended POV Diagnosis -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">おすすめ視点診断（3問）</h3>
+              <p class="text-[11px] text-slate-500 mt-0.5">好みを選ぶと、現在のデータからあなたに合う配信者TOP3と「まず見るべき1本目」を提案します。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-700 mb-1.5">1. 見たい雰囲気</div>
+                <select id="diagVibeSelect" class="w-full h-8 px-2 rounded-lg border border-slate-200 bg-white text-xs">
+                  <option value="comedy" ${state.diagVibe === "comedy" ? "selected" : ""}>爆笑・コント・カオス</option>
+                  <option value="crime" ${state.diagVibe === "crime" ? "selected" : ""}>大型犯罪・チェイス・抗争</option>
+                  <option value="drama" ${state.diagVibe === "drama" ? "selected" : ""}>神回・人間ドラマ・結成</option>
+                  <option value="chill" ${state.diagVibe === "chill" ? "selected" : ""}>商売・飲食店・交流</option>
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-700 mb-1.5">2. 気になる勢力</div>
+                <select id="diagRoleSelect" class="w-full h-8 px-2 rounded-lg border border-slate-200 bg-white text-xs">
+                  <option value="all" ${state.diagRole === "all" ? "selected" : ""}>こだわりなし</option>
+                  ${state.roles.map((r) => `<option value="${escapeHtml(r.id)}" ${state.diagRole === r.id ? "selected" : ""}>${escapeHtml(r.name)}</option>`).join("")}
+                </select>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="font-semibold text-slate-700 mb-1.5">3. 配信サイト</div>
+                <select id="diagPlatformSelect" class="w-full h-8 px-2 rounded-lg border border-slate-200 bg-white text-xs">
+                  <option value="all" ${state.diagPlatform === "all" ? "selected" : ""}>どちらでも</option>
+                  <option value="youtube" ${state.diagPlatform === "youtube" ? "selected" : ""}>YouTube</option>
+                  <option value="twitch" ${state.diagPlatform === "twitch" ? "selected" : ""}>Twitch</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              ${diagRanked.length ? diagRanked.map((rec, i) => `
+                <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 flex flex-col justify-between gap-2.5">
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <span class="px-1.5 py-0.5 rounded bg-slate-900 text-white text-[10px] font-bold">#${i + 1}</span>
+                      <span class="text-xs font-bold text-slate-900 truncate">${escapeHtml(rec.name)}</span>
+                      ${renderRoleBadge(rec.latestStream.role_id, "xs")}
+                    </div>
+                    <p class="text-[11px] text-slate-500">一致シーン ${rec.vibeHits}件 / 全${rec.topics.length}シーン</p>
+                    <div class="mt-2 p-2 rounded-lg bg-white border border-slate-200">
+                      <div class="text-[10px] text-indigo-600 font-semibold">まず見る1本目 (Day ${rec.best.stream.day})</div>
+                      <div class="text-[11px] font-bold text-slate-800 line-clamp-2 mt-0.5">${escapeHtml(rec.best.topic.heading)}</div>
+                    </div>
+                  </div>
+                  <div class="flex gap-1.5">
+                    <button type="button" data-explore-play="${escapeHtml(rec.best.stream.id)}|${escapeHtml(rec.best.topic.id)}"
+                      class="flex-1 py-1.5 rounded-lg bg-slate-900 text-white text-[11px] font-medium hover:bg-slate-700">1本目を再生</button>
+                    <button type="button" data-goto-stream="${escapeHtml(rec.latestStream.id)}"
+                      class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-[11px] text-slate-700 hover:bg-slate-100">視点へ</button>
+                  </div>
+                </div>
+              `).join("") : `<p class="text-xs text-slate-400 col-span-3">条件に合う配信者が見つかりませんでした。</p>`}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExploreReverseTab() {
+      const days = Array.from(new Set(state.streams.map((s) => Number(s.day || 1)))).sort((a, b) => a - b);
+      // Build participant frequency map across all streams + involved
+      const counts = new Map();
+      for (const s of state.streams) {
+        const own = getCanonicalStreamerName(s);
+        if (own) counts.set(own, (counts.get(own) || 0));
+        for (const t of (s.topics || [])) {
+          for (const p of (t.involved || [])) {
+            const clean = normalizePersonLabel(p);
+            if (!clean || clean === "警察" || clean === "救急隊") continue;
+            counts.set(clean, (counts.get(clean) || 0) + 1);
+          }
+        }
+      }
+      const allPeople = Array.from(counts.entries())
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja"))
+        .map(([n]) => n);
+
+      // Default target: first pinned oshi streamer or Kamito / first popular person
+      if (!state.reversePerson || !allPeople.includes(state.reversePerson)) {
+        const oshiStream = state.streams.find((s) => isStreamOshi(s));
+        state.reversePerson = oshiStream ? getCanonicalStreamerName(oshiStream) : (allPeople.includes("Kamito") ? "Kamito" : (allPeople[0] || ""));
+      }
+      const target = state.reversePerson;
+      const targetTokens = getPersonTokens(target);
+      const quickPeople = Array.from(new Set([
+        ...state.streams.filter((s) => isStreamOshi(s)).map((s) => getCanonicalStreamerName(s)),
+        "Kamito", "柊ツルギ", "ローレン・イロアス", "ボドカ", "叶", "葛葉",
+        ...allPeople.slice(0, 8)
+      ])).filter((n) => allPeople.includes(n)).slice(0, 10);
+
+      const rumorRe = /噂|伝聞|話題|不在|落ちた|電話|電凸|失踪|探|聞いて|聞いた|らしい|陰口|悪口|イジリ|語/;
+      const matches = [];
+      for (const s of state.streams) {
+        if (state.reverseDay !== "all" && Number(s.day) !== Number(state.reverseDay)) continue;
+        const own = getCanonicalStreamerName(s);
+        // Exclude the target's OWN streams — this is "Other-POV Reverse Lookup"!
+        if (own === target || targetTokens.some((tk) => tk.length >= 2 && own.toLowerCase() === tk)) continue;
+        for (const t of (s.topics || [])) {
+          const invMatch = (t.involved || []).some((p) => {
+            const norm = normalizePersonLabel(p);
+            if (norm === target) return true;
+            const pl = String(p || "").toLowerCase();
+            return targetTokens.some((tk) => pl === tk || (tk.length >= 3 && pl.includes(tk)));
+          });
+          const txt = `${t.heading} ${t.summary}`;
+          const txtLow = txt.toLowerCase();
+          const txtMatch = targetTokens.some((tk) => tk.length >= 3 && txtLow.includes(tk));
+          if (!invMatch && !txtMatch) continue;
+          const isRumor = rumorRe.test(txt);
+          if (state.reverseKind === "direct" && isRumor) continue;
+          if (state.reverseKind === "rumor" && !isRumor) continue;
+          matches.push({ stream: s, topic: t, isRumor, startMs: (getStreamStartMs(s) || 0) + (t.seconds || 0) * 1000 });
+        }
+      }
+      matches.sort((a, b) => a.startMs - b.startMs);
+
+      return `
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">他視点の推し逆引き（映り込み＆裏での噂）</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">選んだ人物が<strong>本人以外の配信</strong>に登場した・名前が出たシーンを時系列で一覧表示します。</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5">
+            ${quickPeople.map((p) => `
+              <button type="button" data-reverse-person="${escapeHtml(p)}"
+                class="px-2.5 py-1 rounded-full text-xs font-medium border transition ${
+                  p === target ? "bg-slate-900 text-white border-slate-900" : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
+                }">${escapeHtml(p)}</button>
+            `).join("")}
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <select id="reversePersonSelect" class="h-8 px-2.5 rounded-lg border border-slate-200 bg-white text-xs font-medium">
+              ${allPeople.map((p) => `<option value="${escapeHtml(p)}" ${p === target ? "selected" : ""}>${escapeHtml(p)} (${counts.get(p) || 0})</option>`).join("")}
+            </select>
+            <div class="inline-flex bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+              ${[["all", "すべて"], ["direct", "🤝 直接遭遇"], ["rumor", "💬 裏で話題・噂"]].map(([k, lb]) => `
+                <button type="button" data-reverse-kind="${k}"
+                  class="px-2.5 py-1 rounded-md text-[11px] font-medium ${state.reverseKind === k ? "bg-white text-slate-900 shadow-xs" : "text-slate-500"}">${lb}</button>
+              `).join("")}
+            </div>
+            <select id="reverseDaySelect" class="h-8 px-2 rounded-lg border border-slate-200 bg-white text-xs">
+              <option value="all" ${state.reverseDay === "all" ? "selected" : ""}>全Day</option>
+              ${days.map((d) => `<option value="${d}" ${String(state.reverseDay) === String(d) ? "selected" : ""}>Day ${d}</option>`).join("")}
+            </select>
+            <span class="ml-auto text-[11px] text-slate-500 font-semibold">${matches.length}件ヒット</span>
+          </div>
+
+          <div class="space-y-2">
+            ${matches.length ? matches.map((m) => {
+              const jump = m.topic.jump_url || buildJumpUrl(m.stream.url, m.topic.seconds);
+              const clock = computeTopicRealClock(m.stream, m.topic.seconds);
+              return `
+                <div class="p-3 rounded-xl border border-slate-200 hover:border-slate-300 bg-slate-50/50 space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                    <span class="px-1.5 py-0.5 rounded bg-slate-800 text-white font-bold">Day ${m.stream.day}</span>
+                    <span class="font-bold text-slate-900">${escapeHtml(getCanonicalStreamerName(m.stream))} 視点</span>
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${m.isRumor ? "bg-amber-100 text-amber-800" : "bg-sky-100 text-sky-800"}">
+                      ${m.isRumor ? "💬 裏で話題・噂" : "🤝 直接遭遇・同席"}
+                    </span>
+                    <span class="text-slate-500 tabular-nums">${escapeHtml(m.topic.time_str)}${clock && clock.shortLabel ? ` (${escapeHtml(clock.shortLabel)})` : ""}</span>
+                    <div class="ml-auto flex items-center gap-1.5">
+                      <button type="button" data-explore-play="${escapeHtml(m.stream.id)}|${escapeHtml(m.topic.id)}"
+                        class="px-2 py-0.5 rounded bg-slate-900 text-white text-[11px] hover:bg-slate-700">再生</button>
+                      <a href="${escapeHtml(jump)}" target="_blank" rel="noopener"
+                        class="px-2 py-0.5 rounded border border-slate-200 bg-white text-[11px] text-slate-700 hover:bg-slate-100">元配信</a>
+                    </div>
+                  </div>
+                  <div class="text-xs font-bold text-slate-900">${escapeHtml(m.topic.heading)}</div>
+                  <p class="text-[11px] text-slate-600 leading-relaxed">${escapeHtml(m.topic.summary)}</p>
+                </div>
+              `;
+            }).join("") : `
+              <div class="p-6 rounded-xl border border-dashed border-slate-200 text-center text-xs text-slate-400">
+                ${escapeHtml(target)} が登場する他視点シーンは見つかりませんでした。
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExploreRosterTab() {
+      const days = Array.from(new Set(state.streams.map((s) => Number(s.day || 1)))).sort((a, b) => a - b);
+      // Track per-streamer history across Days to detect transfers
+      const historyByName = new Map();
+      for (const s of [...state.streams].sort((a, b) => Number(a.day) - Number(b.day))) {
+        const name = getCanonicalStreamerName(s);
+        if (!historyByName.has(name)) historyByName.set(name, []);
+        historyByName.get(name).push(s);
+      }
+
+      const transfers = [];
+      for (const [name, list] of historyByName.entries()) {
+        if (list.length < 2) continue;
+        const first = list[0];
+        const last = list[list.length - 1];
+        const f1 = `${getRoleById(first.role_id).name}${first.faction ? `・${first.faction}` : ""}`;
+        const f2 = `${getRoleById(last.role_id).name}${last.faction ? `・${last.faction}` : ""}`;
+        if (first.role_id !== last.role_id || (first.faction || "") !== (last.faction || "")) {
+          transfers.push({ name, fromDay: first.day, toDay: last.day, fromLabel: f1, toLabel: f2, streamId: last.id });
+        }
+      }
+
+      // Build active roster snapshot for selected Day or latest
+      const activePlayers = [];
+      for (const [name, list] of historyByName.entries()) {
+        let picked = null;
+        if (state.rosterDay === "latest") {
+          picked = list[list.length - 1];
+        } else {
+          picked = list.find((s) => Number(s.day) === Number(state.rosterDay));
+        }
+        if (!picked) continue;
+        const totalTopics = state.rosterDay === "latest"
+          ? list.reduce((a, s) => a + (s.topics || []).length, 0)
+          : (picked.topics || []).length;
+        const maxHeat = (picked.topics || []).reduce((m, t) => Math.max(m, t.heat || 0), 0);
+        activePlayers.push({ name, stream: picked, totalTopics, maxHeat, daysActive: list.map((s) => s.day) });
+      }
+
+      const byRole = new Map();
+      for (const r of state.roles) byRole.set(r.id, []);
+      for (const p of activePlayers) {
+        const rid = byRole.has(p.stream.role_id) ? p.stream.role_id : "other";
+        byRole.get(rid).push(p);
+      }
+
+      return `
+        <div class="space-y-4">
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-bold text-slate-900">勢力ロスター戦力ボード</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">職業・ギャング別の現在メンバー編成と、Day間の移籍・転身ログを一覧化します（クリックで視点へ）。</p>
+              </div>
+              <div class="flex flex-wrap gap-1">
+                <button type="button" data-roster-day="latest"
+                  class="px-2.5 py-1 rounded-full text-xs font-medium border ${state.rosterDay === "latest" ? "bg-slate-900 text-white border-slate-900" : "bg-slate-50 text-slate-600 border-slate-200"}">最新</button>
+                ${days.map((d) => `
+                  <button type="button" data-roster-day="${d}"
+                    class="px-2.5 py-1 rounded-full text-xs font-medium border ${String(state.rosterDay) === String(d) ? "bg-slate-900 text-white border-slate-900" : "bg-slate-50 text-slate-600 border-slate-200"}">Day ${d}</button>
+                `).join("")}
+              </div>
+            </div>
+
+            ${transfers.length ? `
+              <div class="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-200/80 space-y-2">
+                <div class="text-xs font-bold text-indigo-900">🔄 ストーブリーグ（Day間の所属・職業変化 ${transfers.length}名）</div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-1.5">
+                  ${transfers.slice(0, 12).map((tr) => `
+                    <button type="button" data-goto-stream="${escapeHtml(tr.streamId)}"
+                      class="text-left px-2.5 py-1.5 rounded-lg bg-white border border-indigo-100 hover:border-indigo-300 text-[11px] flex items-center gap-1.5 transition">
+                      <span class="font-bold text-slate-900 shrink-0">${escapeHtml(tr.name)}</span>
+                      <span class="text-slate-400 truncate">D${tr.fromDay} ${escapeHtml(tr.fromLabel)}</span>
+                      <span class="text-indigo-600 font-bold shrink-0">→</span>
+                      <span class="text-indigo-900 font-semibold truncate">D${tr.toDay} ${escapeHtml(tr.toLabel)}</span>
+                    </button>
+                  `).join("")}
+                </div>
+              </div>
+            ` : ""}
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${state.roles.map((role) => {
+                const members = (byRole.get(role.id) || []).sort((a, b) => b.totalTopics - a.totalTopics);
+                if (members.length === 0) return "";
+                const rs = getRoleStyle(role.id);
+                // Group by faction inside each role
+                const factions = new Map();
+                for (const m of members) {
+                  const f = m.stream.faction || "未分類";
+                  if (!factions.has(f)) factions.set(f, []);
+                  factions.get(f).push(m);
+                }
+                return `
+                  <div class="rounded-xl border border-slate-200 overflow-hidden bg-slate-50/40">
+                    <div class="px-3.5 py-2.5 border-b border-slate-200 bg-white flex items-center justify-between">
+                      <div class="flex items-center gap-2">
+                        ${renderRoleBadge(role.id, "sm")}
+                        <span class="text-xs font-bold text-slate-800">${members.length}名</span>
+                      </div>
+                      <span class="text-[11px] text-slate-400">${members.reduce((a, m) => a + m.totalTopics, 0)}シーン</span>
+                    </div>
+                    <div class="p-3 space-y-2.5">
+                      ${Array.from(factions.entries()).map(([fac, list]) => `
+                        <div>
+                          <div class="text-[10px] font-bold uppercase tracking-wide text-slate-500 mb-1">${escapeHtml(fac)}</div>
+                          <div class="flex flex-wrap gap-1.5">
+                            ${list.map((m) => `
+                              <button type="button" data-goto-stream="${escapeHtml(m.stream.id)}"
+                                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border ${rs.border || "border-slate-200"} bg-white hover:bg-slate-100 text-xs transition">
+                                <span class="font-semibold text-slate-900">${escapeHtml(m.name)}</span>
+                                ${m.stream.character_name ? `<span class="text-[10px] text-slate-400">(${escapeHtml(m.stream.character_name)})</span>` : ""}
+                                <span class="text-[10px] px-1 rounded bg-slate-100 text-slate-600 font-semibold">${m.totalTopics}</span>
+                              </button>
+                            `).join("")}
+                          </div>
+                        </div>
+                      `).join("")}
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExploreArcsTab() {
+      // Auto-discover cross-Day arcs from recurring character pairs & recurring story motifs
+      const arcBuckets = new Map();
+      const addArc = (key, title, kind, stream, topic) => {
+        if (!arcBuckets.has(key)) arcBuckets.set(key, { key, title, kind, items: [], days: new Set() });
+        const b = arcBuckets.get(key);
+        if (!b.items.some((x) => x.topic.id === topic.id)) {
+          b.items.push({ stream, topic, day: Number(stream.day || 1), ms: (getStreamStartMs(stream) || 0) + (topic.seconds || 0) * 1000 });
+          b.days.add(Number(stream.day || 1));
+        }
+      };
+
+      const motifs = [
+        ["motif:パチスロ", "パチスロVCR 営業・抽選ストーリー", /パチスロ|スロット|朝一抽選|8156/],
+        ["motif:ママ友", "ママ友ギャング・設立＆暴走劇", /ママ友|シンママ/],
+        ["motif:ガチャ", "車両ガチャ＆金策の軌跡", /車両ガチャ|ガチャ.*爆死|プール清掃/],
+        ["motif:エッサホイ", "ハセシン「エッサホイ車」旋風", /エッサホイ|人力車/],
+        ["motif:あみだ", "ギャングあみだくじ・結成＆抗争", /あみだ|ギャング.*決|ボス.*決定|新ギャング/],
+        ["motif:警察辞職", "警察組織の激震・人材異動", /警察.*辞|署長|警察勧誘|警察.*面接/]
+      ];
+
+      for (const s of state.streams) {
+        const own = getCanonicalStreamerName(s);
+        for (const t of (s.topics || [])) {
+          const txt = `${t.heading} ${t.summary}`;
+          for (const [k, label, re] of motifs) {
+            if (re.test(txt)) addArc(k, label, "テーマ", s, t);
+          }
+          // Pair arcs: streamer + each involved person
+          for (const inv of (t.involved || [])) {
+            const other = normalizePersonLabel(inv);
+            if (!other || other === own || other === "警察" || other === "救急隊") continue;
+            const pair = [own, other].sort((a, b) => a.localeCompare(b, "ja"));
+            addArc(`pair:${pair[0]}×${pair[1]}`, `${pair[0]} × ${pair[1]}`, "コンビ・因縁", s, t);
+          }
+        }
+      }
+
+      const arcs = Array.from(arcBuckets.values())
+        .filter((a) => a.days.size >= 2 && a.items.length >= 2)
+        .sort((a, b) => (b.days.size - a.days.size) || (b.items.length - a.items.length))
+        .slice(0, 12);
+
+      return `
+        <div class="space-y-4">
+          <!-- #62 Personal Unresolved Flag Tracker -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-3">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">気になる伏線・未回収フラグメモ（ブラウザ保存）</h3>
+              <p class="text-[11px] text-slate-500 mt-0.5">「落ちたら3人でラーメン屋」「〇〇に借金」など気になるフラグを記録。正本が毎日更新されても消えません。</p>
+            </div>
+            <form id="addFlagForm" class="flex gap-2">
+              <input id="newFlagInput" type="text" placeholder="例: Day 1 ツルギ・ローレン・ボドカ「落ちたら3人でラーメン屋」"
+                class="flex-1 h-9 px-3 rounded-lg border border-slate-200 text-xs focus:outline-none focus:border-slate-400" />
+              <button type="submit" class="h-9 px-3.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-slate-700 shrink-0">フラグ登録</button>
+            </form>
+            ${state.flagMemos.length ? `
+              <div class="space-y-1.5">
+                ${state.flagMemos.map((f) => `
+                  <div class="flex items-center gap-2 p-2.5 rounded-xl border ${f.resolved ? "bg-emerald-50/70 border-emerald-200" : "bg-slate-50 border-slate-200"}">
+                    <button type="button" data-toggle-flag="${escapeHtml(f.id)}"
+                      class="px-2 py-0.5 rounded-full text-[10px] font-bold shrink-0 ${f.resolved ? "bg-emerald-600 text-white" : "bg-amber-100 text-amber-800 hover:bg-amber-200"}">
+                      ${f.resolved ? "✅ 回収済" : "⏳ 未回収"}
+                    </button>
+                    <span class="text-xs flex-1 ${f.resolved ? "line-through text-slate-400" : "text-slate-800 font-medium"}">${escapeHtml(f.text)}</span>
+                    <button type="button" data-delete-flag="${escapeHtml(f.id)}" aria-label="削除"
+                      class="text-slate-400 hover:text-rose-600 text-xs px-1">✕</button>
+                  </div>
+                `).join("")}
+              </div>
+            ` : `<p class="text-[11px] text-slate-400">まだ個人フラグは登録されていません。</p>`}
+          </div>
+
+          <!-- #48 Auto-detected Multi-Day Story Arcs -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">Day横断・連続ストーリー＆因縁アーク（自動抽出 ${arcs.length}件）</h3>
+              <p class="text-[11px] text-slate-500 mt-0.5">複数Dayにまたがって再登場するコンビ・因縁・組織テーマを時系列で繋いでいます。</p>
+            </div>
+            ${arcs.length ? `
+              <div class="space-y-3">
+                ${arcs.map((arc) => {
+                  const sorted = [...arc.items].sort((a, b) => a.ms - b.ms);
+                  // Show up to 6 key beats across days
+                  const beats = sorted.slice(0, 6);
+                  return `
+                    <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/50 space-y-2">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${arc.kind === "テーマ" ? "bg-violet-100 text-violet-800" : "bg-sky-100 text-sky-800"}">${arc.kind}</span>
+                        <span class="text-xs font-bold text-slate-900">${escapeHtml(arc.title)}</span>
+                        <span class="ml-auto text-[11px] text-slate-500">${Array.from(arc.days).sort((a, b) => a - b).map((d) => `Day ${d}`).join(" → ")}（全${arc.items.length}シーン）</span>
+                      </div>
+                      <div class="border-l-2 border-indigo-200 pl-3 space-y-1.5">
+                        ${beats.map((b) => `
+                          <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                            <span class="px-1.5 py-0.2 rounded bg-indigo-600 text-white text-[10px] font-bold">D${b.day}</span>
+                            <span class="font-semibold text-slate-700">${escapeHtml(getCanonicalStreamerName(b.stream))}</span>
+                            <span class="text-slate-800 flex-1 min-w-[160px] truncate">${escapeHtml(b.topic.heading)}</span>
+                            <button type="button" data-explore-play="${escapeHtml(b.stream.id)}|${escapeHtml(b.topic.id)}"
+                              class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[10px] font-medium text-slate-700 hover:bg-slate-100">再生</button>
+                          </div>
+                        `).join("")}
+                      </div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            ` : `<p class="text-xs text-slate-400">2日以上のデータが揃うと、Day横断の伏線・因縁アークが自動で並びます。</p>`}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExploreView(container) {
+      if (state.exploreTab === "live" && !state.liveRadar.probed && !state.liveRadar.loading) {
+        fetchLiveRadar(false);
+      }
+
+      const tabs = [
+        ["live", "📡 ライブ＆途中合流"],
+        ["gacha", "🎲 気分ガチャ＆診断"],
+        ["reverse", "🕵️ 他視点の推し逆引き"],
+        ["roster", "🏆 勢力ロスター"],
+        ["arcs", "🧵 伏線・連続ストーリー"]
+      ];
+
+      let bodyHtml = "";
+      if (state.exploreTab === "live") bodyHtml = renderExploreLiveTab();
+      else if (state.exploreTab === "gacha") bodyHtml = renderExploreGachaTab();
+      else if (state.exploreTab === "reverse") bodyHtml = renderExploreReverseTab();
+      else if (state.exploreTab === "roster") bodyHtml = renderExploreRosterTab();
+      else bodyHtml = renderExploreArcsTab();
+
+      const activeStream = state.streams.find((s) => s.id === (state.player.streamId || state.selectedStreamId));
+      const playerHtml = (state.player.open && activeStream) ? renderPlayerBanner(activeStream) : "";
+
+      container.innerHTML = `
+        <div class="space-y-4">
+          ${playerHtml}
+          <div class="bg-white border border-slate-200 rounded-2xl p-2 shadow-xs flex flex-wrap gap-1">
+            ${tabs.map(([id, label]) => `
+              <button type="button" data-explore-tab="${id}"
+                class="px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
+                  state.exploreTab === id
+                    ? "bg-slate-900 text-white shadow-xs"
+                    : "text-slate-600 hover:bg-slate-100"
+                }">${label}</button>
+            `).join("")}
+          </div>
+          ${bodyHtml}
+        </div>
+      `;
+
+      // Wire sub-tab switches
+      container.querySelectorAll("[data-explore-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.exploreTab = btn.getAttribute("data-explore-tab");
+          renderTimeline();
+        });
+      });
+
+      // Wire universal Play & GoToStream buttons
+      container.querySelectorAll("[data-explore-play]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const [sid, tid] = String(btn.getAttribute("data-explore-play") || "").split("|");
+          const s = state.streams.find((x) => x.id === sid);
+          const t = s && (s.topics || []).find((x) => x.id === tid);
+          if (s && t) {
+            state.selectedStreamId = s.id;
+            openInAppPlayer(s, t);
+          }
+        });
+      });
+      container.querySelectorAll("[data-goto-stream]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.selectedStreamId = btn.getAttribute("data-goto-stream");
+          state.viewMode = "single";
+          savePersistedState();
+          renderAll();
+        });
+      });
+      const closePlayerBtn = container.querySelector("#closePlayerBtn");
+      if (closePlayerBtn) {
+        closePlayerBtn.addEventListener("click", () => {
+          state.player.open = false;
+          renderTimeline();
+        });
+      }
+
+      // Wire Live & Catchup tab
+      const refBtn = container.querySelector("#refreshLiveRadarBtn");
+      if (refBtn) refBtn.addEventListener("click", () => fetchLiveRadar(true));
+      container.querySelectorAll("[data-catchup-day]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.catchupDay = Number(btn.getAttribute("data-catchup-day"));
+          renderTimeline();
+        });
+      });
+      container.querySelectorAll("[data-wave-min]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.catchupMinute = Number(btn.getAttribute("data-wave-min"));
+          renderTimeline();
+        });
+      });
+      const slider = container.querySelector("#catchupTimeSlider");
+      if (slider) {
+        slider.addEventListener("input", () => {
+          state.catchupMinute = Number(slider.value);
+          renderTimeline();
+        });
+      }
+
+      // Wire Gacha & Diagnosis tab
+      const spinBtn = container.querySelector("#spinGachaBtn");
+      if (spinBtn) spinBtn.addEventListener("click", () => { pickGachaTopic(); renderTimeline(); });
+      const spinAgain = container.querySelector("#spinGachaAgainBtn");
+      if (spinAgain) spinAgain.addEventListener("click", () => { pickGachaTopic(); renderTimeline(); });
+      container.querySelectorAll("[data-gacha-mood]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.gachaMood = btn.getAttribute("data-gacha-mood"); renderTimeline(); });
+      });
+      const gDay = container.querySelector("#gachaDaySelect");
+      if (gDay) gDay.addEventListener("change", () => { state.gachaDay = gDay.value; renderTimeline(); });
+      const gUnw = container.querySelector("#gachaUnwatchedCheck");
+      if (gUnw) gUnw.addEventListener("change", () => { state.gachaUnwatchedOnly = gUnw.checked; renderTimeline(); });
+      const dVibe = container.querySelector("#diagVibeSelect");
+      if (dVibe) dVibe.addEventListener("change", () => { state.diagVibe = dVibe.value; renderTimeline(); });
+      const dRole = container.querySelector("#diagRoleSelect");
+      if (dRole) dRole.addEventListener("change", () => { state.diagRole = dRole.value; renderTimeline(); });
+      const dPf = container.querySelector("#diagPlatformSelect");
+      if (dPf) dPf.addEventListener("change", () => { state.diagPlatform = dPf.value; renderTimeline(); });
+
+      // Wire Reverse Lookup tab
+      container.querySelectorAll("[data-reverse-person]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.reversePerson = btn.getAttribute("data-reverse-person"); renderTimeline(); });
+      });
+      const revSel = container.querySelector("#reversePersonSelect");
+      if (revSel) revSel.addEventListener("change", () => { state.reversePerson = revSel.value; renderTimeline(); });
+      container.querySelectorAll("[data-reverse-kind]").forEach((btn) => {
+        btn.addEventListener("click", () => { state.reverseKind = btn.getAttribute("data-reverse-kind"); renderTimeline(); });
+      });
+      const revDay = container.querySelector("#reverseDaySelect");
+      if (revDay) revDay.addEventListener("change", () => { state.reverseDay = revDay.value; renderTimeline(); });
+
+      // Wire Roster tab
+      container.querySelectorAll("[data-roster-day]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.getAttribute("data-roster-day");
+          state.rosterDay = val === "latest" ? "latest" : Number(val);
+          renderTimeline();
+        });
+      });
+
+      // Wire Arcs & Flag Memos tab
+      const addFlagForm = container.querySelector("#addFlagForm");
+      if (addFlagForm) {
+        addFlagForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const inp = container.querySelector("#newFlagInput");
+          const txt = String((inp && inp.value) || "").trim();
+          if (!txt) return;
+          state.flagMemos.unshift({ id: `flag_${Date.now()}`, text: txt, resolved: false, createdAt: new Date().toISOString() });
+          saveFlagMemos();
+          renderTimeline();
+        });
+      }
+      container.querySelectorAll("[data-toggle-flag]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-toggle-flag");
+          const item = state.flagMemos.find((f) => f.id === id);
+          if (item) { item.resolved = !item.resolved; saveFlagMemos(); renderTimeline(); }
+        });
+      });
+      container.querySelectorAll("[data-delete-flag]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-delete-flag");
+          state.flagMemos = state.flagMemos.filter((f) => f.id !== id);
+          saveFlagMemos();
+          renderTimeline();
+        });
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
     function renderTimeline() {
       const container = document.getElementById("timelineContent");
       if (state.viewMode === "story") {
@@ -2648,6 +3847,10 @@
       }
       if (state.viewMode === "cross") {
         renderCrossTimeline(container);
+        return;
+      }
+      if (state.viewMode === "explore") {
+        renderExploreView(container);
         return;
       }
 
@@ -3485,9 +4688,11 @@
       document.getElementById("modeStoryBtn").addEventListener("click", () => setMode("story"));
       document.getElementById("modeSingleBtn").addEventListener("click", () => setMode("single"));
       document.getElementById("modeCrossBtn").addEventListener("click", () => setMode("cross"));
+      document.getElementById("modeExploreBtn").addEventListener("click", () => setMode("explore"));
       document.getElementById("mobileModeStoryBtn").addEventListener("click", () => setMode("story"));
       document.getElementById("mobileModeSingleBtn").addEventListener("click", () => setMode("single"));
       document.getElementById("mobileModeCrossBtn").addEventListener("click", () => setMode("cross"));
+      document.getElementById("mobileModeExploreBtn").addEventListener("click", () => setMode("explore"));
 
       // Event Modal
       document.getElementById("closeEventModalBtn").addEventListener("click", closeEventModal);

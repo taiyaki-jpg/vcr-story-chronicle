@@ -22,6 +22,7 @@ jobs:
             tools/validate_summary.py \
             tools/source_probe.py \
             tools/signal_probe.py \
+            tools/live_radar_server.py \
             summarize_streams.py
 
       - name: Validate config.json (shared is_oshi=false)

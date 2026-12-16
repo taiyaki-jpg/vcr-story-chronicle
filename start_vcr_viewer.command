@@ -12,4 +12,4 @@ echo "================================================"
 echo ""
 
 (sleep 1 && open "${URL}") &
-python3 -m http.server "${PORT}" --bind 127.0.0.1
+python3 tools/live_radar_server.py --port "${PORT}"
