@@ -1,7 +1,7 @@
 // Auto-generated from data/summary.json — do not edit by hand.
 window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
   "schema_version": 3,
-  "generated_at": "2026-12-16T16:24:09+09:00",
+  "generated_at": "2026-12-17T08:37:31+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -437,6 +437,205 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
         "ems"
       ],
       "heat": 90
+    },
+    {
+      "id": "evt_day4_blue_flower_farm",
+      "day": 4,
+      "time_range": "20:45〜22:45",
+      "title": "青花37万＆ダイヤ4倍アプデ・全ギャング資金集めファーム戦線",
+      "summary": "メンテナンス明けに中型犯罪・アーマー・ダイヤ入手率強化が実装され、各ギャングが一斉に資金＆武器クラフト戦線へ突入。Snow RabbitのKamitoは青花『助さん・格さん→水戸黄門』確定ルートを開拓し、フェンリル（赤）のエクス・アルビオはSMG14本クラフト＆パラゴン資金2億受領、Capellaの小柳ロウはS+ブースティング納品＆薬8億2000万売却で装備を整えた。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 84,
+      "tags": [
+        "アップデート",
+        "青花ファーム",
+        "SMGクラフト",
+        "資金集め"
+      ]
+    },
+    {
+      "id": "evt_day4_police_interview",
+      "day": 4,
+      "time_range": "21:25〜21:45",
+      "title": "警察追加募集あみだくじ＆不破湊「裸店長」飛び入り参入",
+      "summary": "ギャング5勢力に対抗するため「警察60人欲しい」と人員不足を訴えるLSPDが追加募集のあみだくじを実施。ご飯配達で訪れた不破湊が2択あみだくじへ飛び入り参加し、不安のあまり服を脱いで裸待機する珍騒動に発展したが、結果はきなこ＆アジャが当選し花芽なずなを安堵させた。",
+      "role_ids": [
+        "police",
+        "citizen"
+      ],
+      "heat": 86,
+      "tags": [
+        "警察面接",
+        "あみだくじ",
+        "不破湊",
+        "LSPD"
+      ]
+    },
+    {
+      "id": "evt_day4_lspd_heli_training",
+      "day": 4,
+      "time_range": "21:40〜23:10",
+      "title": "LSPD 客船名称講座＆世紀末ヘリブレードキル実戦訓練",
+      "summary": "中型犯罪の本格化に備え、橘ひなのが裏で覚えた客船の細部名称（ボイラー・ジャグジー・最強部屋等）を花芽なずな・部下へ実地レクチャー。続く屋上ブレードキル実戦訓練ではSHAKA・うるからと撃墜し合う世紀末状態となり、現場蘇生倍額値上げと相まって花芽なずなの所持金が1000万吹き飛んだ。",
+      "role_ids": [
+        "police",
+        "ems"
+      ],
+      "heat": 85,
+      "tags": [
+        "LSPD",
+        "ヘリ訓練",
+        "ブレードキル",
+        "客船名称"
+      ]
+    },
+    {
+      "id": "evt_day4_pachislo_tengen",
+      "day": 4,
+      "time_range": "21:30〜02:45",
+      "title": "パチスロVCR8156店「天元突破＆竜宮ダブル取材」・機種図鑑実装＆レン治郎来店予告",
+      "summary": "開店前にコインプッシャー全6設定で7000万を投じたパチスロVCR8156店が、「天元突破＆竜宮」ダブル取材とラッキーコンパス機種図鑑を実装して営業。Kamitoが1800万勝ちを決める一方、神成きゅぴや薬師寺メイ・魔界ノりりむらが熱戦を繰り広げ、イブラヒム店長はウルカ採用・本日2億4000万黒字・翌日『裏天元突破＆ハーフガオウ』と18日レン治郎来店を予告した。",
+      "role_ids": [
+        "citizen",
+        "gang",
+        "ems"
+      ],
+      "heat": 90,
+      "tags": [
+        "パチスロVCR",
+        "天元突破取材",
+        "機種図鑑",
+        "レン治郎"
+      ]
+    },
+    {
+      "id": "evt_day4_patisserie_meetup",
+      "day": 4,
+      "time_range": "21:55〜22:20",
+      "title": "パティスリーお寿司・ゆらぎゆら＆初日ちょま（ルンルン）来店＆激マズ試飲騒動",
+      "summary": "薬師寺メイが働く「パティスリーお寿司（8231）」へゆらぎゆら＆ロマン、さらにリグゼに連れられた初日のちょま（ルンルン）が次々来店。名物の『男性用便器密集トイレ』紹介や連絡先交換のあと、新作『激マズ／マウスウォッシュ』をちょま達へ試飲させて画面をグワングワンにする洗礼が繰り広げられた。",
+      "role_ids": [
+        "citizen",
+        "mechanic"
+      ],
+      "heat": 78,
+      "tags": [
+        "パティスリーお寿司",
+        "ちょま",
+        "マウスウォッシュ",
+        "初来店"
+      ]
+    },
+    {
+      "id": "evt_day4_runrun_debut",
+      "day": 4,
+      "time_range": "21:50〜00:05",
+      "title": "ちょま（ルンルン）街初日・不破カフェ裸目撃〜フェンリル「フラッシュモブ人質」ドッキリ",
+      "summary": "VCR STORY初参戦となったちょま（ルンルン）が、透明服バグの不破湊カフェやパチスロ店を観光したのち、葛葉・藍沢エマらフェンリル（赤）に『フラッシュモブ・プロポーズ』と騙されて現金輸送車の人質に。3分間のアトラクションチェイスを経て生還したちょまがパチスロ店でイブラヒム店長へ『大犯罪者に騙された』と報告し爆笑を呼んだ。",
+      "role_ids": [
+        "gang",
+        "citizen"
+      ],
+      "heat": 92,
+      "tags": [
+        "ちょま",
+        "フラッシュモブ人質",
+        "フェンリル",
+        "不破カフェ"
+      ]
+    },
+    {
+      "id": "evt_day4_paulownia_airport",
+      "day": 4,
+      "time_range": "23:30〜00:15",
+      "title": "Paulownia Crane 初中型「飛行場襲撃」7億満額大成功＆LSPD教会アジト追跡",
+      "summary": "Paulownia Craneがサーバー初クラスの中型犯罪「飛行場襲撃」へ挑戦。ローレンが乗車ドアバグで開始1分即死するアクシデントを尻目に、柊ツルギがごっちゃんマイキーらを2キルする大活躍で援護し、マルンが7億満額＆ARボディ35・SMGボディ20を持ち帰り大成功。LSPD橘ひなの・花芽なずなは上空サーマルから教会アジトまで追跡し7名を確保した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 96,
+      "tags": [
+        "PaulowniaCrane",
+        "飛行場襲撃",
+        "7億成功",
+        "LSPD追跡"
+      ]
+    },
+    {
+      "id": "evt_day4_snow_rabbit_outfit",
+      "day": 4,
+      "time_range": "00:30〜01:15",
+      "title": "Snow Rabbit 7228服屋「女の争い」＆ギャング服統一騒動",
+      "summary": "中型直前の7228服屋でSnow Rabbitのギャング衣装統一を巡る『女の争い』が勃発し、男性陣へSOSが飛ぶもパチスロで1800万勝った直後のKamitoは「僕プール清掃戻ります！」と即逃亡。現場では一ノ瀬うるはが叢雲カゲツの『エニー推し矛盾』を鋭く詰め、英リサがズボン宣言、伊波ライがユニクロツッコミを入れるカオスな衣装会議となった。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 88,
+      "tags": [
+        "SnowRabbit",
+        "7228服屋",
+        "女の争い",
+        "ギャング服"
+      ]
+    },
+    {
+      "id": "evt_day4_atto_jewelry",
+      "day": 4,
+      "time_range": "01:00〜01:45",
+      "title": "フェンリル（赤）初中型「宝石店強盗」＆屋上ヘリブレード激戦",
+      "summary": "正式名を「フェンリル」に改めたあっとギャング（赤）が、ぺいんとの「神を！喰らう！」コールで7251宝石店強盗を開幕。藍沢エマ・エクス・アルビオ・魔界ノりりむ・葛葉らが屋上防衛とヘリブレードの死闘を繰り広げ、ダイヤ170個を確保するも、LSPD橘ひなの・花芽なずな＆SHAKAの同時降下・ブレード圧かけ作戦で次々と確保され、プリズン刑期バグ＆スロット禁断症状オチへ。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 95,
+      "tags": [
+        "フェンリル",
+        "宝石店強盗",
+        "ブレード戦",
+        "LSPD制圧"
+      ]
+    },
+    {
+      "id": "evt_day4_snow_rabbit_airport",
+      "day": 4,
+      "time_range": "01:40〜02:45",
+      "title": "Snow Rabbit 初中型「飛行場襲撃」4.5億生還＆報酬分配カオス",
+      "summary": "ピンク塗装120km/hゴーカートで参上したKamitoらSnow Rabbitが初中型「飛行場襲撃」を決行。Kamitoが脱出カウント直後にパトカーへ轢かれ『ピタゴラスイッチ1秒即死』、伊波ライ＆兎咲ミミのヘリがアタック墜落、一ノ瀬うるは・叢雲カゲツが逮捕される激戦の中、渋谷ハルがイグナス一輪パンクで黒金3億4000万を単独生還（計4.5億＆ARボディ35）！その後の報酬分配はキャンセル連発の大爆笑カオスとなった。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 98,
+      "tags": [
+        "SnowRabbit",
+        "飛行場襲撃",
+        "ピタゴラスイッチ",
+        "4.5億生還"
+      ]
+    },
+    {
+      "id": "evt_day4_paulownia_chaos",
+      "day": 4,
+      "time_range": "00:45〜03:00",
+      "title": "Paulownia Crane 後半カオス（シヴァ逆尋問・ツルギ墜落＆透明バグ・ラルフ変装ファンサ賭けチェイス）",
+      "summary": "飛行場大成功後のPaulownia Craneは後半戦も話題が連発。シヴァちゃんねるへの喫茶店独占インタビュー逆尋問（「居場所ないは盛りました」自白）に続き、柊ツルギのヘリ操作バグ墜落＆『優しい煽り劇』、救急隊アッキーとの完全透明バグ（「アッキーさんねえわ」）、さらにはローレンのラルフ変装『マキシミヤスイ』での現金輸送車・警察ファンサ賭けチェイス勝利、しろやのパラゴン2台バグ土下座告白までノンストップで駆け抜けた。",
+      "role_ids": [
+        "gang",
+        "police",
+        "ems"
+      ],
+      "heat": 97,
+      "tags": [
+        "PaulowniaCrane",
+        "シヴァ逆尋問",
+        "透明バグ",
+        "ラルフ変装",
+        "ファンサ賭け"
+      ]
     }
   ],
   "streams": [
@@ -8727,6 +8926,3602 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
           ],
           "image": "https://i.ytimg.com/vi/Tp8WfaHfXe0/maxresdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=Tp8WfaHfXe0&t=19889s"
+        }
+      ]
+    },
+    {
+      "id": "yt_O-4pKM-lnEA",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（プール清掃員・タイムトラベラー）",
+      "character_name": "タイムトラベラー（室町時代）",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】幕開け【Kamito】",
+      "start_iso": "2026-12-16T20:52:37+09:00",
+      "duration": "06:27:06",
+      "url": "https://www.youtube.com/watch?v=O-4pKM-lnEA",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d4_01",
+          "time_str": "00:01:58",
+          "seconds": 118,
+          "heading": "関ヶ原タイムスリップ開幕＆笹木咲から買った橘ひなのUR・藍沢エマ2枚自慢",
+          "summary": "ログイン直後から「拙者、今関ヶ原にいたはずだが」とタイムスリップRPを再開。所持カードを見せながら「藍沢エマのカード2枚持ってる」「橘ひなのURはひなのだからじゃなく笹木咲から買ったんだ」と深い理由を力説した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "笹木咲",
+            "橘ひなの",
+            "藍沢エマ"
+          ],
+          "heat": 80,
+          "tags": [
+            "タイムトラベラー",
+            "カード自慢",
+            "関ヶ原"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=118s"
+        },
+        {
+          "id": "kamito_d4_02",
+          "time_str": "00:04:52",
+          "seconds": 292,
+          "heading": "病院前で轢かれ即死＆救急隊と「馬は四足歩行」時代劇ボケ・治療費2倍",
+          "summary": "出勤直後に病院前で車に轢かれてダウン。駆けつけた救急隊へ「馬は元々四足歩行だ」と時代劇ボケを連発しつつ、本日からの治療費2倍値上げを浴びて洗礼を受けた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 76,
+          "tags": [
+            "即死",
+            "時代劇RP",
+            "救急隊"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=292s"
+        },
+        {
+          "id": "kamito_d4_03",
+          "time_str": "00:40:22",
+          "seconds": 2422,
+          "heading": "Snow Rabbit資金集め「1000万余裕」→全財産900万「URカードは先行投資」",
+          "summary": "Snow Rabbitの活動資金1000万円提出を前に「余裕」と構えるも、確認すると全財産が900万円しかないことが発覚。「900万しかなかったから900万…URカードは先行投資みたいなもんだよね」と苦笑いしつつ資金集めへ繰り出した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 82,
+          "tags": [
+            "SnowRabbit",
+            "全財産900万",
+            "先行投資"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=2422s"
+        },
+        {
+          "id": "kamito_d4_04",
+          "time_str": "01:07:14",
+          "seconds": 4034,
+          "heading": "バン花運搬で頭文字D「藤原拓海」ごっこ＆一ノ瀬うるはと偽警察サイレンドッキリ",
+          "summary": "バンでの花運搬道中、頭文字Dの藤原拓海ごっこで気分を上げたあと、一ノ瀬うるはと共謀して仲間へ偽警察サイレンドッキリを決行。英リサらを本気でビビらせて「サイレンおもろいな」と大喜びした。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "Kamito",
+            "一ノ瀬うるは",
+            "英リサ"
+          ],
+          "heat": 84,
+          "tags": [
+            "偽警察サイレン",
+            "ドッキリ",
+            "花運搬"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=4034s"
+        },
+        {
+          "id": "kamito_d4_05",
+          "time_str": "01:36:40",
+          "seconds": 5800,
+          "heading": "赤ゴーカートでコンビニ強盗（ピーチ姫＆バナナのみ交渉→120km/h白バイ2台振り切り）",
+          "summary": "最高速度120km/hの赤いゴーカートでコンビニ強盗へ単騎突撃。警察へ「ピーチ姫」「後ろからバナナ投げるよ」とマリオカート交渉を仕掛け、驚異の地元走りで白バイ2台を振り切って逃走成功した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 93,
+          "tags": [
+            "ゴーカート",
+            "コンビニ強盗",
+            "白バイ振り切り"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=5800s"
+        },
+        {
+          "id": "kamito_d4_06",
+          "time_str": "01:51:56",
+          "seconds": 6716,
+          "heading": "仲間へゴーカート試乗＆「ロケットリーグ20mドリブル」戦果報告",
+          "summary": "生還後にSnow Rabbitの仲間へゴーカートをお披露目し「マックス120km/hしか出ないけど白バイ2台巻いた」「後ろからバナナの皮出せる」と自慢。さらに警察車両を20m引っ張った瞬間を「ロケットリーグみたいにドリブルしてた」と熱弁した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 83,
+          "tags": [
+            "ゴーカート",
+            "戦果報告",
+            "ロケリ"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=6716s"
+        },
+        {
+          "id": "kamito_d4_07",
+          "time_str": "01:57:06",
+          "seconds": 7026,
+          "heading": "青花「助さん・格さん→水戸黄門様→金閣寺・銀閣寺」確定湧きルート開拓",
+          "summary": "青花ファームを効率化する中で、各地の湧き位置に「助さん・格さん」「水戸黄門様」「金閣寺・銀閣寺」と時代劇風の独自ネームを付けて巡回ルートを体系化。楽しみながらファームを爆速化した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 81,
+          "tags": [
+            "青花ファーム",
+            "水戸黄門",
+            "ルート開拓"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=7026s"
+        },
+        {
+          "id": "kamito_d4_08",
+          "time_str": "02:13:15",
+          "seconds": 7995,
+          "heading": "「早熟ベイビー→はぐれメタル2体」バスガイド観光実況＆脳内変換論",
+          "summary": "単調になりがちなファーム作業を「はぐれメタル取って、斜め前方にもう1体のはぐれメタルがいる」とRPG風バスガイド実況へ昇華。作業をエンタメに変える独自の脳内変換論を披露した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 80,
+          "tags": [
+            "はぐれメタル",
+            "バスガイド実況",
+            "ソロ独白"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=7995s"
+        },
+        {
+          "id": "kamito_d4_09",
+          "time_str": "03:04:57",
+          "seconds": 11097,
+          "heading": "5008逃げ込みアジト鍵受け渡しへプール清掃作業着で遅刻合流＆シヴァに迫られつつ1位",
+          "summary": "Snow Rabbitの逃げ込み用5008アジト鍵受け渡しへプール清掃の作業着のまま駆けつけ合流。道中でシヴァに迫られながらもギリギリで振り切り、無事合流を果たした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "シヴァちゃんねる"
+          ],
+          "heat": 79,
+          "tags": [
+            "5008アジト",
+            "プール清掃員",
+            "遅刻合流"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=11097s"
+        },
+        {
+          "id": "kamito_d4_10",
+          "time_str": "03:27:54",
+          "seconds": 12474,
+          "heading": "シヴァちゃんねる直電「泣きそうになったってTwitterで見た」「いつか戦場で」",
+          "summary": "警察・シヴァちゃんねるから着信を受け、「あんだけやり合ってきたのに電話かかって泣きそうなるわけない」「いつか戦場で会いましょうよ」と好敵手トークを展開。通話後には「泣きそうになったってTwitterのクリップで流れてきた」と視聴者へ明かした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "シヴァちゃんねる"
+          ],
+          "heat": 85,
+          "tags": [
+            "シヴァちゃんねる",
+            "直電",
+            "戦場で会おう"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=12474s"
+        },
+        {
+          "id": "kamito_d4_11",
+          "time_str": "03:32:26",
+          "seconds": 12746,
+          "heading": "渋谷ハルを「はるちゃん」呼び＆「俺マリオカートしかない」→01:40飛行場確定",
+          "summary": "どさくさに紛れて渋谷ハルを「はるちゃん」と呼び始め、「ねえね、はるちゃん」と定着させつつ、01:40開始予定の初飛行場襲撃に向けて「俺マリオカートしかないけどね」と愛車事情を笑いに変えた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito",
+            "渋谷ハル"
+          ],
+          "heat": 86,
+          "tags": [
+            "はるちゃん呼び",
+            "マリオカート",
+            "飛行場準備"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=12746s"
+        },
+        {
+          "id": "kamito_d4_12",
+          "time_str": "04:01:04",
+          "seconds": 14464,
+          "heading": "パチスロ1800万勝ち（2800万）→7228服屋「女の争い」SOSから「僕プール清掃戻ります！」即逃亡",
+          "summary": "パチスロVCR8156店で短時間に1800万勝ち（所持金2800万）を決めた直後、無線に7228服屋の『女の争い』SOSと「早く7228来い」の呼び出しが飛ぶ。Kamitoは即座に「あの僕プール清掃戻ります！」と高飛びを決断し爆笑をさらった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは"
+          ],
+          "heat": 91,
+          "tags": [
+            "パチスロ1800万勝ち",
+            "7228服屋",
+            "プール清掃逃亡"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=14464s"
+        },
+        {
+          "id": "kamito_d4_13",
+          "time_str": "04:33:04",
+          "seconds": 16384,
+          "heading": "ピンク塗装120km/hゴーカートで飛行場参上「アプデで今日から犯罪解禁」",
+          "summary": "メカニックで愛機のゴーカートをSnow Rabbitカラーのピンクへ全塗装してもらい、「遅いす、120km/h」「アプデで今日から犯罪解禁」と胸を張って飛行場襲撃の集合場所へ参上した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 88,
+          "tags": [
+            "ピンクゴーカート",
+            "120km/h",
+            "飛行場参上"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=16384s"
+        },
+        {
+          "id": "kamito_d4_14",
+          "time_str": "04:56:37",
+          "seconds": 17797,
+          "heading": "「ヘリ上」をビル屋上と勘違い→飛行機上・激戦区と知り「秒で死ぬ」覚悟",
+          "summary": "飛行場襲撃の配置発表で「ヘリ上」担当と聞き、「ヘリコプターでこのビルの上かと思ったわ」と勘違いしていたことが発覚。実際は滑走路上の飛行機上という最激戦区だと知り、「マジ秒で死ぬんだろうな」と覚悟を決めた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito",
+            "叶",
+            "渋谷ハル"
+          ],
+          "heat": 86,
+          "tags": [
+            "飛行場襲撃",
+            "配置勘違い",
+            "秒で死ぬ"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=17797s"
+        },
+        {
+          "id": "kamito_d4_15",
+          "time_str": "05:09:18",
+          "seconds": 18558,
+          "heading": "初・飛行場襲撃、54321脱出カウントで降りた瞬間にパトカーへ轢かれ1秒即死",
+          "summary": "いよいよ始まったSnow Rabbit初の飛行場襲撃で、上空・周囲からの警告を受けながら必死に待機。「5、4、3、2、1」の脱出カウントで飛び降りたその瞬間、突っ込んできたパトカーに跳ね飛ばされ文字通り1秒で即死した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito",
+            "渋谷ハル",
+            "伊波ライ"
+          ],
+          "heat": 97,
+          "tags": [
+            "飛行場襲撃",
+            "54321",
+            "1秒即死"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=18558s"
+        },
+        {
+          "id": "kamito_d4_16",
+          "time_str": "05:13:20",
+          "seconds": 18800,
+          "heading": "若手警官（ニュータウン後輩）と護送談義→罰金1600万「警察とは二度と会いたくない」",
+          "summary": "逮捕・護送されるパトカー内で担当の若手警官（ニュータウンの後輩）と和やかに談義。本署で飛行場襲撃の罰金1600万円を切られ、「警察とは二度と会いたくない」と苦笑いしつつプリズンへ送られた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 82,
+          "tags": [
+            "護送談義",
+            "罰金1600万",
+            "逮捕"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=18800s"
+        },
+        {
+          "id": "kamito_d4_17",
+          "time_str": "05:20:48",
+          "seconds": 19248,
+          "heading": "プリズン＆反省会で「ピタゴラスイッチで死んだ」爆笑報告＆「次ゴーカート1台混ぜる」",
+          "summary": "プリズン仲間や帰還後の反省会で、自身の脱出カウント直後の即死劇を「54321で降りたと同時にパトカー突っ込んできて1秒で死んだ、ピタゴラスイッチみたいだった」と爆笑報告。さらに次回の戦術談義で笑いを誘った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito",
+            "叶",
+            "兎咲ミミ"
+          ],
+          "heat": 92,
+          "tags": [
+            "ピタゴラスイッチ",
+            "反省会",
+            "飛行場襲撃"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=19248s"
+        },
+        {
+          "id": "kamito_d4_18",
+          "time_str": "05:35:25",
+          "seconds": 20125,
+          "heading": "渋谷ハル黒金生還で計4.5億（現金1.1億＋黒金3.4億）＆ARボディ35個→分配キャンセル連発カオス",
+          "summary": "渋谷ハルの黒金3億4000万単独生還により、現金1.1億と合わせ計4.5億＆ARボディ35個の戦果が確定。ところが犯罪タブレットの罰金1600万補填入力でメンバーが右上のキャンセルを連発し、「キャンセル押すなって！」と大爆笑の分配カオスに陥った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "Kamito",
+            "渋谷ハル",
+            "兎咲ミミ",
+            "叶"
+          ],
+          "heat": 94,
+          "tags": [
+            "4.5億生還",
+            "報酬分配カオス",
+            "キャンセル連発"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=20125s"
+        },
+        {
+          "id": "kamito_d4_19",
+          "time_str": "06:00:10",
+          "seconds": 21610,
+          "heading": "「全員『はるちゃん』呼び予言」＆プール清掃中にマンタ先生を轢き「塩素飲みますか？」＋治療費100万値上げ驚愕",
+          "summary": "深夜のソロプール清掃中に「そのうち全員『はるちゃん』呼びになってないか」と予言。直後に現場へ来たマンタ先生を誤って轢いてしまい救急対応を受け、100万円値上げされた治療費に驚きつつ「最高な先生じゃないですか、マンタ先生は」と掛け合った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "渋谷ハル",
+            "しろまんた"
+          ],
+          "heat": 87,
+          "tags": [
+            "はるちゃん予言",
+            "マンタ先生",
+            "プール清掃"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=21610s"
+        },
+        {
+          "id": "kamito_d4_20",
+          "time_str": "06:07:22",
+          "seconds": 22042,
+          "heading": "プール単価111万突破＆「1回300万で『花を鼻で笑う』」＆「運営へ長文お気持ちレシート」宣言",
+          "summary": "プール清掃の1回単価がついに111万円を突破し大興奮。「このまま1回300万の壁を超えたら15回で4500万、薬より上だ」「『花を鼻で笑う』」「ナーフされたら運営へ長文お気持ちレシートを送る」と壮大なプール清掃ドリームを語ってDay 4を締めくくった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 90,
+          "tags": [
+            "プール清掃111万",
+            "花を鼻で笑う",
+            "長文レシート"
+          ],
+          "image": "https://i.ytimg.com/vi/O-4pKM-lnEA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=O-4pKM-lnEA&t=22042s"
+        }
+      ]
+    },
+    {
+      "id": "tw_2960276986",
+      "platform": "twitch",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "柊ツルギ (Twitch)",
+      "title": "VCR GTA 4日目 ギャングになりました。",
+      "start_iso": "2026-12-16T20:45:53+09:00",
+      "duration": "06:14:53",
+      "url": "https://www.twitch.tv/videos/2960276986",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "tsurugi_d4_01",
+          "time_str": "00:01:54",
+          "seconds": 114,
+          "heading": "開幕報告「HIKAKINさんからフォローされた！東京ドーム友達（ドームフレ）だぜ！」",
+          "summary": "配信冒頭からテンションMAXで「HIKAKINさんからフォローされた柊ツルギでございます！」と歓喜の報告。「東京ドーム友達（ドームフレ）だから！V最優勝時に葛葉のコメ欄で媚び売ってから2〜3年でようやく芽が生えた」と感謝を語った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "HIKAKIN",
+            "葛葉"
+          ],
+          "heat": 88,
+          "tags": [
+            "HIKAKINフォロー",
+            "ドームフレ",
+            "開幕トーク"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=0h1m54s"
+        },
+        {
+          "id": "tsurugi_d4_02",
+          "time_str": "00:15:52",
+          "seconds": 952,
+          "heading": "Paulownia Crane合流＆前日1億割り勘イジり・無線189番確認「昨日シヴァ2回ぶっ殺した」",
+          "summary": "ギャング合流早々「何でもやれます！」と威勢よく挨拶しつつ、前日の1億円割り勘や「俺の車置き去りにして『ツルギ無能やん』って言った」「昨日ツルギのためにシヴァちゃんねる2回ぶっ殺した」とローレン＆ボドカとボッファミ流の和解漫才を展開。無線189番も確認した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ",
+            "おなつのにびたし"
+          ],
+          "heat": 86,
+          "tags": [
+            "PaulowniaCrane",
+            "ボッファミ",
+            "1億割り勘"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=0h15m52s"
+        },
+        {
+          "id": "tsurugi_d4_03",
+          "time_str": "00:30:04",
+          "seconds": 1804,
+          "heading": "ローレン直伝FiveMキーバインド＆感度マイナス45講座「強くなっちまうなみんな！」",
+          "summary": "ローレンから車両乗せキー（K割り当て）や一人称切り替え外し、さらにコンソールで感度を強制的に下げる「マイナス45」コマンドまで徹底指南され、「強くなっちまうなみんな！」と大喜びで設定を最適化した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 82,
+          "tags": [
+            "キーバインド",
+            "感度設定",
+            "FiveM講座"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=0h30m4s"
+        },
+        {
+          "id": "tsurugi_d4_04",
+          "time_str": "00:56:40",
+          "seconds": 3400,
+          "heading": "アジト物件見学＆ヘリ自然修理バグ「手錠ダメだったら謝ればいい、許してくれない世界が悪い」",
+          "summary": "アジト物件見学の最中、ヘリが謎のタイミングで毎回自然修理されるバグに「何なんだこれマジで」と困惑。さらに「手錠手に入れていいんですか？→ダメだったら謝ればいい、許してくれない世界が悪いから」と開き直り哲学で笑わせた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 83,
+          "tags": [
+            "アジト見学",
+            "ヘリバグ",
+            "開き直り哲学"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=0h56m40s"
+        },
+        {
+          "id": "tsurugi_d4_05",
+          "time_str": "01:14:06",
+          "seconds": 4446,
+          "heading": "車ガチャ祭り・ボドカと揃って「ルパン車」引き＆ロベルメカニックカスタム",
+          "summary": "Paulownia Craneの車ガチャでボドカと共にクラシカルな「ルパン車」を引き当てて大盛り上がり。ローレンのサルタンと並んでロベルのメカニックへ持ち込みカスタムを楽しんだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ",
+            "夕刻ロベル"
+          ],
+          "heat": 80,
+          "tags": [
+            "車ガチャ",
+            "ルパン車",
+            "カスタム"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=1h14m6s"
+        },
+        {
+          "id": "tsurugi_d4_06",
+          "time_str": "01:24:10",
+          "seconds": 5050,
+          "heading": "スタンミ脅迫ドッキリ（録音・口止め料5000万）＆「スタンミさんぐちゃぐちゃにしたい」",
+          "summary": "警察・スタンミの失言をネタにローレンと結託して「警察襲撃・汚職で1億以上、4日目でハングレはきついで！」と追い詰め、口止め料5000万円の約束を取り付ける。去り際には「音怪しいけど完全に録音されたと思ってる」「スタンミさんぐちゃぐちゃにしたい」と悪だくみで爆笑した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "スタンミ"
+          ],
+          "heat": 93,
+          "tags": [
+            "スタンミ脅迫",
+            "口止め料5000万",
+            "ドッキリ"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=1h24m10s"
+        },
+        {
+          "id": "tsurugi_d4_07",
+          "time_str": "01:59:06",
+          "seconds": 7146,
+          "heading": "Paulownia Crane「敬語・さん付け禁止（違反罰金72万円）」ルール制定",
+          "summary": "ギャング内の距離を一気に縮めるため、ローレン・おなつらと「敬語・さん付け禁止、違反1回につき罰金72万円」の新ルールを導入。さっそく「お前72万！」とツッコミ合いながら結束を高めた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "おなつのにびたし"
+          ],
+          "heat": 81,
+          "tags": [
+            "敬語禁止",
+            "罰金72万",
+            "PaulowniaCrane"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=1h59m6s"
+        },
+        {
+          "id": "tsurugi_d4_08",
+          "time_str": "02:30:10",
+          "seconds": 9010,
+          "heading": "街テクスチャ溶け対策でRTX5070Ti/5080＆480Hzモニター設定談義",
+          "summary": "街のテクスチャが溶ける不具合に悩まされ、仲間と「グラボ何？5070Ti・5080」「俺モニター480Hzなんで」「エクステンデッドテクスチャバジェット1割からマックスまで全部試した」とガチPC設定談義を展開した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 77,
+          "tags": [
+            "グラボ設定",
+            "テクスチャ溶け",
+            "480Hz"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=2h30m10s"
+        },
+        {
+          "id": "tsurugi_d4_09",
+          "time_str": "02:47:41",
+          "seconds": 10061,
+          "heading": "Paulownia Crane初中型「飛行場襲撃」でごっちゃんマイキーら2キル大暴れ＆マルン7億脱出援護",
+          "summary": "Paulownia Crane初の飛行場襲撃で、パトカー5台が押し寄せる中を徹底防衛。ごっちゃんマイキーら警官2名を撃破して「2キルしたぞ！ごっちゃんマイキー倒した、10キル分ぐらいある！」と大歓喜し、視聴者と喧嘩気味のボドカをイジりつつマルンの7億満額脱出を援護した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_airport",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ",
+            "ごっちゃんマイキー"
+          ],
+          "heat": 96,
+          "tags": [
+            "飛行場襲撃",
+            "2キル",
+            "ごっちゃんマイキー撃破"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=2h47m41s"
+        },
+        {
+          "id": "tsurugi_d4_10",
+          "time_str": "03:21:41",
+          "seconds": 12101,
+          "heading": "飛行場報酬分配＆反省会！即死ローレンへ「無線連打だけは早かった」＆ARボディ35獲得",
+          "summary": "7億大成功の分配会議で、開始即死したローレンへ「無線連打あるなと思ったらロレが点滅してた、連打は早かったね、そっちに力残せたもんね」と爆笑イジり。罰金1500万補填とARボディ35・SMGボディ20獲得を確認し、「車で轢いてアシストしたツルギさん」評価やハンドガンエコラウンド案で盛り上がった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_airport",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ",
+            "おなつのにびたし"
+          ],
+          "heat": 90,
+          "tags": [
+            "報酬分配",
+            "反省会",
+            "ARボディ35"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=3h21m41s"
+        },
+        {
+          "id": "tsurugi_d4_11",
+          "time_str": "04:00:21",
+          "seconds": 14421,
+          "heading": "シヴァちゃんねる喫茶店逆尋問「警察がやばくないですか！独占インタビュー撮ってます」",
+          "summary": "「警察に居場所がなくなった」と嘆くシヴァちゃんねるを喫茶店（駐車場）へ呼び出し、カメラを構えて「独占インタビュー」風の逆尋問を決行。「警察でどうなったら居場所なくなるんですか？」「正義vs正義なのに上層部がメンタルケアすべき」と煽り倒した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "シヴァちゃんねる"
+          ],
+          "heat": 92,
+          "tags": [
+            "シヴァ逆尋問",
+            "独占インタビュー",
+            "喫茶店"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=4h0m21s"
+        },
+        {
+          "id": "tsurugi_d4_12",
+          "time_str": "04:23:49",
+          "seconds": 15829,
+          "heading": "ヘリ操作設定バグで即墜落＆ローレン巻き込みダウン「誰かに設定触られた！めっちゃ優しい感じで行こう」",
+          "summary": "ヘリ操縦中に「知らない設定になってる俺が！誰かに触られた、操作できる設定じゃなかった！」と制御不能に陥り即墜落してローレン共々ダウン。ボドカの真剣トーンを恐れつつ「落ちそうなローレンさん助けようとしたんだけど無理だった、俺らはめっちゃ優しい感じで行こう」と口裏を合わせた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 91,
+          "tags": [
+            "ヘリ墜落",
+            "操作設定バグ",
+            "優しい煽り"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=4h23m49s"
+        },
+        {
+          "id": "tsurugi_d4_13",
+          "time_str": "04:31:18",
+          "seconds": 16278,
+          "heading": "救急隊アッキー完全透明バグ発生！「え？声聞こえない？」→「アッキーさんねえわマジで」大爆笑",
+          "summary": "墜落現場へ駆けつけた救急隊アッキーからツルギだけ姿が見えず声も届かない完全透明バグが発生。白マンタ＆ローレンが「ツルギもう帰ったと思います」と芝居を打つ中、ようやくバグと気づいたツルギが「え、いたんですか？アッキーさんねえわマジで！」と絶叫し全員が大爆笑した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "しろまんた",
+            "アッキー"
+          ],
+          "heat": 96,
+          "tags": [
+            "透明バグ",
+            "アッキーさんねえわ",
+            "爆笑ハプニング"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=4h31m18s"
+        },
+        {
+          "id": "tsurugi_d4_14",
+          "time_str": "05:20:11",
+          "seconds": 19211,
+          "heading": "ローレンのラルフ変装「マキシミヤスイ」作戦へ同行＆ボドカ・モンディ欺き劇",
+          "summary": "ラルフへ完璧に変装したローレン（偽名マキシミヤスイ）と行動を共にし、事情を知らないプルル・モンディ・ボドカらを次々と翻弄。本人になりきったやり取りの横で爆笑しながら犯罪準備へ繰り出した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "ラルフ",
+            "ボドカ"
+          ],
+          "heat": 89,
+          "tags": [
+            "ラルフ変装",
+            "マキシミヤスイ",
+            "ドッキリ"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=5h20m11s"
+        },
+        {
+          "id": "tsurugi_d4_15",
+          "time_str": "05:59:54",
+          "seconds": 21594,
+          "heading": "ラルフ変装ローレンと現金輸送車チェイス巻き切り＆警察「ファンサ賭け」勝利・3000万獲得",
+          "summary": "ラルフ変装のローレン・白マンタと現金輸送車強盗のチェイスを「曲がりまくったらもう巻き確！」と振り切り、警察陣と賭けていた「負けたら全力ファンサor3000万」を回収。「つるぎ君今日はライブ来てくれてありがとう」「むっちゅ」「バッキュン」と全力ファンサを浴びて「覚悟を決めた」「いいよ3000万、一番うれしい」と大歓喜した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "しろまんた",
+            "ペッパー"
+          ],
+          "heat": 94,
+          "tags": [
+            "現金輸送車",
+            "ファンサ賭け",
+            "3000万"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=5h59m54s"
+        },
+        {
+          "id": "tsurugi_d4_16",
+          "time_str": "06:05:42",
+          "seconds": 21942,
+          "heading": "しろやの「パラゴン2台バグ＆カジノ1000万負け」土下座告白＆偽装提案をきっぱり拒否",
+          "summary": "終了間際、ねねまるから1億を借りてカジノで1000万溶かしガレージのパラゴン2台表示バグで誤魔化していたというしろや（注：ツルギ本人ではない）の土下座告白にローレンと立ち会う。ツルギのパラゴンを一時転送して騙す案には「俺ねねまるさんにめっちゃ良くしてもらったから乗れない、しろやさんかねねまるさんかならねねまるさん」ときっぱり断った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス",
+            "しろや",
+            "ねねまる"
+          ],
+          "heat": 87,
+          "tags": [
+            "しろや土下座",
+            "パラゴン2台バグ",
+            "パッション謝罪"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/662fc92d5e22f6961d8f_hiiragitsurugi_316865881330_1797421548/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2960276986?t=6h5m42s"
+        }
+      ]
+    },
+    {
+      "id": "yt_g3g553VT1x0",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】ギャングになった男のVCR STORY１日目【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-16T20:18:03+09:00",
+      "duration": "06:52:14",
+      "url": "https://www.youtube.com/watch?v=g3g553VT1x0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d4_01",
+          "time_str": "00:04:28",
+          "seconds": 268,
+          "heading": "開幕ボドカ＆マルンと「焼肉焼かない同盟」＆パラゴン渇望「今すぐパラゴンに乗りたい」",
+          "summary": "Paulownia Crane初日の開幕から「焼肉行っても誰も焼かない」と緩く語りつつ、話題は一気に愛車パラゴンへ。「1回もパラゴン挟んだことない、今すぐパラゴンに乗りたい、降りて撃つのが早いらしい」とパラゴン購入へ闘志を燃やした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ",
+            "マルン"
+          ],
+          "heat": 80,
+          "tags": [
+            "開幕トーク",
+            "パラゴン渇望",
+            "PaulowniaCrane"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=268s"
+        },
+        {
+          "id": "lauren_d4_02",
+          "time_str": "00:16:53",
+          "seconds": 1013,
+          "heading": "白マンタ殴り合い勝利＆エスコート設定＋「3人分のパラゴン資金稼ぐ」宣言",
+          "summary": "ログイン直後の仲間と合流し、白マンタとの軽快な殴り合い＆エスコートRPで盛り上がりつつ、「今日は3人分のパラゴンの金稼ごうかなって」とギャング初日の大目標を掲げた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "しろまんた",
+            "ボドカ"
+          ],
+          "heat": 78,
+          "tags": [
+            "白マンタ",
+            "パラゴン資金",
+            "ボッファミ"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=1013s"
+        },
+        {
+          "id": "lauren_d4_03",
+          "time_str": "00:35:03",
+          "seconds": 2103,
+          "heading": "青花で叢雲カゲツ＆リモーネ先生と遭遇！ボドカ「後ろローバQ」＆CRカップいじり",
+          "summary": "青花ファーム中にSnow Rabbitの叢雲カゲツ・リモーネ先生と遭遇。「切り抜きでボドカさんのローバQが流れてくる」「味方ワンダウンした瞬間後ろにローバ投げる」「もう『ローバの人』になっちゃってる」とボドカを総攻撃して大爆笑した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "ローレン・イロアス",
+            "ボドカ",
+            "叢雲カゲツ",
+            "リモーネ先生"
+          ],
+          "heat": 89,
+          "tags": [
+            "後ろローバQ",
+            "青花遭遇",
+            "CRカップ"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=2103s"
+        },
+        {
+          "id": "lauren_d4_04",
+          "time_str": "00:45:16",
+          "seconds": 2716,
+          "heading": "柊ツルギ合流＆1億割り勘和解〜FiveMキーバインド・感度マイナス45徹底講座",
+          "summary": "ログインした柊ツルギと合流し、前日の1億円割り勘ネタで和解漫才を繰り広げたあと、車両乗せキーや感度強制低下コマンド「マイナス45」をツルギらへ丁寧にレクチャーした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 84,
+          "tags": [
+            "ボッファミ",
+            "1億割り勘",
+            "感度講座"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=2716s"
+        },
+        {
+          "id": "lauren_d4_05",
+          "time_str": "01:17:37",
+          "seconds": 4657,
+          "heading": "アジト物件見学ラッシュ＆「練り場に物件あんの熱い！」ヘリ自然修理バグ遭遇",
+          "summary": "Paulownia Craneの新拠点候補を次々と内見し、「練り場に物件あんの熱い！」とテンションを上げつつ、ダメージを負ったヘリがなぜか一瞬で自動修復する謎バグに「ヘリ治ったし」と爆笑した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 80,
+          "tags": [
+            "アジト内見",
+            "ヘリバグ",
+            "PaulowniaCrane"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=4657s"
+        },
+        {
+          "id": "lauren_d4_06",
+          "time_str": "01:40:51",
+          "seconds": 6051,
+          "heading": "車ガチャ祭りでサルタン引き当て＆ツルギ・ボドカ「ルパン車」に爆笑",
+          "summary": "念願の車ガチャへ挑み「パラゴン早い車お願いします！」と祈るもサルタンを引き当て「まずはサルタンでいいか」と納得。一方でルパン車を引いたツルギ＆ボドカへ「これもうほぼルパン！」と大笑いした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "ボドカ",
+            "しろまんた"
+          ],
+          "heat": 84,
+          "tags": [
+            "車ガチャ",
+            "サルタン",
+            "ルパン車"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=6051s"
+        },
+        {
+          "id": "lauren_d4_07",
+          "time_str": "01:52:35",
+          "seconds": 6755,
+          "heading": "スタンミ脅迫ドッキリ（録音→口止め料5000万）＆「スタンミさんぐちゃぐちゃにしたい」",
+          "summary": "柊ツルギと息を合わせて警察のスタンミを「汚職でテロ罪1億以上」と追い詰め、口止め料5000万円の約束を取り付ける。去った直後「完全に録音されたと思ってるから5000万もらえるわ」「スタンミさんぐちゃぐちゃにしたくなっちゃった」と笑い転げた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "スタンミ"
+          ],
+          "heat": 93,
+          "tags": [
+            "スタンミ脅迫",
+            "口止め料5000万",
+            "ドッキリ"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=6755s"
+        },
+        {
+          "id": "lauren_d4_08",
+          "time_str": "02:18:34",
+          "seconds": 8314,
+          "heading": "Capellaボス千凛あゆむと遭遇（ずんだもん＆白マンタ推し当て）＆「敬語・さん付け禁止(罰金72万)」制定",
+          "summary": "青ギャングCapellaボスの千凛あゆむと遭遇し、ずんだもんトーク等で盛り上がったのち、ギャング内で「まず敬語やめませんか？違反は1回72万！」とさん付け・敬語禁止ルールを制定しメンバーへ徹底させた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "千凛あゆむ",
+            "柊ツルギ"
+          ],
+          "heat": 83,
+          "tags": [
+            "Capella遭遇",
+            "敬語禁止",
+            "罰金72万"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=8314s"
+        },
+        {
+          "id": "lauren_d4_09",
+          "time_str": "03:11:35",
+          "seconds": 11495,
+          "heading": "Paulownia Crane初中型「飛行場襲撃」開幕！乗車ドアバグ1分即死もマルン7億満額＆ARボディ35大成功",
+          "summary": "Paulownia Crane初の中型犯罪「飛行場襲撃」へ突入するも、ローレン自身は開始直後に「運転席のドア開けて固まる」バグで無念の1分即死。しかし柊ツルギらの奮闘とマルンの脱出成功により、現金7億満額＆ARボディ35・SMGボディ20を持ち帰る大勝利を収めた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_airport",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "マルン",
+            "ボドカ"
+          ],
+          "heat": 96,
+          "tags": [
+            "飛行場襲撃",
+            "ドアバグ即死",
+            "7億大成功"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=11495s"
+        },
+        {
+          "id": "lauren_d4_10",
+          "time_str": "04:12:25",
+          "seconds": 15145,
+          "heading": "ボッファミ絆トーク＆「ガチでバグで死んだ」告白＋薬5900万売却",
+          "summary": "飛行場襲撃の余韻冷めやらぬ中、仲間へ「ちなみに言っていい？ガチでバグで死んだ」と改めて潔白を主張して笑いを誘い、続けて薬を5900万円で売却してさらに懐を潤した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "ボドカ"
+          ],
+          "heat": 81,
+          "tags": [
+            "ガチバグ死",
+            "薬5900万",
+            "ボッファミ"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=15145s"
+        },
+        {
+          "id": "lauren_d4_11",
+          "time_str": "04:32:59",
+          "seconds": 16379,
+          "heading": "シヴァちゃんねる喫茶店逆尋問！「警察に居場所ないのは嘘ですよね？」→「ちょっと盛りました」自白",
+          "summary": "喫茶店で柊ツルギと共にシヴァちゃんねるを問い詰め、「警察でもう居場所ないっていうのは嘘ですよね？」と逃げ道を塞いだ結果、シヴァから「ちょっと盛りました」の完全自白を引き出した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "シヴァちゃんねる"
+          ],
+          "heat": 92,
+          "tags": [
+            "シヴァ逆尋問",
+            "居場所ないは盛りました",
+            "自白"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=16379s"
+        },
+        {
+          "id": "lauren_d4_12",
+          "time_str": "04:56:20",
+          "seconds": 17780,
+          "heading": "ツルギヘリ即墜落＆「視聴者の皆さんツルギは悪くないんです！」優しい煽り劇",
+          "summary": "柊ツルギ操縦のヘリが設定バグで即墜落し巻き込みダウンした直後、あえて極限まで優しい声色で「視聴者の皆さん、これツルギは悪くないんです、本当なんです、ごめんなさいツルギじゃないんです」と全力の優しい煽り劇を繰り広げた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 91,
+          "tags": [
+            "ヘリ墜落",
+            "優しい煽り劇",
+            "ツルギは悪くない"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=17780s"
+        },
+        {
+          "id": "lauren_d4_13",
+          "time_str": "04:59:31",
+          "seconds": 17971,
+          "heading": "救急隊アッキー完全透明バグ「またツルギに会ったら言っときますね」→「アッキーさんねえわ」大爆笑",
+          "summary": "蘇生に来た救急隊アッキーからツルギだけ見えないバグに乗っかり、「またツルギに会ったら言っときますね」と白マンタと共にシラを切り通す。バグに気づいたツルギの「アッキーさんねえわ！」発言に「アッキーさん目線で言ったらツルギが無視してたことになるもんね」と爆笑した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "しろまんた",
+            "アッキー"
+          ],
+          "heat": 95,
+          "tags": [
+            "透明バグ",
+            "アッキーさんねえわ",
+            "爆笑コント"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=17971s"
+        },
+        {
+          "id": "lauren_d4_14",
+          "time_str": "05:32:54",
+          "seconds": 19974,
+          "heading": "ラルフ変装「マキシミヤスイ」爆誕！プルル・モンディ・ボドカを欺く完璧なりきり劇",
+          "summary": "ラルフになりすました変装『マキシミヤスイ』で街へ繰り出し、プルルとの「肉団子の話」の記憶違いでバレそうになるピンチを綱渡りで突破。さらにボドカやモンディへも仕掛け、終盤「モンディにはバレてたね」と振り返るほどの大掛かりな変装ドッキリをやり切った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "ラルフ",
+            "天鬼ぷるる",
+            "Mondo",
+            "ボドカ"
+          ],
+          "heat": 93,
+          "tags": [
+            "ラルフ変装",
+            "マキシミヤスイ",
+            "なりきりドッキリ"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=19974s"
+        },
+        {
+          "id": "lauren_d4_15",
+          "time_str": "06:10:27",
+          "seconds": 22227,
+          "heading": "ラルフ変装のままツルギ＆白マンタと現金輸送車→警察と「ファンサ賭けチェイス」勝利＆全力ファンサ＋3000万",
+          "summary": "ラルフ変装のまま柊ツルギ・白マンタと現金輸送車強盗を実行し、警察のペッパー・ドのく・もしうさらと「負けたらファンサ（嫌なら3000万）」を賭けてチェイス勝利！戻ってペッパーらの全力ファンサ＆3000万円を回収し「ペッパーさん最高、ナイス根性だわ」と絶賛した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "しろまんた",
+            "ペッパー"
+          ],
+          "heat": 95,
+          "tags": [
+            "現金輸送車",
+            "ファンサ賭け",
+            "3000万"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=22227s"
+        },
+        {
+          "id": "lauren_d4_16",
+          "time_str": "06:33:29",
+          "seconds": 23609,
+          "heading": "しろやの「パラゴン2台バグ＆1000万負け」土下座告白＆パッション謝罪依頼にツッコミ連発",
+          "summary": "終盤、しろやから「ねねまるに借りた金で1000万負け、ガレージのパラゴン2台表示バグで騙した。明日パッション強い2人と一緒に謝ってほしい」と土下座告白を受ける。「1000万？そんな少額でこんな土下座するわけなくね？」と爆笑ツッコミを入れつつ見届けた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_paulownia_chaos",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "しろや",
+            "ねねまる"
+          ],
+          "heat": 88,
+          "tags": [
+            "しろや土下座",
+            "パラゴン2台バグ",
+            "パッション謝罪"
+          ],
+          "image": "https://i.ytimg.com/vi/g3g553VT1x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g3g553VT1x0&t=23609s"
+        }
+      ]
+    },
+    {
+      "id": "yt_2zj7AQnBzBI",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃4 ギャングになった男。 | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-16T20:38:58+09:00",
+      "duration": "06:22:42",
+      "url": "https://www.youtube.com/watch?v=2zj7AQnBzBI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d4_01",
+          "time_str": "01:19:28",
+          "seconds": 4768,
+          "heading": "「ちけぇよ！」で学ぶ距離感＆コミュ力論トーク",
+          "summary": "会話の距離感について「『近ぇよ』と返せる関係性がコミュ力の鍵」と独自のコミュニケーション論を展開し、Snow Rabbitメンバーとの掛け合いで盛り上がった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叶"
+          ],
+          "heat": 77,
+          "tags": [
+            "コミュ力論",
+            "距離感トーク",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/2zj7AQnBzBI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2zj7AQnBzBI&t=4768s"
+        },
+        {
+          "id": "kanae_d4_02",
+          "time_str": "01:51:20",
+          "seconds": 6680,
+          "heading": "8127服屋サンタ衣装＆「変態」談義で盛り上がる",
+          "summary": "8127服屋でクリスマス仕様のサンタ衣装などを試着しながら、周囲のメンバーと「変態」ネタを交えた軽妙なトークで服選びを楽しんだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叶"
+          ],
+          "heat": 76,
+          "tags": [
+            "8127服屋",
+            "サンタ衣装",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/2zj7AQnBzBI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2zj7AQnBzBI&t=6680s"
+        },
+        {
+          "id": "kanae_d4_03",
+          "time_str": "03:10:14",
+          "seconds": 11414,
+          "heading": "「僕アタック禁止なしでいいよ・ラムちの方に2分」漢気チェイス交渉",
+          "summary": "警察とのチェイス交渉で「同時に行くと行きにくいから、ラムちの方はアタック禁止2分で、僕の方はアタック禁止なしでいいよ」と仲間を優先する漢気交渉を決め、スマートに場を仕切った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叶",
+            "白波らむね"
+          ],
+          "heat": 86,
+          "tags": [
+            "漢気交渉",
+            "アタック禁止なし",
+            "チェイス"
+          ],
+          "image": "https://i.ytimg.com/vi/2zj7AQnBzBI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2zj7AQnBzBI&t=11414s"
+        },
+        {
+          "id": "kanae_d4_04",
+          "time_str": "05:18:56",
+          "seconds": 19136,
+          "heading": "Snow Rabbit初飛行場襲撃で同期ズレ相打ち→ごっちゃんとチンチロ6で勝利復帰",
+          "summary": "飛行場襲撃の銃撃戦で同期ズレによる相打ちダウンが発生（「びっくりするくらいダウンモーションまで見せて」）。直後にごっちゃんと行ったチンチロ勝負で6を出して勝利をもぎ取り、戦線へ復帰した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "叶",
+            "ごっちゃんマイキー",
+            "渋谷ハル"
+          ],
+          "heat": 89,
+          "tags": [
+            "飛行場襲撃",
+            "同期ズレ相打ち",
+            "チンチロ勝利"
+          ],
+          "image": "https://i.ytimg.com/vi/2zj7AQnBzBI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2zj7AQnBzBI&t=19136s"
+        }
+      ]
+    },
+    {
+      "id": "yt_g5W7K0KOI0g",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（ボス）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#04 今日からがんばります。※ギャンブルはやめません 【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-16T20:13:53+09:00",
+      "duration": "06:48:41",
+      "url": "https://www.youtube.com/watch?v=g5W7K0KOI0g",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d4_01",
+          "time_str": "00:01:53",
+          "seconds": 113,
+          "heading": "メンテ明けパッチノート確認（中型解禁・ダイヤ4倍・アーマー）＆朝7時まで服考案報告",
+          "summary": "メンテナンス終了20:15開門に合わせ、中型犯罪（宝石店・飛行場・ユニオン）やダイヤモンド入手確率強化・アーマー実装を確認。さらに「朝の7時までギャング服を考えていた」とボスとしての並々ならぬ気合を語った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "兎咲ミミ"
+          ],
+          "heat": 80,
+          "tags": [
+            "パッチノート",
+            "メンテ明け",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/g5W7K0KOI0g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g5W7K0KOI0g&t=113s"
+        },
+        {
+          "id": "mimi_d4_02",
+          "time_str": "00:41:26",
+          "seconds": 2486,
+          "heading": "Kamitoがプール清掃員で別行動のためメンバー数え忘れ謝罪「ごめん、Kamito忘れてたわ！」",
+          "summary": "Snow Rabbitメンバーを確認中に「Kamito昨日プール清掃やってて一緒にいなかったから忘れてた、ごめんKamito忘れてたわ！」と素直に謝罪。直後に「Kamito出勤しました」と合流する一幕に笑いが起きた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito"
+          ],
+          "heat": 83,
+          "tags": [
+            "SnowRabbit",
+            "プール清掃員",
+            "メンバー忘れ"
+          ],
+          "image": "https://i.ytimg.com/vi/g5W7K0KOI0g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g5W7K0KOI0g&t=2486s"
+        },
+        {
+          "id": "mimi_d4_03",
+          "time_str": "01:44:11",
+          "seconds": 6251,
+          "heading": "パチスロVCR8156店でコインプッシャー＆バナナ欠損にブチ切れ",
+          "summary": "配信タイトル通りギャンブルを止められずパチスロVCR8156店へ直行。コインプッシャーやチーター台の挙動を語り合いながら、バナナ揃い欠損トラブルにブチ切れつつもしっかり台を回し続けた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "兎咲ミミ",
+            "神成きゅぴ"
+          ],
+          "heat": 82,
+          "tags": [
+            "パチスロVCR",
+            "コインプッシャー",
+            "バナナ欠損"
+          ],
+          "image": "https://i.ytimg.com/vi/g5W7K0KOI0g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g5W7K0KOI0g&t=6251s"
+        },
+        {
+          "id": "mimi_d4_04",
+          "time_str": "04:35:02",
+          "seconds": 16502,
+          "heading": "7228服屋「女の争い」勃発＆男性陣へSOS→Kamitoプール清掃へ即逃亡",
+          "summary": "Snow Rabbitのギャング服決定を巡り7228服屋で『女の争い』が勃発。「早く7228来い！」と男性陣へ救援を求めるも、Kamitoにプール清掃へ逃げられるカオスな衣装会議となった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "兎咲ミミ",
+            "英リサ",
+            "一ノ瀬うるは",
+            "Kamito"
+          ],
+          "heat": 87,
+          "tags": [
+            "7228服屋",
+            "女の争い",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/g5W7K0KOI0g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g5W7K0KOI0g&t=16502s"
+        },
+        {
+          "id": "mimi_d4_05",
+          "time_str": "05:45:53",
+          "seconds": 20753,
+          "heading": "初・飛行場襲撃でヘリ離陸アタック墜落＆逮捕も4.5億生還に歓喜",
+          "summary": "Snow Rabbit初の飛行場襲撃へボスとして参戦するも、脱出時のヘリピックで警察のヘリアタックを受け機体が墜落して逮捕。それでも渋谷ハルの黒金3.4億単独生還により計4.5億の大勝利を喜び合った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "兎咲ミミ",
+            "伊波ライ",
+            "渋谷ハル",
+            "Kamito"
+          ],
+          "heat": 91,
+          "tags": [
+            "飛行場襲撃",
+            "ヘリ墜落",
+            "4.5億生還"
+          ],
+          "image": "https://i.ytimg.com/vi/g5W7K0KOI0g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=g5W7K0KOI0g&t=20753s"
+        }
+      ]
+    },
+    {
+      "id": "yt_t1FY4dMdRJg",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（副ボス）",
+      "character_name": "",
+      "channel": "英リサ.Hanabusa Lisa",
+      "title": "【VCR STORY】ぼくたちわたしたちsnow rabbit　# ４ 【ぶいすぽっ！/英リサ】",
+      "start_iso": "2026-12-16T20:47:23+09:00",
+      "duration": "06:22:33",
+      "url": "https://www.youtube.com/watch?v=t1FY4dMdRJg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lisa_d4_01",
+          "time_str": "01:15:34",
+          "seconds": 4534,
+          "heading": "Kamito偽警察サイレンドッキリに絶叫「同じ仲間って殺していいんだっけ？」",
+          "summary": "青花運搬の道中でKamito＆一ノ瀬うるはの偽警察サイレンドッキリに引っかかり本気で驚愕。ネタバラシ直後に「同じ仲間って殺していいんだっけ？」と物騒なツッコミを飛ばし、「マジでKamitoさんのサイレンおもろいな」と笑った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "英リサ",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 84,
+          "tags": [
+            "偽警察サイレン",
+            "ドッキリ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/t1FY4dMdRJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=t1FY4dMdRJg&t=4534s"
+        },
+        {
+          "id": "lisa_d4_02",
+          "time_str": "02:19:44",
+          "seconds": 8384,
+          "heading": "Snow Rabbitギャング服会議で「Tシャツ1枚逆張りギャング案」を提案",
+          "summary": "ギャングの統一衣装を巡る議論で「Tシャツ1丁ぐらい」「Tシャツ1枚にしようよ」とシンプル逆張り案を提案し、スーツ派の男性陣らと方向性を激論した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "英リサ",
+            "兎咲ミミ"
+          ],
+          "heat": 78,
+          "tags": [
+            "ギャング服",
+            "Tシャツ1枚案",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/t1FY4dMdRJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=t1FY4dMdRJg&t=8384s"
+        },
+        {
+          "id": "lisa_d4_03",
+          "time_str": "04:07:30",
+          "seconds": 14850,
+          "heading": "7228服屋『女の争い』で「じゃあ私ズボンがいいです」宣言＆カゲツ矛盾詰めを見届け",
+          "summary": "7228服屋でのギャング服統一会議で「じゃあ私ズボンがいいです」と意思表示しつつ、一ノ瀬うるはが叢雲カゲツの『昨日エニーに手上げてない矛盾』を鋭く詰める緊迫（＆爆笑）の現場を見届けた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "英リサ",
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "叢雲カゲツ"
+          ],
+          "heat": 86,
+          "tags": [
+            "7228服屋",
+            "ズボン宣言",
+            "女の争い"
+          ],
+          "image": "https://i.ytimg.com/vi/t1FY4dMdRJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=t1FY4dMdRJg&t=14850s"
+        },
+        {
+          "id": "lisa_d4_04",
+          "time_str": "05:15:28",
+          "seconds": 18928,
+          "heading": "飛行場襲撃で1人パトカー3〜4台ベイト→クラッシュ落ち復帰自首＆ハセシン送迎",
+          "summary": "Snow Rabbit初の飛行場襲撃で果敢にパトカー複数台のヘイトを引き受けるも、途中でゲームクラッシュに見舞われて再起動復帰。潔く対応したのちハセシンの人力車（エサホ車）に乗せてもらい「面白いよ！」と息抜きした。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "英リサ",
+            "ハセシン",
+            "渋谷ハル"
+          ],
+          "heat": 87,
+          "tags": [
+            "飛行場襲撃",
+            "ベイト",
+            "ハセシン送迎"
+          ],
+          "image": "https://i.ytimg.com/vi/t1FY4dMdRJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=t1FY4dMdRJg&t=18928s"
+        }
+      ]
+    },
+    {
+      "id": "yt_6Eqk94qtLAE",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】今日はどんな日になるｶﾅ❓【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-16T20:31:40+09:00",
+      "duration": "06:31:55",
+      "url": "https://www.youtube.com/watch?v=6Eqk94qtLAE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d4_01",
+          "time_str": "00:35:12",
+          "seconds": 2112,
+          "heading": "神成きゅぴから現場蘇生100万円値上げを聞き驚愕＆「金属地・銀インゴットアプデ」注目",
+          "summary": "救急隊・神成きゅぴから「今日から現場蘇生が100万円に倍額値上げ」と告げられて驚愕。直後に「青花に警官めっちゃいるなら、今日アプデ入った銀インゴット狙いの白花の方が空いてる説ない？」と鋭い戦略を提案した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "一ノ瀬うるは",
+            "神成きゅぴ",
+            "渋谷ハル"
+          ],
+          "heat": 82,
+          "tags": [
+            "蘇生100万円",
+            "銀インゴット",
+            "ファーム戦略"
+          ],
+          "image": "https://i.ytimg.com/vi/6Eqk94qtLAE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6Eqk94qtLAE&t=2112s"
+        },
+        {
+          "id": "uruha_d4_02",
+          "time_str": "01:31:56",
+          "seconds": 5516,
+          "heading": "Kamitoと偽警察サイレンドッキリ共謀「マジでKamitoさんのサイレンおもろいな」",
+          "summary": "花運搬の道中でKamitoの偽警察サイレンドッキリにノリノリで加担し、驚いた仲間のリアクションに「マジでKamitoさんのサイレンおもろいな」と大ウケした。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito",
+            "英リサ"
+          ],
+          "heat": 81,
+          "tags": [
+            "偽警察サイレン",
+            "ドッキリ共謀",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/6Eqk94qtLAE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6Eqk94qtLAE&t=5516s"
+        },
+        {
+          "id": "uruha_d4_03",
+          "time_str": "04:23:54",
+          "seconds": 15834,
+          "heading": "7228服屋『女の争い』で叢雲カゲツを鋭く詰める「昨日エニーの服に手上げてないよね？」",
+          "summary": "7228服屋のギャング服会議で、光葉エニ任せを提案した叢雲カゲツに対し「昨日ファッションショーしてる時にエニーのやつ手上げてないよね？それを踏まえた上でエニーに任せようとするのはどうかなと思って」と切れ味抜群のツッコミを叩き込んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "一ノ瀬うるは",
+            "叢雲カゲツ",
+            "英リサ",
+            "兎咲ミミ"
+          ],
+          "heat": 88,
+          "tags": [
+            "7228服屋",
+            "女の争い",
+            "鋭いツッコミ"
+          ],
+          "image": "https://i.ytimg.com/vi/6Eqk94qtLAE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6Eqk94qtLAE&t=15834s"
+        },
+        {
+          "id": "uruha_d4_04",
+          "time_str": "05:32:08",
+          "seconds": 19928,
+          "heading": "初・飛行場襲撃でフリー打ち込み援護もタイヤパンクでギル署長に逮捕",
+          "summary": "Snow Rabbit初の飛行場襲撃で「うちフリーだから打ち込み入れる」と果敢に援護射撃を展開するも、脱出戦でパンクしてギル署長に確保され、「違う人に捕まったことにする」と悔しさを滲ませた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "一ノ瀬うるは",
+            "ギルル",
+            "渋谷ハル"
+          ],
+          "heat": 87,
+          "tags": [
+            "飛行場襲撃",
+            "打ち込み援護",
+            "逮捕"
+          ],
+          "image": "https://i.ytimg.com/vi/6Eqk94qtLAE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6Eqk94qtLAE&t=19928s"
+        }
+      ]
+    },
+    {
+      "id": "yt_NzTt4RR5KAg",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】祝・ギャング加入 VCR STORY Day4【GTA Ⅴ】",
+      "start_iso": "2026-12-16T20:00:43+09:00",
+      "duration": "07:06:01",
+      "url": "https://www.youtube.com/watch?v=NzTt4RR5KAg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibuhal_d4_01",
+          "time_str": "00:25:42",
+          "seconds": 1542,
+          "heading": "メンテ明けパッチノート即読解「宝石店・飛行場・ユニオン追加、救急隊請求増」＆ヘリガレージ確認",
+          "summary": "メンテ明け直後にパッチノートを隅々まで読み込み、「宝石店強盗・飛行場強盗・ユニオン銀行強盗が追加、救急隊の請求金額増えた」「ヘリガレージも作られたんすか」とSnow Rabbitの頼れる参謀ぶりを発揮した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "渋谷ハル"
+          ],
+          "heat": 80,
+          "tags": [
+            "パッチノート読解",
+            "中型解禁",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/NzTt4RR5KAg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=NzTt4RR5KAg&t=1542s"
+        },
+        {
+          "id": "shibuhal_d4_02",
+          "time_str": "04:22:01",
+          "seconds": 15721,
+          "heading": "犯罪タブレット確認で「初手ユニオンやるしかないかも！？」騒然→素材確認で断念",
+          "summary": "中型犯罪の空き状況を犯罪タブレットで確認したところ空きがユニオンしか見えず、「ユニオンやるしかないかも！？必要なアイテムは204号室の鍵・犯罪型バッグ…1時間20分後に準備はさすがに無理だな」と冷静にブレーキをかけた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 85,
+          "tags": [
+            "犯罪タブレット",
+            "初手ユニオン危機",
+            "冷静判断"
+          ],
+          "image": "https://i.ytimg.com/vi/NzTt4RR5KAg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=NzTt4RR5KAg&t=15721s"
+        },
+        {
+          "id": "shibuhal_d4_03",
+          "time_str": "04:49:42",
+          "seconds": 17382,
+          "heading": "アジトロッカー仕分けチェック「一番右のロッカーにグラファイバー入れました？」＆7228集合",
+          "summary": "アジトのロッカー整理で骨のかけら・サファイア・グラファイバーの置き場所がバラバラになっているのを見逃さずキッチリ確認（カナカナ気質）。直後に7228服屋からの呼び出しへ駆けつけた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 82,
+          "tags": [
+            "ロッカー仕分け",
+            "几帳面",
+            "7228服屋"
+          ],
+          "image": "https://i.ytimg.com/vi/NzTt4RR5KAg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=NzTt4RR5KAg&t=17382s"
+        },
+        {
+          "id": "shibuhal_d4_04",
+          "time_str": "06:02:02",
+          "seconds": 21722,
+          "heading": "飛行場襲撃・イグナス一輪パンクの極限逃走で黒金3億4000万を単独生還！計4.5億の大勝利",
+          "summary": "Snow Rabbit初の飛行場襲撃で、ヘリピックがアタックで潰され仲間が次々逮捕される絶体絶命の中、イグナスの一輪がパンクしつつもパトカーを振り切り黒金3億4000万円を単独生還！現金1.1億と合わせ計4.5億を持ち帰るMVP級の活躍を見せた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "兎咲ミミ",
+            "伊波ライ"
+          ],
+          "heat": 97,
+          "tags": [
+            "飛行場襲撃",
+            "黒金3.4億生還",
+            "MVP"
+          ],
+          "image": "https://i.ytimg.com/vi/NzTt4RR5KAg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=NzTt4RR5KAg&t=21722s"
+        }
+      ]
+    },
+    {
+      "id": "yt_CIXEMTUOaS4",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "伊波ライ / Inami Rai【にじさんじ】",
+      "title": "【 VCR STORY 】#3 SnowRabbit、始動。【 伊波ライ / にじさんじ 】",
+      "start_iso": "2026-12-16T20:16:44+09:00",
+      "duration": "06:44:46",
+      "url": "https://www.youtube.com/watch?v=CIXEMTUOaS4",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "inami_d4_01",
+          "time_str": "00:20:48",
+          "seconds": 1248,
+          "heading": "新アジト探索＆アーマー素材「みんなで動物狩り行く可能性あるぞ」＆ヘリ担当立候補",
+          "summary": "Snow Rabbitの拠点設備を確認しつつ、本日追加されたアーマー素材を見て「マジみんなで動物狩り行く可能性あるぞ」と盛り上がり、残高2億を確認しながらヘリ運用へ意欲を見せた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "伊波ライ",
+            "渋谷ハル"
+          ],
+          "heat": 78,
+          "tags": [
+            "SnowRabbit",
+            "アーマー素材",
+            "動物狩り"
+          ],
+          "image": "https://i.ytimg.com/vi/CIXEMTUOaS4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CIXEMTUOaS4&t=1248s"
+        },
+        {
+          "id": "inami_d4_02",
+          "time_str": "02:21:51",
+          "seconds": 8511,
+          "heading": "Kamitoの120km/hマリオカート地元走り・白バイ2台振り切り報告に驚愕「プロじゃん！」",
+          "summary": "Kamitoから「マリオカート（120km/h）でバイク2台巻きました」と報告を受け、「何キロ？120km！？Kamitoさんすごくね、120kmでバイク2台巻くのやばいわ！」と大興奮で絶賛した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "伊波ライ",
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "マリオカート",
+            "120km/h",
+            "白バイ振り切り"
+          ],
+          "image": "https://i.ytimg.com/vi/CIXEMTUOaS4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CIXEMTUOaS4&t=8511s"
+        },
+        {
+          "id": "inami_d4_03",
+          "time_str": "04:31:21",
+          "seconds": 16281,
+          "heading": "室内インキー閉じ込め「俺にも細胞と血が通ってて」＆服屋ユニクロツッコミ・渋ハル怒り実況",
+          "summary": "狭所に閉じ込められつつ「俺にも細胞と血が通ってて」と訴え、さらに昨日から服屋に入り浸るメンバーへ「マジ開店から閉店までいるユニクロに！」とツッコミ。直後に無線で渋谷ハルのロッカー激怒を察知し「渋が怒ってるぞ！」と戦慄した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "伊波ライ",
+            "渋谷ハル",
+            "兎咲ミミ"
+          ],
+          "heat": 85,
+          "tags": [
+            "ユニクロツッコミ",
+            "7228服屋",
+            "渋ハル激怒"
+          ],
+          "image": "https://i.ytimg.com/vi/CIXEMTUOaS4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CIXEMTUOaS4&t=16281s"
+        },
+        {
+          "id": "inami_d4_04",
+          "time_str": "05:46:07",
+          "seconds": 20767,
+          "heading": "初・飛行場襲撃でヘリピック離陸アタック被弾→港手前墜落＆悔しい反省",
+          "summary": "飛行場襲撃で味方ピックアップのヘリを担当するも、離陸の瞬間に警察の激しいヘリアタックを浴びて機体が限界を迎え墜落。「パトカーにアタックされちゃったんだよな」と悔しさを噛み締めつつ次戦への反省を共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "伊波ライ",
+            "兎咲ミミ",
+            "渋谷ハル",
+            "Kamito"
+          ],
+          "heat": 89,
+          "tags": [
+            "飛行場襲撃",
+            "ヘリピック",
+            "アタック墜落"
+          ],
+          "image": "https://i.ytimg.com/vi/CIXEMTUOaS4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CIXEMTUOaS4&t=20767s"
+        }
+      ]
+    },
+    {
+      "id": "yt_j9EFKMUPhd0",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】今日はSnowRabbitの日 day4【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-16T20:20:24+09:00",
+      "duration": "06:42:08",
+      "url": "https://www.youtube.com/watch?v=j9EFKMUPhd0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d4_01",
+          "time_str": "00:32:41",
+          "seconds": 1961,
+          "heading": "青花場でローレン・ボドカと遭遇！「後ろローバQ」暴言＆CRカップ順位掘り返し合戦",
+          "summary": "青花採取中にPaulownia Craneのローレン・ボドカと遭遇し、「切り抜きでボドカさんのローバQが流れてくる」「ローバQしか残ってないです」と猛烈にいじり倒して大爆笑の掛け合いを繰り広げた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "叢雲カゲツ",
+            "ローレン・イロアス",
+            "ボドカ"
+          ],
+          "heat": 87,
+          "tags": [
+            "後ろローバQ",
+            "青花遭遇",
+            "CRカップ"
+          ],
+          "image": "https://i.ytimg.com/vi/j9EFKMUPhd0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9EFKMUPhd0&t=1961s"
+        },
+        {
+          "id": "kagetsu_d4_02",
+          "time_str": "02:55:41",
+          "seconds": 10541,
+          "heading": "「かなり紫寄りのピンクだ！」ギャング車ピンク塗装の紫疑惑＆葛葉からの「べっとり」イジり",
+          "summary": "Snow Rabbitカラーへ塗装した愛車を見て「かなり紫寄りのピンクだ、ギャルピンクなんだよな」と弁明するも周囲から「紫にも見えなくない」と総ツッコミを浴びた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叢雲カゲツ",
+            "葛葉"
+          ],
+          "heat": 82,
+          "tags": [
+            "紫疑惑",
+            "ギャルピンク",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/j9EFKMUPhd0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9EFKMUPhd0&t=10541s"
+        },
+        {
+          "id": "kagetsu_d4_03",
+          "time_str": "04:35:11",
+          "seconds": 16511,
+          "heading": "7228服屋で一ノ瀬うるはに「昨日エニーの服に手上げてないよね？」と矛盾を詰められる",
+          "summary": "7228服屋の衣装会議で光葉エニ任せを提案したところ、一ノ瀬うるはから「昨日ファッションショーでエニーのやつ手上げてないよね？それを踏まえた上で任せようとするのはどうかな」と逃げ場なく詰められタジタジになった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_outfit",
+          "involved": [
+            "叢雲カゲツ",
+            "一ノ瀬うるは",
+            "英リサ",
+            "兎咲ミミ"
+          ],
+          "heat": 86,
+          "tags": [
+            "7228服屋",
+            "エニー推し矛盾",
+            "うるは詰め"
+          ],
+          "image": "https://i.ytimg.com/vi/j9EFKMUPhd0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9EFKMUPhd0&t=16511s"
+        },
+        {
+          "id": "kagetsu_d4_04",
+          "time_str": "05:47:03",
+          "seconds": 20823,
+          "heading": "飛行場襲撃でアタック応戦→チンチロ敗北で初逮捕＆SMG没収",
+          "summary": "Snow Rabbit初の飛行場襲撃でパトカーへのアタック援護に奔走するも追い詰められ、「怖くて出れない車から」「SMGはしっかり没収」と悔しい初逮捕・プリズン送りとなった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_snow_rabbit_airport",
+          "involved": [
+            "叢雲カゲツ",
+            "花芽なずな",
+            "伊波ライ"
+          ],
+          "heat": 86,
+          "tags": [
+            "飛行場襲撃",
+            "初逮捕",
+            "SMG没収"
+          ],
+          "image": "https://i.ytimg.com/vi/j9EFKMUPhd0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=j9EFKMUPhd0&t=20823s"
+        }
+      ]
+    },
+    {
+      "id": "yt_1HRxvBYJXAU",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "吉田ザエンペラークザ",
+      "channel": "Kuzuha Channel",
+      "title": "【VCR STORY】情報集め【＃２】",
+      "start_iso": "2026-12-16T20:39:05+09:00",
+      "duration": "06:45:14",
+      "url": "https://www.youtube.com/watch?v=1HRxvBYJXAU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kuzuha_d4_01",
+          "time_str": "00:55:46",
+          "seconds": 3346,
+          "heading": "「俺にじさんじ以外と絡みに来たから」宣言＆Snow Rabbitカゲツらを「べっとり」イジり",
+          "summary": "ピンクギャングSnow Rabbitの面々と遭遇した際、「え、2人ピンクなんだ」「いやもうべっとりよ、べっとりかよお前気持ち悪い！」と毒舌イジりを浴びせ、普段と違う枠外の絡みを狙うスタンスを笑いに変えた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "葛葉",
+            "叢雲カゲツ"
+          ],
+          "heat": 85,
+          "tags": [
+            "フェンリル",
+            "べっとりイジり",
+            "にじさんじ"
+          ],
+          "image": "https://i.ytimg.com/vi/1HRxvBYJXAU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=1HRxvBYJXAU&t=3346s"
+        },
+        {
+          "id": "kuzuha_d4_02",
+          "time_str": "02:55:46",
+          "seconds": 10546,
+          "heading": "初日ちょま（ルンルン）に「フラッシュモブ・プロポーズ」と嘘をつき現金輸送車人質＆3分アトラクションチェイス",
+          "summary": "街初日の後輩・ちょま（ルンルン）を「お友達お手伝いしてくれるんだよね」「フラッシュモブ・プロポーズだから大丈夫」と丸め込んで現金輸送車強盗の人質に仕立て上げ、警察を振り切る3分間アトラクションチェイスを完遂した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_runrun_debut",
+          "involved": [
+            "葛葉",
+            "ルンルン",
+            "藍沢エマ",
+            "メロコ"
+          ],
+          "heat": 95,
+          "tags": [
+            "ちょま",
+            "フラッシュモブ人質",
+            "現金輸送車"
+          ],
+          "image": "https://i.ytimg.com/vi/1HRxvBYJXAU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=1HRxvBYJXAU&t=10546s"
+        },
+        {
+          "id": "kuzuha_d4_03",
+          "time_str": "04:30:03",
+          "seconds": 16203,
+          "heading": "フェンリル初中型・7251宝石店強盗開幕＆警察5台＋ヘリブレードとの激戦",
+          "summary": "フェンリル（赤）初の中型犯罪・7251宝石店強盗が開幕。パトカー5台以上とヘリブレードが次々と押し寄せる中、「正面いる、5台以上いるな、ブレード来てる！」と味方へ的確にコールを飛ばし続けた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "葛葉",
+            "藍沢エマ",
+            "ぺいんと",
+            "エクス・アルビオ"
+          ],
+          "heat": 92,
+          "tags": [
+            "宝石店強盗",
+            "フェンリル",
+            "ブレード激戦"
+          ],
+          "image": "https://i.ytimg.com/vi/1HRxvBYJXAU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=1HRxvBYJXAU&t=16203s"
+        },
+        {
+          "id": "kuzuha_d4_04",
+          "time_str": "04:55:56",
+          "seconds": 17756,
+          "heading": "宝石店戦で「降りていきなりヘッショ」ダウン＆警察署〜プリズン刑期バグ",
+          "summary": "激しい攻防の末に「さすがに降りていきなりヘッショはね！」と一撃ダウンを喫して確保。警察署での軽妙なやり取りを経て送られたプリズンでは、謎の刑期表示バグに戸惑いながら仲間と振り返った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "葛葉",
+            "藍沢エマ",
+            "エクス・アルビオ"
+          ],
+          "heat": 88,
+          "tags": [
+            "ヘッショダウン",
+            "宝石店強盗",
+            "プリズン"
+          ],
+          "image": "https://i.ytimg.com/vi/1HRxvBYJXAU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=1HRxvBYJXAU&t=17756s"
+        },
+        {
+          "id": "kuzuha_d4_05",
+          "time_str": "05:25:46",
+          "seconds": 19546,
+          "heading": "カードショップ初訪問「スターターデッキあればマジでハマるタイプなのに！」＆パック開封",
+          "summary": "リグゼのいるカードショップを初訪問し、コレクションカードに目を輝かせながら「スターターデッキあれば始められるんだけどな、俺マジでハマるタイプなのにな！」と熱弁。パックを手に取ってレアリティに盛り上がった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "葛葉",
+            "リグゼ"
+          ],
+          "heat": 82,
+          "tags": [
+            "カードショップ",
+            "スターターデッキ",
+            "レア開封"
+          ],
+          "image": "https://i.ytimg.com/vi/1HRxvBYJXAU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=1HRxvBYJXAU&t=19546s"
+        }
+      ]
+    },
+    {
+      "id": "yt_eICHjzUYIJI",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "エクス・アルビオ -Ex Albio-",
+      "title": "今日から始まる新しいギャング生活！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+      "start_iso": "2026-12-16T20:22:57+09:00",
+      "duration": "06:43:14",
+      "url": "https://www.youtube.com/watch?v=eICHjzUYIJI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ebio_d4_01",
+          "time_str": "01:25:26",
+          "seconds": 5126,
+          "heading": "「荷パン（ニモパン）」を「紐パン」と聞き間違い大騒動「ニモパンなかなか言わなくない？」",
+          "summary": "インベントリ満杯を意味する略語「荷パン（ニモパン）」を「紐パン」と聞き間違えて大混乱。「ニモパンなかなか言わなくない？行かれてるあいつ！」と盛大にツッコミを入れて笑いを誘った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "エクス・アルビオ"
+          ],
+          "heat": 82,
+          "tags": [
+            "ニモパン",
+            "聞き間違い",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/eICHjzUYIJI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eICHjzUYIJI&t=5126s"
+        },
+        {
+          "id": "ebio_d4_02",
+          "time_str": "02:20:35",
+          "seconds": 8435,
+          "heading": "SMG14本クラフト職人「鉄154個…普段使わない脳みそ使っとる」",
+          "summary": "フェンリル全員分の中型装備を揃えるため、SMG14本分の素材計算（鉄154個等）に没頭。「SMGから14本だから鉄154…」とクラフト職人ぶりを発揮してメンバーの戦闘準備を支えた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "エクス・アルビオ"
+          ],
+          "heat": 81,
+          "tags": [
+            "SMG14本",
+            "クラフト職人",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/eICHjzUYIJI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eICHjzUYIJI&t=8435s"
+        },
+        {
+          "id": "ebio_d4_03",
+          "time_str": "03:10:02",
+          "seconds": 11402,
+          "heading": "ボスあっとからパラゴン購入資金2億受領＆スーパーでライム争奪戦",
+          "summary": "中型解禁を前にボスから「2億渡したからこれでパラゴン買ってきな、出せる戦力の最大出しとこう」と大金2億円を託され、「マジっすかボスいいんすか！」と大感謝。直後にスーパーへ駆け込みライム調達に奔走した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "エクス・アルビオ",
+            "あっと"
+          ],
+          "heat": 84,
+          "tags": [
+            "パラゴン2億",
+            "ボス太っ腹",
+            "スーパー"
+          ],
+          "image": "https://i.ytimg.com/vi/eICHjzUYIJI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eICHjzUYIJI&t=11402s"
+        },
+        {
+          "id": "ebio_d4_04",
+          "time_str": "05:00:15",
+          "seconds": 18015,
+          "heading": "宝石店強盗屋上防衛ダウン→プリズン30分宣告に「スロットに飛ばしてほしい！」禁断症状",
+          "summary": "7251宝石店強盗で屋上防衛を戦い抜くもダウン確保され、警察からプリズン送りを告げられた瞬間に「スロット打ちたい、スロット打ちたい！スロットに飛ばしてほしい！」と切実なパチスロ禁断症状を発症し爆笑をさらった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "エクス・アルビオ",
+            "藍沢エマ",
+            "葛葉"
+          ],
+          "heat": 89,
+          "tags": [
+            "宝石店強盗",
+            "スロット禁断症状",
+            "プリズン"
+          ],
+          "image": "https://i.ytimg.com/vi/eICHjzUYIJI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eICHjzUYIJI&t=18015s"
+        }
+      ]
+    },
+    {
+      "id": "yt_c4DTUdgkQwo",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】ギャングはじまったな DAY.4【ぺいんと】",
+      "start_iso": "2026-12-16T20:16:21+09:00",
+      "duration": "06:46:02",
+      "url": "https://www.youtube.com/watch?v=c4DTUdgkQwo",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d4_01",
+          "time_str": "02:10:17",
+          "seconds": 7817,
+          "heading": "「エビを変えるアルミと銅」ダジャレ不発＆消えた素材未解決事件",
+          "summary": "クラフト素材集めの最中に「アルミと銅」のダジャレを繰り出すも華麗にスルーされ、さらに「納品したのに全部なくなっちゃった！」と消えた素材の謎に頭を抱えつつ金インゴット集めに励んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "ぺいんと",
+            "エクス・アルビオ"
+          ],
+          "heat": 78,
+          "tags": [
+            "ダジャレ不発",
+            "素材集め",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/c4DTUdgkQwo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=c4DTUdgkQwo&t=7817s"
+        },
+        {
+          "id": "peinto_d4_02",
+          "time_str": "04:05:51",
+          "seconds": 14751,
+          "heading": "12:20集合にボスとぺいんとだけ＆SMG配布・ギミック役割分担会議",
+          "summary": "宝石店強盗に向けた集合時間で仲間を待ちつつ、「みんな1個ずつSMG持つ」「俺かメロコさんとかやったことない」とギミック担当や装備配布を丁寧にすり合わせた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "ぺいんと",
+            "あっと",
+            "メロコ"
+          ],
+          "heat": 79,
+          "tags": [
+            "宝石店準備",
+            "SMG配布",
+            "役割分担"
+          ],
+          "image": "https://i.ytimg.com/vi/c4DTUdgkQwo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=c4DTUdgkQwo&t=14751s"
+        },
+        {
+          "id": "peinto_d4_03",
+          "time_str": "04:50:24",
+          "seconds": 17424,
+          "heading": "「じゃあ俺が『神を！』って言うからみんなで『喰らう！』って言って」フェンリル宝石店強盗開幕コール",
+          "summary": "狼の名を冠するフェンリル初の中型「宝石店強盗」直前、「じゃあ俺が『神を！』って言うからみんなで『喰らう！』って言ってもらっていい？」と熱い掛け声で気合を注入し、突撃の火蓋を切った。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "ぺいんと",
+            "魔界ノりりむ",
+            "藍沢エマ",
+            "葛葉"
+          ],
+          "heat": 88,
+          "tags": [
+            "神を喰らう",
+            "フェンリル",
+            "宝石店強盗"
+          ],
+          "image": "https://i.ytimg.com/vi/c4DTUdgkQwo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=c4DTUdgkQwo&t=17424s"
+        },
+        {
+          "id": "peinto_d4_04",
+          "time_str": "05:05:29",
+          "seconds": 18329,
+          "heading": "コンテナ群ヘリピック失敗→ブレード撃墜＆逮捕ボケ「一旦スーパーマーケットまで送ってくれます？」",
+          "summary": "宝石店脱出後のコンテナ群でヘリ回収を狙うも「アタックされた、ブレード来てる、焦げてる！」と撃墜され確保。護送車では手錠をかけられながら「解放してもらっていいですか？とりあえず一旦スーパーマーケットまで送ってくれます？」と余裕のボケをかました。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "ぺいんと"
+          ],
+          "heat": 90,
+          "tags": [
+            "ブレード撃墜",
+            "逮捕ボケ",
+            "スーパーまで送って"
+          ],
+          "image": "https://i.ytimg.com/vi/c4DTUdgkQwo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=c4DTUdgkQwo&t=18329s"
+        }
+      ]
+    },
+    {
+      "id": "yt__zq6XiGP5OY",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗DAY4 : 新しいギャングでがんばるぞ！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-16T20:30:14+09:00",
+      "duration": "06:32:41",
+      "url": "https://www.youtube.com/watch?v=_zq6XiGP5OY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d4_01",
+          "time_str": "00:10:02",
+          "seconds": 602,
+          "heading": "ギャング正式名が「チェリーコンティ→フェンリル」へ決定＆狼衣装談義",
+          "summary": "序盤の拠点トークで「一番最初チェリーコンティだったんだけど…でもフェンリルの服とか」と、あっとギャング（赤）の正式名が『フェンリル』に決まった経緯とスーツ衣装案を仲良く語り合った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "魔界ノりりむ",
+            "あっと"
+          ],
+          "heat": 80,
+          "tags": [
+            "フェンリル",
+            "チェリーコンティ",
+            "ギャング名"
+          ],
+          "image": "https://i.ytimg.com/vi/_zq6XiGP5OY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_zq6XiGP5OY&t=602s"
+        },
+        {
+          "id": "ririmu_d4_02",
+          "time_str": "03:05:02",
+          "seconds": 11102,
+          "heading": "パチスロVCR8156店初挑戦！コインプッシャーから「イブラヒムの演出見たい」スロット実戦",
+          "summary": "パチスロVCR8156店へ乗り込みコインプッシャーを試した直後、「スロット行くわ！イブラヒムが映ってる台（コバコ）の演出をいっぱい見たいの」とイブラヒム店長へ直談判してスロット台へ着席した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "魔界ノりりむ",
+            "イブラヒム",
+            "千燈ゆうひ"
+          ],
+          "heat": 83,
+          "tags": [
+            "パチスロVCR",
+            "イブラヒム演出",
+            "初挑戦"
+          ],
+          "image": "https://i.ytimg.com/vi/_zq6XiGP5OY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_zq6XiGP5OY&t=11102s"
+        },
+        {
+          "id": "ririmu_d4_03",
+          "time_str": "04:36:33",
+          "seconds": 16593,
+          "heading": "宝石店強盗「神を喰らう！」開幕＆48屋上防衛でヘリスト1台・警察押し寄せ激戦",
+          "summary": "ぺいんとの「神を！喰らう！」コールで7251宝石店強盗へ突入。黒薬の視覚効果や押し寄せる警察＆ヘリを相手に「ヘリスト1台よ、いいアタックだね」と必死に48屋上防衛を戦い抜いた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "魔界ノりりむ",
+            "ぺいんと",
+            "藍沢エマ"
+          ],
+          "heat": 87,
+          "tags": [
+            "宝石店強盗",
+            "48屋上防衛",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/_zq6XiGP5OY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_zq6XiGP5OY&t=16593s"
+        },
+        {
+          "id": "ririmu_d4_04",
+          "time_str": "05:04:24",
+          "seconds": 18264,
+          "heading": "宝石店ダウン後「ボスも違法ミラーしようよ！」観戦＆ダイヤ170個確保反省会",
+          "summary": "ダウン後に「ボスも違法ミラーしようよ、/tvで音量も調整できる」と観戦機能で味方の奮闘を見守りつつ、「ダイヤ170個モンド持ってるらしいから」「宝石店から出る時どうするか」と次戦へ向けた反省会を盛り上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "魔界ノりりむ",
+            "あっと",
+            "Mondo"
+          ],
+          "heat": 84,
+          "tags": [
+            "違法ミラー観戦",
+            "ダイヤ170個",
+            "反省会"
+          ],
+          "image": "https://i.ytimg.com/vi/_zq6XiGP5OY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_zq6XiGP5OY&t=18264s"
+        }
+      ]
+    },
+    {
+      "id": "yt_VWaIRpw8hVc",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "藍沢エマ / Aizawa Ema",
+      "title": "【VCR STORY】#4 はじまる【ぶいすぽっ！/ 藍沢エマ】",
+      "start_iso": "2026-12-16T20:18:39+09:00",
+      "duration": "06:52:26",
+      "url": "https://www.youtube.com/watch?v=VWaIRpw8hVc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ema_d4_01",
+          "time_str": "00:27:10",
+          "seconds": 1630,
+          "heading": "序盤現金輸送車チェイスで警察SMGに驚愕＆「警察もうSMG使ってるぞ！」撃ち合い戦",
+          "summary": "序盤の現金輸送車チェイスで警察と激しい銃撃戦を展開。「え、もうSMGなの警察は？もうSMG使ってるぞ！こっちハンドガンだから」と火力差に驚きつつも果敢に撃ち合った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "藍沢エマ"
+          ],
+          "heat": 82,
+          "tags": [
+            "現金輸送車",
+            "警察SMG",
+            "銃撃戦"
+          ],
+          "image": "https://i.ytimg.com/vi/VWaIRpw8hVc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VWaIRpw8hVc&t=1630s"
+        },
+        {
+          "id": "ema_d4_02",
+          "time_str": "03:15:02",
+          "seconds": 11702,
+          "heading": "初日ちょま（ルンルン）の胸毛再現に衝撃→フラッシュモブ人質抱っこで罪悪感MAX",
+          "summary": "初参戦ちょまのこだわり「胸毛完全再現」に驚きつつ、葛葉らと共に現金輸送車強盗の人質として連れ出す作戦に参加。無垢な後輩を「人質がいるぜ」と抱っこしながら罪悪感に揺れる微笑ましい一幕となった。",
+          "role_id": "gang",
+          "event_id": "evt_day4_runrun_debut",
+          "involved": [
+            "藍沢エマ",
+            "ルンルン",
+            "葛葉"
+          ],
+          "heat": 89,
+          "tags": [
+            "ちょま",
+            "胸毛再現",
+            "フラッシュモブ人質"
+          ],
+          "image": "https://i.ytimg.com/vi/VWaIRpw8hVc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VWaIRpw8hVc&t=11702s"
+        },
+        {
+          "id": "ema_d4_03",
+          "time_str": "04:50:00",
+          "seconds": 17400,
+          "heading": "宝石店強盗メイン屋上防衛＆ヘリブレード死闘「こういう場合って私たち逃げていいんかな？」",
+          "summary": "7251宝石店強盗で最重要ポジションのメイン屋上防衛を担当。LSPD花芽なずな＆SHAKAの執拗なヘリブレード＆同時降下に晒されながら粘り強く守り抜き、コンテナ方面へ転戦して死闘を繰り広げた。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "藍沢エマ",
+            "花芽なずな",
+            "SHAKA",
+            "葛葉"
+          ],
+          "heat": 93,
+          "tags": [
+            "宝石店強盗",
+            "メイン屋上防衛",
+            "ヘリブレード死闘"
+          ],
+          "image": "https://i.ytimg.com/vi/VWaIRpw8hVc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VWaIRpw8hVc&t=17400s"
+        },
+        {
+          "id": "ema_d4_04",
+          "time_str": "05:20:16",
+          "seconds": 19216,
+          "heading": "確保後「これは圧縮したドラミちゃんだから」トーク＆プリズン消えるおじさんバグ",
+          "summary": "花芽なずならに確保されたあと、衣装の話題で「そうだよ、これは圧縮したドラミちゃんだから」とユーモラスに返し、さらに送られたプリズンでは「おじさんが消える＆刑期バグ」に見舞われて爆笑した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "藍沢エマ",
+            "花芽なずな"
+          ],
+          "heat": 84,
+          "tags": [
+            "圧縮ドラミちゃん",
+            "プリズンバグ",
+            "宝石店強盗"
+          ],
+          "image": "https://i.ytimg.com/vi/VWaIRpw8hVc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=VWaIRpw8hVc&t=19216s"
+        }
+      ]
+    },
+    {
+      "id": "yt_IPctxAWfNOs",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "gang",
+      "faction": "Capella",
+      "character_name": "",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "title": "【VCR STORY】瑞雪【小柳ロウ/にじさんじ】",
+      "start_iso": "2026-12-16T20:30:12+09:00",
+      "duration": "06:31:50",
+      "url": "https://www.youtube.com/watch?v=IPctxAWfNOs",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "koyanagi_d4_01",
+          "time_str": "00:00:37",
+          "seconds": 37,
+          "heading": "開幕ダウン「ネオポルテ所属緋月ゆいを絶対に許さない、会ったら殺す」＆青ギャングCapella報告",
+          "summary": "ログイン早々ダウン状態から「助けてください…ネオポルテ所属緋月ゆいを絶対に許さない、会ったら殺す」と前日の恨みを炸裂。外で出会った相手へ「昨日緋月ゆいに殺された、ギャングの色は青、元々のカラー青だから嬉しい」とCapella入りを語った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "小柳ロウ",
+            "緋月ゆい"
+          ],
+          "heat": 84,
+          "tags": [
+            "開幕ダウン",
+            "緋月ゆい許さない",
+            "Capella"
+          ],
+          "image": "https://i.ytimg.com/vi/IPctxAWfNOs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=IPctxAWfNOs&t=37s"
+        },
+        {
+          "id": "koyanagi_d4_02",
+          "time_str": "00:36:18",
+          "seconds": 2178,
+          "heading": "Capellaメンズ服会議・ボスの「青・黒でギャル」要望に困惑→チャッピ相談＆「正解はナス」迷走",
+          "summary": "ボスの千凛あゆむから「青か黒でギャル」という難題を言い渡され、「ギャルって何だ？チャッピ（ChatGPT）に聞こう」と定義から検索する事態に。ついには「ファンキー→ドラえもん→正解はナス、8人がナスで行ったらボスどうなんだろう」と迷走して大爆笑した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "小柳ロウ",
+            "千凛あゆむ"
+          ],
+          "heat": 86,
+          "tags": [
+            "Capella",
+            "青黒ギャル",
+            "正解はナス"
+          ],
+          "image": "https://i.ytimg.com/vi/IPctxAWfNOs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=IPctxAWfNOs&t=2178s"
+        },
+        {
+          "id": "koyanagi_d4_03",
+          "time_str": "03:06:07",
+          "seconds": 11167,
+          "heading": "ブースティングS+「トラックス」納品完遂＆川倉メカニック作ライトブルー・青煙カラー共有",
+          "summary": "S+ブースティング契約『トラックス』をボブ＆M君と完璧な役割分担（EMPタワー解除＆砂漠納品）でクリアして車両をゲット。直後にボスから川倉メカニック作「ライトブルー＆ライト・煙も青」の統一ギャングカラーが共有され「ガチおしゃれ！」と絶賛した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "小柳ロウ",
+            "千凛あゆむ"
+          ],
+          "heat": 85,
+          "tags": [
+            "S+ブースティング",
+            "トラックス",
+            "ライトブルー統一"
+          ],
+          "image": "https://i.ytimg.com/vi/IPctxAWfNOs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=IPctxAWfNOs&t=11167s"
+        },
+        {
+          "id": "koyanagi_d4_04",
+          "time_str": "05:16:28",
+          "seconds": 18988,
+          "heading": "薬売却8億2000万（13人割り・1人6300万）確定→アジト屋上記念撮影でボス含む全員転落死＆G観戦発見カオス",
+          "summary": "薬売却の集計をアーカイブ見直しまでして「合計8億2000万、13で割って1人6300万」と確定させた直後、アジト屋上の映え撮影に挑戦。ところがボスを含め7名以上が次々転落死する事故物件カオスとなり、救急隊ゴウを呼んでボロ儲けさせつつ「死んだらGで仲間を観戦できる神機能」を発見した。",
+          "role_id": "gang",
+          "event_id": "evt_day4_blue_flower_farm",
+          "involved": [
+            "小柳ロウ",
+            "千凛あゆむ"
+          ],
+          "heat": 93,
+          "tags": [
+            "薬8.2億売却",
+            "屋上全員転落死",
+            "G観戦神機能"
+          ],
+          "image": "https://i.ytimg.com/vi/IPctxAWfNOs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=IPctxAWfNOs&t=18988s"
+        }
+      ]
+    },
+    {
+      "id": "yt_faKJXL0OlGQ",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店長）",
+      "character_name": "アブラハム",
+      "channel": "イブラヒム【にじさんじ】",
+      "title": "【VCR STORY│GTA】様子見していこう④【イブラヒム/にじさんじ】",
+      "start_iso": "2026-12-16T21:51:10+09:00",
+      "duration": "05:11:22",
+      "url": "https://www.youtube.com/watch?v=faKJXL0OlGQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ibrahim_d4_01",
+          "time_str": "00:50:11",
+          "seconds": 3011,
+          "heading": "「天元突破・空には7つの星」店長ポスト解説＆設定5・6投入でも1億5000万浮き＆チーター設定1ナーフ分析",
+          "summary": "初日のちょま（ルンルン）へ「天元突破」「空には7つの星」の店長ポストと来店イベント構想を案内したあと、ホールコンを解析。「コインプッシャー全6、設定5も6台入れて1億マイナスからスタートなのに1億5000万浮いてる」「チーターは昨日の設定1が今日の設定3並みにナーフ来た」と冷静に経営分析した。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "イブラヒム",
+            "ルンルン",
+            "リグゼ"
+          ],
+          "heat": 87,
+          "tags": [
+            "天元突破取材",
+            "1億5000万浮き",
+            "チーターナーフ"
+          ],
+          "image": "https://i.ytimg.com/vi/faKJXL0OlGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=faKJXL0OlGQ&t=3011s"
+        },
+        {
+          "id": "ibrahim_d4_02",
+          "time_str": "02:04:55",
+          "seconds": 7495,
+          "heading": "ちょま（ルンルン）から「葛葉＆メロコにフラッシュモブ・プロポーズと騙され人質にされた」被害報告を聞き爆笑",
+          "summary": "パチスロ店へ戻ってきたちょま（ルンルン）に「どうしたちょま、何あった？」と尋ねたところ、「葛葉先輩とメロコ先輩に『フラッシュモブ・プロポーズ』と騙されて人質になってたらしいです」と打ち明けられ、「あいつ大犯罪者、大海賊を目指してるからね！」と大爆笑した。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_runrun_debut",
+          "involved": [
+            "イブラヒム",
+            "ルンルン",
+            "リグゼ",
+            "葛葉"
+          ],
+          "heat": 91,
+          "tags": [
+            "ちょま被害報告",
+            "フラッシュモブ人質",
+            "大犯罪者"
+          ],
+          "image": "https://i.ytimg.com/vi/faKJXL0OlGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=faKJXL0OlGQ&t=7495s"
+        },
+        {
+          "id": "ibrahim_d4_03",
+          "time_str": "03:29:42",
+          "seconds": 12582,
+          "heading": "翌日「裏天元突破＆ハーフガオウ取材」企画立案＆18日「レン治郎」来店ポスター・スプレー申請会議",
+          "summary": "従業員と翌日の営業戦略を打ち合わせ、前日高設定を下げ凹み台を上げる「裏天元突破取材」＆粗利確保の「ハーフガオウ取材」を決定。さらに18日に開催予定の「レン治郎」来店イベント用ポスター＆スプレー申請まで仕込んだ。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "イブラヒム",
+            "千燈ゆうひ"
+          ],
+          "heat": 86,
+          "tags": [
+            "裏天元突破取材",
+            "ハーフガオウ",
+            "レン治郎来店"
+          ],
+          "image": "https://i.ytimg.com/vi/faKJXL0OlGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=faKJXL0OlGQ&t=12582s"
+        },
+        {
+          "id": "ibrahim_d4_04",
+          "time_str": "04:17:12",
+          "seconds": 15432,
+          "heading": "関優太「設定1チーター高設定勘違い」爆笑話＆ウルカ従業員採用・本日2億4000万黒字公開",
+          "summary": "常連・関優太が設定1のチーターを打ちながら「やっぱ店長ありがとうございます！」と高設定と勘違いして回し続けていた爆笑エピソードを披露。さらに副業OKを確認してウルカをパチスロVCR8156店の従業員に採用し、ホールコンで貸出15億・還元13億・本日2億4000万浮き（口座7億3000万）を公開した。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "イブラヒム",
+            "ウルカ",
+            "千燈ゆうひ",
+            "関優太"
+          ],
+          "heat": 90,
+          "tags": [
+            "ウルカ採用",
+            "本日2億4000万黒字",
+            "関さん勘違い"
+          ],
+          "image": "https://i.ytimg.com/vi/faKJXL0OlGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=faKJXL0OlGQ&t=15432s"
+        },
+        {
+          "id": "ibrahim_d4_05",
+          "time_str": "04:39:52",
+          "seconds": 16792,
+          "heading": "閉店後の日課「リアルガチ・ラジオ体操」＆悪魔の「設定1モーニング仕込み」談義",
+          "summary": "閉店後、新入りのウルカらを巻き込んで「ゲーム内じゃなくてリアルガチでやってるからね、汗ばむぐらいやるよ！」と本気のラジオ体操を完走。続けてセグリセットしながら「設定1の台にモーニング仕込む？鬼最低！」と爆笑トークで営業を締めくくった。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "イブラヒム",
+            "ウルカ",
+            "千燈ゆうひ"
+          ],
+          "heat": 88,
+          "tags": [
+            "リアルラジオ体操",
+            "設定1モーニング",
+            "閉店後"
+          ],
+          "image": "https://i.ytimg.com/vi/faKJXL0OlGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=faKJXL0OlGQ&t=16792s"
+        }
+      ]
+    },
+    {
+      "id": "yt_ubm0th_mcQI",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店員）",
+      "character_name": "",
+      "channel": "千燈ゆうひ",
+      "title": "【VCR STORY】じゃんじゃんばりばり今日も行く🌌【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "start_iso": "2026-12-16T20:31:10+09:00",
+      "duration": "06:32:08",
+      "url": "https://www.youtube.com/watch?v=ubm0th_mcQI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yuuhi_d4_01",
+          "time_str": "00:17:16",
+          "seconds": 1036,
+          "heading": "開店前コインプッシャー全6設定を実行「6000万減った…7000万吹き飛んだ！」",
+          "summary": "4日目開店前の台設定作業で「コインプッシャー本日全6とさせていただきます！」と1台1000万円の設定変更を次々投入。店舗口座から一気に「7000万吹き飛んだ」と震えつつも気合十分に開店準備を整えた。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム"
+          ],
+          "heat": 84,
+          "tags": [
+            "コインプッシャー全6",
+            "7000万飛ぶ",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/ubm0th_mcQI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ubm0th_mcQI&t=1036s"
+        },
+        {
+          "id": "yuuhi_d4_02",
+          "time_str": "00:59:57",
+          "seconds": 3597,
+          "heading": "「天元突破＆竜宮」ダブル取材・差枚ランキングモニター＆ラッキーコンパス機種図鑑を開店アナウンス",
+          "summary": "4日目開店に合わせ「天元突破取材＆竜宮取材」のダブル取材、新設の差枚ランキングモニター、さらに「ラッキーコンパス」アプリに実装された機種図鑑・解析を店内アナウンスで告知（前日のカスタムハラスメント・暴力行為禁止もきっちり注意喚起）。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "千燈ゆうひ"
+          ],
+          "heat": 83,
+          "tags": [
+            "開店アナウンス",
+            "ダブル取材",
+            "ラッキーコンパス"
+          ],
+          "image": "https://i.ytimg.com/vi/ubm0th_mcQI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ubm0th_mcQI&t=3597s"
+        },
+        {
+          "id": "yuuhi_d4_03",
+          "time_str": "03:15:27",
+          "seconds": 11727,
+          "heading": "ラッキーコンパス機種図鑑記事を長時間編集「配信盛り上がらないけど文字書いて行揃えるの好き」",
+          "summary": "運営から渡された詳細資料を読み込みながらスマホアプリ「ラッキーコンパス」の機種図鑑記事を黙々と編集。様子を見に来た仲間に「配信は盛り上がらないけど一生文字書いて行揃えるの好き」「パチ屋とカードショップだけはシミュレーションゲーム」と笑いながら語った。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム"
+          ],
+          "heat": 85,
+          "tags": [
+            "機種図鑑編集",
+            "シミュレーションゲーム",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/ubm0th_mcQI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ubm0th_mcQI&t=11727s"
+        },
+        {
+          "id": "yuuhi_d4_04",
+          "time_str": "05:30:04",
+          "seconds": 19804,
+          "heading": "閉店後にグラス2枚割り→ラジオ体操・ウルカ職業体験＆「裏天元突破・18日レン治郎来店」作戦会議",
+          "summary": "閉店直後にうっかりグラスを2枚割ってしまうハプニングから、ラジオ体操・ウルカの職業体験・イブラヒム店長の「裏天元突破＆ハーフガオウ取材」「18日レン治郎来店（収録風・赤Tシャツ＋マイク）」作戦会議まで賑やかに参加した。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム",
+            "ウルカ"
+          ],
+          "heat": 84,
+          "tags": [
+            "グラス割り",
+            "作戦会議",
+            "レン治郎来店"
+          ],
+          "image": "https://i.ytimg.com/vi/ubm0th_mcQI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ubm0th_mcQI&t=19804s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Geo1I58bZ-g",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "citizen",
+      "faction": "飲食店3（不破カフェ）／半グレ",
+      "character_name": "ストロベリー岡田",
+      "channel": "不破 湊 / Fuwa Minato【にじさんじ】",
+      "title": "【VCR STORY】ここをアンテイク、拠り所のないあーだこーだ【不破湊/にじさんじ】",
+      "start_iso": "2026-12-16T20:02:03+09:00",
+      "duration": "07:02:24",
+      "url": "https://www.youtube.com/watch?v=Geo1I58bZ-g",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "fuwa_d4_01",
+          "time_str": "01:28:38",
+          "seconds": 5318,
+          "heading": "警察署前ご飯配達中に追加募集あみだくじへ飛び入り参入＆不安で服を脱いで裸待機",
+          "summary": "警察署前へご飯配達中、行方不明の友人（スタンミ）を探しつつ警察追加募集の2択あみだくじ（きなこ＆アジャ vs ふわっち＆ゆら）へ飛び入り参加。「俺来たものの不安です！」と服を脱いで裸待機する珍騒動を起こした（結果はきなこ＆アジャ当選）。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_police_interview",
+          "involved": [
+            "不破湊",
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 90,
+          "tags": [
+            "警察面接",
+            "あみだくじ",
+            "裸待機"
+          ],
+          "image": "https://i.ytimg.com/vi/Geo1I58bZ-g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Geo1I58bZ-g&t=5318s"
+        },
+        {
+          "id": "fuwa_d4_02",
+          "time_str": "01:50:02",
+          "seconds": 6602,
+          "heading": "透明服バグのままカフェ接客中に初日ちょま（ルンルン）来店！「裸を見られたのは危ねえと思ったけど耐えた」",
+          "summary": "透明服バグのままカフェで接客していた最中、リグゼに連れられた初日の後輩・ちょま（ルンルン）が来店して大慌て。「ルンルンいらっしゃい！」と即席でご飯・飲み物を用意して送り出し、「ちょっと裸のところをちょまに見られたのは危ねえって思ったけど耐えましたね」と胸をなで下ろした。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_runrun_debut",
+          "involved": [
+            "不破湊",
+            "ルンルン",
+            "リグゼ"
+          ],
+          "heat": 89,
+          "tags": [
+            "透明服バグ",
+            "ちょま来店",
+            "不破カフェ"
+          ],
+          "image": "https://i.ytimg.com/vi/Geo1I58bZ-g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Geo1I58bZ-g&t=6602s"
+        },
+        {
+          "id": "fuwa_d4_03",
+          "time_str": "03:25:51",
+          "seconds": 12351,
+          "heading": "ストロベリー岡田＆マスクメロン井上ら半グレ6人で銀行強盗→中型発生で警察撤退→ギル6対1銃撃戦＆SHAKA乱入カオス",
+          "summary": "変装名「ストロベリー岡田」＆副店長「マスクメロン井上（そあら）」らの半グレ6人で銀行強盗を開始。中型犯罪と重なり警察が一旦撤退するも、ギルが「俺1人で十分だ」と6対1（5対1）を挑み、さらに通りすがりのSHAKAまで巻き込まれ、不破は服を脱いで見届け人を装いながら赤メインの勝利生還を見届けた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "不破湊",
+            "ギルル",
+            "SHAKA",
+            "そあら"
+          ],
+          "heat": 92,
+          "tags": [
+            "ストロベリー岡田",
+            "銀行強盗",
+            "ギル5対1"
+          ],
+          "image": "https://i.ytimg.com/vi/Geo1I58bZ-g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Geo1I58bZ-g&t=12351s"
+        },
+        {
+          "id": "fuwa_d4_04",
+          "time_str": "05:00:33",
+          "seconds": 18033,
+          "heading": "9006サバゲー1人1000万賭け10対10チームデスマッチ企画→ワープバグ＆殴り合いカオスで6対6再起動仕切り直し",
+          "summary": "9006サバゲー場でカンセル側と1人1000万（勝てば倍の2000万）を賭けた10対10チームデスマッチを企画。ところが開始直後に重すぎてワープしないバグ＆ロビー内殴り合いカオスに陥り、「サバゲーあるあるですな」と全員再起動して6対6へ仕切り直した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "不破湊",
+            "カンセル"
+          ],
+          "heat": 85,
+          "tags": [
+            "9006サバゲー",
+            "1000万賭け",
+            "ワープバグ"
+          ],
+          "image": "https://i.ytimg.com/vi/Geo1I58bZ-g/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Geo1I58bZ-g&t=18033s"
+        }
+      ]
+    },
+    {
+      "id": "yt_2RaT86YcsOM",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "citizen",
+      "faction": "飲食店5（パティスリーお寿司）",
+      "character_name": "グッドサイエンティスト",
+      "channel": "Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー",
+      "title": "【VCR STORY】4日目！今日も今日とて交友関係広げますよう【薬師寺メイ/ウラロジゲームカンパニー】",
+      "start_iso": "2026-12-16T20:02:20+09:00",
+      "duration": "07:02:15",
+      "url": "https://www.youtube.com/watch?v=2RaT86YcsOM",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mei_d4_01",
+          "time_str": "01:19:53",
+          "seconds": 4793,
+          "heading": "「パティスリーお寿司！」ワンオペ大声スーパーシャウト営業も客ゼロ「このままでは閉店・破産！」",
+          "summary": "移動販売バン用ロゴの可愛さに喜びつつ、ワンオペ営業で「パティスリーお寿司！」とスーパーシャウトを連呼して通行人を呼び込むも誰も現れず、「1人は寂しいよ、このままだと閉店してしまいます、破産！誰かご飯買いに来て！」と叫び続けた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 81,
+          "tags": [
+            "パティスリーお寿司",
+            "ワンオペ営業",
+            "スーパーシャウト"
+          ],
+          "image": "https://i.ytimg.com/vi/2RaT86YcsOM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2RaT86YcsOM&t=4793s"
+        },
+        {
+          "id": "mei_d4_02",
+          "time_str": "01:55:21",
+          "seconds": 6921,
+          "heading": "ゆらぎゆら＆初日ちょま（ルンルン）来店！名物「男性用便器密集トイレ」紹介＆新作激マズ試飲でグワングワン",
+          "summary": "ゆらぎゆら＆ロマン、続いてリグゼ＆初日のちょま（ルンルン）が来店して大賑わい。名物の『男性用便器が密集しているトイレ』や両方回復メニューを紹介し、新作『激マズ／マウスウォッシュ』を「画面見るなと伝えて」と飲ませてちょま達をグワングワンにさせた。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_patisserie_meetup",
+          "involved": [
+            "薬師寺メイ",
+            "ゆらぎゆら",
+            "ルンルン",
+            "リグゼ"
+          ],
+          "heat": 87,
+          "tags": [
+            "パティスリーお寿司",
+            "ちょま来店",
+            "マウスウォッシュ"
+          ],
+          "image": "https://i.ytimg.com/vi/2RaT86YcsOM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2RaT86YcsOM&t=6921s"
+        },
+        {
+          "id": "mei_d4_03",
+          "time_str": "04:09:11",
+          "seconds": 14951,
+          "heading": "ファーミング中にスーパー店員兼業スカウト話＆「土下座」エモートで動けなくなるハプニング",
+          "summary": "素材ファーミング中にスーパー側の枠増員相談から兼業スカウトの話へ発展し、「ファーミングしに来たら就職の話になる」と大喜び。さらに『土下座』エモートを試して「動けなくなっちゃったよ！」と焦りつつ医療キット用インゴット・布調達を相談した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 78,
+          "tags": [
+            "スーパー兼業",
+            "土下座エモート",
+            "素材ファーム"
+          ],
+          "image": "https://i.ytimg.com/vi/2RaT86YcsOM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2RaT86YcsOM&t=14951s"
+        },
+        {
+          "id": "mei_d4_04",
+          "time_str": "04:45:00",
+          "seconds": 17100,
+          "heading": "パチスロVCR8156店へ現金2000万下ろして挑戦！「ぼったくりじゃないですか？」→初当たり獲得",
+          "summary": "ATMから現金2000万円を下ろしてパチスロVCR8156店へ参戦。操作に戸惑い資金が溶けて「高くないですかここのパチ屋、ぼったくりじゃないですか？」と嘆くも、6番台へ移動したのちに待望の初当たりを引き当てて喜んだ。",
+          "role_id": "citizen",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "薬師寺メイ",
+            "イブラヒム"
+          ],
+          "heat": 81,
+          "tags": [
+            "パチスロVCR",
+            "2000万挑戦",
+            "初当たり"
+          ],
+          "image": "https://i.ytimg.com/vi/2RaT86YcsOM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=2RaT86YcsOM&t=17100s"
+        }
+      ]
+    },
+    {
+      "id": "yt_w9VzZYdWqA0",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "police",
+      "faction": "LSPD（警察）",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】 ヘリ練！ヘリ練！【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-16T20:26:17+09:00",
+      "duration": "06:36:58",
+      "url": "https://www.youtube.com/watch?v=w9VzZYdWqA0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d4_01",
+          "time_str": "01:05:24",
+          "seconds": 3924,
+          "heading": "警察追加募集あみだくじ現場で切実訴え「ギャング5組だからぶっちゃけ警察60人欲しい！」",
+          "summary": "警察追加募集のあみだくじ現場で「ギャング5だからぶっちゃけ警察60人ぐらい欲しいんだけど」「1現場+2じゃ死ねる、+5ないと死ねるよ本当に」と人員不足を切実に訴えつつ、不安のあまり服を脱いだ不破湊の2択あみだくじを見守った。",
+          "role_id": "police",
+          "event_id": "evt_day4_police_interview",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "不破湊"
+          ],
+          "heat": 86,
+          "tags": [
+            "警察面接",
+            "警察60人欲しい",
+            "あみだくじ"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=3924s"
+        },
+        {
+          "id": "hinano_d4_02",
+          "time_str": "01:25:01",
+          "seconds": 5101,
+          "heading": "「裏で覚えてきたよ！」客船サーマル名称講座（ボイラー・ジャグジー・最強部屋）＆ヘリポート離陸で機体破損",
+          "summary": "「私ね、客船の名称覚えてきたよ裏で」と花芽なずな・新人へ左壁・ボイラー・ジャグジー・最強部屋・船首・ピアノ・ヘリポートまで徹底レクチャー。最後はヘリポート上でのピックアップ実演中に「やばい、ああ壊れた！」と機体を破損させるオチがついた。",
+          "role_id": "police",
+          "event_id": "evt_day4_lspd_heli_training",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 86,
+          "tags": [
+            "客船名称講座",
+            "サーマル偵察",
+            "ヘリ破損"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=5101s"
+        },
+        {
+          "id": "hinano_d4_03",
+          "time_str": "02:05:42",
+          "seconds": 7542,
+          "heading": "屋上ブレードキル実戦訓練「A・Dで傾けてブレード！」＆アーマー実装確認",
+          "summary": "中型犯罪へ向けた屋上ヘリブレード実戦訓練で「ちょっと浮いてAとかDで傾けます、それがブレードです」と実演指導。仲間同士で避け練習＆撃墜し合いを繰り返しつつ、新規追加されたアーマー装備の重要性も確認した。",
+          "role_id": "police",
+          "event_id": "evt_day4_lspd_heli_training",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "SHAKA"
+          ],
+          "heat": 85,
+          "tags": [
+            "ブレードキル訓練",
+            "ヘリ練",
+            "アーマー実装"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=7542s"
+        },
+        {
+          "id": "hinano_d4_04",
+          "time_str": "03:08:27",
+          "seconds": 11307,
+          "heading": "Paulownia Crane飛行場襲撃へ上空ヘリサーマル指揮＆逃走ヘリをゴルフ場〜教会アジトまで徹底追跡・7名確保",
+          "summary": "紫ギャング・Paulownia Craneの飛行場襲撃に対し上空ヘリからサーマル索敵・防衛指揮を展開。飛行機上や倉庫の敵を的確にコールし、離陸した逃走ヘリをゴルフ場経由で教会アジトまで追跡して拠点位置を特定、署で6〜7名確保を確認した。",
+          "role_id": "police",
+          "event_id": "evt_day4_paulownia_airport",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 92,
+          "tags": [
+            "飛行場防衛",
+            "サーマル索敵",
+            "教会アジト追跡"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=11307s"
+        },
+        {
+          "id": "hinano_d4_05",
+          "time_str": "03:39:10",
+          "seconds": 13150,
+          "heading": "7251宝石店強盗（フェンリル戦）完全制圧！屋上・裏道から左奥の最後1人まで追い詰めインパウンド指揮",
+          "summary": "フェンリル（赤）の7251宝石店強盗へ出動し、屋上・裏道・店内左奥の敵位置をサーマル＆地上連携で次々と潰して制圧完了。「終わった後は現場の犯罪者の車をインパウンドして」「ヘリは最後にダウン残りないかサーマルチェック」と頼もしく現場を締めた。",
+          "role_id": "police",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "葛葉",
+            "藍沢エマ"
+          ],
+          "heat": 91,
+          "tags": [
+            "宝石店制圧",
+            "LSPD指揮",
+            "インパウンド"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=13150s"
+        },
+        {
+          "id": "hinano_d4_06",
+          "time_str": "05:05:23",
+          "seconds": 18323,
+          "heading": "たかちゃんから「葛葉の冥府一閃でガソリン切れ爆死」報告を受け慰め＆ねまる現金輸送車チェイス同行",
+          "summary": "たかちゃんから「目の前で葛葉を見つけた瞬間にガソリン切れて『冥府一閃』食らって爆発して死んだ」と切ない報告を受け、「かわいそうね、たかちゃんもすごいよ」と優しく慰める。そのまま助手席にたかちゃんを乗せてねまるの現金輸送車チェイスへ出動し、細道クラッシュ後「諦めが大事だから」と潔く切り替えた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "橘ひなの",
+            "たかちゃん",
+            "葛葉",
+            "ねまる"
+          ],
+          "heat": 84,
+          "tags": [
+            "冥府一閃報告",
+            "たかちゃん慰め",
+            "チェイス"
+          ],
+          "image": "https://i.ytimg.com/vi/w9VzZYdWqA0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=w9VzZYdWqA0&t=18323s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Re8fkipozJg",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "police",
+      "faction": "LSPD（警察）",
+      "character_name": "",
+      "channel": "花芽なずな / Nazuna Kaga",
+      "title": "【VCR STORY】中型はじまるかな…？【ぶいすぽ/花芽なずな】",
+      "start_iso": "2026-12-16T20:21:05+09:00",
+      "duration": "06:42:45",
+      "url": "https://www.youtube.com/watch?v=Re8fkipozJg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "nazuna_d4_01",
+          "time_str": "00:00:30",
+          "seconds": 30,
+          "heading": "配信前メアたむとの深い話「なぜ警察をやるのか？一番難しいからうまくいった時一番気持ちいい」",
+          "summary": "開幕の独白で、配信前にメアたむへ語った警察観を明かす。「何回も挫折してボコされて、そこからみんなで連携力高まって大量確保できた時が一番気持ちいい」と熱く語りつつ、ギャング一覧を見て「警察ピンチです、でもストグラでもっとひどいの経験してるので大丈夫」と覚悟を決めた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "花芽なずな",
+            "小森めと"
+          ],
+          "heat": 85,
+          "tags": [
+            "警察論",
+            "LSPD",
+            "開幕独白"
+          ],
+          "image": "https://i.ytimg.com/vi/Re8fkipozJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Re8fkipozJg&t=30s"
+        },
+        {
+          "id": "nazuna_d4_02",
+          "time_str": "01:13:14",
+          "seconds": 4394,
+          "heading": "裸待機・不破湊の警察あみだくじ落選に「ふわっち入ったらどうしようかと」安堵＆中型前F1シグナル共有",
+          "summary": "警察追加募集の2択あみだくじで服を脱いで裸待機していた不破湊が落選し、きなこ＆アジャ採用が決まると「ふわっち入ったらどうしようかと思った」と本音で安堵。直後に本署筋トレ室へ全警官を招集し「中型でいっぱい死ぬからF1シグナルを活用して」と徹底共有した。",
+          "role_id": "police",
+          "event_id": "evt_day4_police_interview",
+          "involved": [
+            "花芽なずな",
+            "不破湊",
+            "橘ひなの"
+          ],
+          "heat": 88,
+          "tags": [
+            "警察面接",
+            "あみだくじ結果",
+            "F1シグナル共有"
+          ],
+          "image": "https://i.ytimg.com/vi/Re8fkipozJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Re8fkipozJg&t=4394s"
+        },
+        {
+          "id": "nazuna_d4_03",
+          "time_str": "02:19:57",
+          "seconds": 8397,
+          "heading": "橘ひなの・SHAKA・うるからと世紀末ブレードキル訓練＆蘇生倍額200万値上げで「1000万飛んでる！」悲鳴",
+          "summary": "橘ひなの・SHAKAらと繰り広げたヘリブレードキル実戦訓練が「世紀末すぎる！」と大爆笑の乱戦に発展。ところが今日から現場蘇生が倍額値上げされていたせいで出費がかさみ、「お金が消えてく、やばい1000万ぐらい飛んでる！」と悲鳴を上げた。",
+          "role_id": "police",
+          "event_id": "evt_day4_lspd_heli_training",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "SHAKA",
+            "ウルカ"
+          ],
+          "heat": 89,
+          "tags": [
+            "世紀末ブレード訓練",
+            "1000万飛ぶ",
+            "蘇生値上げ"
+          ],
+          "image": "https://i.ytimg.com/vi/Re8fkipozJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Re8fkipozJg&t=8397s"
+        },
+        {
+          "id": "nazuna_d4_04",
+          "time_str": "03:12:06",
+          "seconds": 11526,
+          "heading": "Paulownia Crane飛行場襲撃へヘリ初心者2人サーマル索敵＆初確保7人・切符切り協議",
+          "summary": "「ヘリ2人初心者だからご迷惑かけます」と謙遜しつつ橘ひなのと共に飛行場襲撃の上空サーマル索敵＆教会アジト追跡を遂行。本署へ戻って7人確保に「すごいめっちゃ捕まえてる！」と喜び、初めての切符切りでプレイヤー殺人罪の扱いを協議した。",
+          "role_id": "police",
+          "event_id": "evt_day4_paulownia_airport",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 88,
+          "tags": [
+            "飛行場防衛",
+            "7人確保",
+            "初切符切り"
+          ],
+          "image": "https://i.ytimg.com/vi/Re8fkipozJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Re8fkipozJg&t=11526s"
+        },
+        {
+          "id": "nazuna_d4_05",
+          "time_str": "05:06:02",
+          "seconds": 18362,
+          "heading": "フェンリル宝石店強盗・SHAKA＆メイニー同時降下ブレード圧かけ作戦で藍沢エマ確保＆牢屋労い",
+          "summary": "フェンリル（赤）の7251宝石店強盗で、SHAKAのヘリ圧かけと連動してメイニーを屋上へ降ろす連携作戦を指揮。激しい抵抗の末にメイン屋上を守っていた藍沢エマを確保し、本署牢屋で「一番大事なポジやんけ、そんな大事なポジ守ってえらいぞ」と労った。",
+          "role_id": "police",
+          "event_id": "evt_day4_atto_jewelry",
+          "involved": [
+            "花芽なずな",
+            "SHAKA",
+            "藍沢エマ",
+            "橘ひなの"
+          ],
+          "heat": 92,
+          "tags": [
+            "宝石店制圧",
+            "同時降下作戦",
+            "藍沢エマ確保"
+          ],
+          "image": "https://i.ytimg.com/vi/Re8fkipozJg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Re8fkipozJg&t=18362s"
+        }
+      ]
+    },
+    {
+      "id": "yt_7XsmlGuCetU",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "ems",
+      "faction": "救急隊",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】今日から中型ですか？？？？！【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-16T20:01:33+09:00",
+      "duration": "07:01:12",
+      "url": "https://www.youtube.com/watch?v=7XsmlGuCetU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d4_01",
+          "time_str": "01:05:15",
+          "seconds": 3915,
+          "heading": "現場蘇生100万円・治療20万・院内40万へ倍額値上げを告知＆置き去りダウン者と蘇生交渉",
+          "summary": "本日からの医療費改定（現場蘇生100万・治療20万・院内40万）を一ノ瀬うるはらへ告知。続けて仲間に置き去りにされたダウン現場で「今日現場蘇生100万円なんでまずは100万円から」と交渉しながらテキパキ蘇生対応を行った。",
+          "role_id": "ems",
+          "event_id": "",
+          "involved": [
+            "神成きゅぴ",
+            "一ノ瀬うるは"
+          ],
+          "heat": 83,
+          "tags": [
+            "蘇生100万円",
+            "倍額値上げ",
+            "救急隊"
+          ],
+          "image": "https://i.ytimg.com/vi/7XsmlGuCetU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7XsmlGuCetU&t=3915s"
+        },
+        {
+          "id": "qpi_d4_02",
+          "time_str": "01:50:01",
+          "seconds": 6601,
+          "heading": "パチスロVCRコインプッシャー無心回し＆イブラヒム店長へ直談判「本当に竜宮なの？報われますか？」",
+          "summary": "「虚無顔で無心にメダル落としてる、スーパー銭湯のじいちゃんばあちゃんみたい」とコインプッシャーを回し続け、来店したイブラヒム店長へ「本当に竜宮なの？この台って報われますか？」と直談判。隣でジャックポット2回のウーミングを横目にプラス100万止まりを嘆いた。",
+          "role_id": "ems",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム",
+            "兎咲ミミ"
+          ],
+          "heat": 85,
+          "tags": [
+            "コインプッシャー",
+            "店長直談判",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/7XsmlGuCetU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7XsmlGuCetU&t=6601s"
+        },
+        {
+          "id": "qpi_d4_03",
+          "time_str": "03:24:42",
+          "seconds": 12282,
+          "heading": "熱血台517回転ハマりに「クソ台」嘆き→イブラヒム店長「愛が伝わってない」＆飛行場中型発生で緊急休憩",
+          "summary": "熱血台で517回転ハマり・隣台714回転ハマりの地獄を前に「つまりクソ台というわけだな！」と嘆き、イブラヒム店長から「もっと台に語りかけてあげて、愛が伝わってない」とツッコまれる。直後に飛行場で中型犯罪が発生する報を受け、急遽休憩して出動体制へ戻った。",
+          "role_id": "ems",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム"
+          ],
+          "heat": 84,
+          "tags": [
+            "517回転ハマり",
+            "愛が伝わってない",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/7XsmlGuCetU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7XsmlGuCetU&t=12282s"
+        },
+        {
+          "id": "qpi_d4_04",
+          "time_str": "05:09:20",
+          "seconds": 18560,
+          "heading": "「私のVCRスロットで終わってしまう」負け嘆き直後、URカード『伝説のギャルミルク』初排出＆平岩さんへ売却相談",
+          "summary": "パチスロマイナス収支に「私のVCRスロットで終わってしまう」と頭を抱えていたところへカードショップ店員が駆け込み、「よいちが1パックで神成きゅぴのUR『伝説のギャルミルク』を引いた（昨日ひなのURが1億で売れた）、警察の平岩さんへ売っていいか」と相談。「売っていいよ、煽ってみ！」と快諾し、イブラヒム店長へ「私ウルトラレアだったらしい！」と大喜びで報告した。",
+          "role_id": "ems",
+          "event_id": "evt_day4_pachislo_tengen",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム",
+            "橘ひなの"
+          ],
+          "heat": 90,
+          "tags": [
+            "伝説のギャルミルク",
+            "URカード",
+            "パチスロVCR"
+          ],
+          "image": "https://i.ytimg.com/vi/7XsmlGuCetU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=7XsmlGuCetU&t=18560s"
+        }
+      ]
+    },
+    {
+      "id": "yt_nYRVkBR0dmc",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "mechanic",
+      "faction": "やすらぎメカニック（先輩）",
+      "character_name": "",
+      "channel": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 04】忙しくなるかも？メカニック頑張るぞ！【ゆらぎゆら/ミリプロ】",
+      "start_iso": "2026-12-16T21:13:19+09:00",
+      "duration": "06:21:33",
+      "url": "https://www.youtube.com/watch?v=nYRVkBR0dmc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yura_d4_01",
+          "time_str": "00:30:31",
+          "seconds": 1831,
+          "heading": "メカニック勤務中に「ナルト走り（忍者ダッシュ2）」を即習得！「拙者忍者メカニックでござる」",
+          "summary": "車両整備中に来店客の爆速「ナルト走り（忍者ダッシュ2）」に目を奪われて即習得。「拙者忍者メカニックでござる！ニンニン！」と伊賀・甲賀ネタまで盛り込みながらノリノリで作業した。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら"
+          ],
+          "heat": 81,
+          "tags": [
+            "忍者ダッシュ",
+            "メカニック",
+            "拙者でござる"
+          ],
+          "image": "https://i.ytimg.com/vi/nYRVkBR0dmc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nYRVkBR0dmc&t=1831s"
+        },
+        {
+          "id": "yura_d4_02",
+          "time_str": "00:50:10",
+          "seconds": 3010,
+          "heading": "パティスリーお寿司（8231）初来店！薬師寺メイ＆ちょま連絡先交換〜クロムちゃん初タクシー送迎",
+          "summary": "ロマンと訪れたパティスリーお寿司（8231）で薬師寺メイや初日のちょま（ルンルン）・リグゼと顔合わせ＆連絡先交換。マウスウォッシュ試飲の洗礼を見届けたあと、タクシー初仕事で駆けつけたクロムちゃんに乗ってメカニックへ帰還した。",
+          "role_id": "mechanic",
+          "event_id": "evt_day4_patisserie_meetup",
+          "involved": [
+            "ゆらぎゆら",
+            "薬師寺メイ",
+            "ルンルン",
+            "リグゼ"
+          ],
+          "heat": 85,
+          "tags": [
+            "パティスリーお寿司",
+            "ちょま",
+            "タクシー送迎"
+          ],
+          "image": "https://i.ytimg.com/vi/nYRVkBR0dmc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nYRVkBR0dmc&t=3010s"
+        },
+        {
+          "id": "yura_d4_03",
+          "time_str": "01:50:36",
+          "seconds": 6636,
+          "heading": "やすらぎメカニック新人面接に面接官参加！アベレージ＆鼻かづば就職決定でついに先輩へ",
+          "summary": "やすらぎメカニックの新人面接に面接官として参加し、アベレージ（「奉仕奉公すべてを注ぎます」）へ「どんな貢献ができますか？」、清水渡（「ガチャ脳汁大好き」）へ「ガチャは好きですか？」と鋭く質問。直後にアベレージ＆鼻かづばの就職が決まり、ついに『先輩』の座を手にした。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら",
+            "アベレージ",
+            "夕刻ロベル"
+          ],
+          "heat": 86,
+          "tags": [
+            "メカニック面接",
+            "先輩昇格",
+            "アベレージ"
+          ],
+          "image": "https://i.ytimg.com/vi/nYRVkBR0dmc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nYRVkBR0dmc&t=6636s"
+        },
+        {
+          "id": "yura_d4_04",
+          "time_str": "02:55:12",
+          "seconds": 10512,
+          "heading": "上級忍者ハセシン来店＆Capella青ギャング車「メタリックライトブルー＋カメレオン吹雪6」カスタム初習得",
+          "summary": "メカニックの流行りに染まって忍者走りするハセシンの来店に爆笑した直後、Capellaの青ギャング車カスタムを担当。先輩の川倉から「メタリックのライトブルー＋パールにカメレオン吹雪6」のレシピを教わりながら見事に仕上げた。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら",
+            "ハセシン"
+          ],
+          "heat": 82,
+          "tags": [
+            "ハセシン来店",
+            "カメレオン吹雪6",
+            "Capellaカラー"
+          ],
+          "image": "https://i.ytimg.com/vi/nYRVkBR0dmc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nYRVkBR0dmc&t=10512s"
+        },
+        {
+          "id": "yura_d4_05",
+          "time_str": "05:20:13",
+          "seconds": 19213,
+          "heading": "「ナイス仕事ゆらピ！」ロベル店長の呼び方談義で「ロベ君」に決定＆直後にスーパーへ出張修理",
+          "summary": "同期ズレ対処とスタッシュ仕様を学んで修理を完了し、ロベル店長から「ナイス仕事ゆらピ！」と褒められた流れで「何て呼んでいいですか？」と質問。「ロベ君も嬉しいかな」の返答に「じゃ、ロベ君って呼ぼう！」と笑顔で決め、直後にスーパーへの出張修理へ飛び出した。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら",
+            "夕刻ロベル"
+          ],
+          "heat": 83,
+          "tags": [
+            "ナイス仕事ゆらピ",
+            "ロベ君呼び",
+            "出張修理"
+          ],
+          "image": "https://i.ytimg.com/vi/nYRVkBR0dmc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nYRVkBR0dmc&t=19213s"
+        }
+      ]
+    },
+    {
+      "id": "yt_f2BOEPOw1KQ",
+      "platform": "youtube",
+      "day": 4,
+      "role_id": "citizen",
+      "faction": "人力車（エサホ車）",
+      "character_name": "",
+      "channel": "ハセシン / HASESHIN",
+      "title": "【VCR STORY】おまたせ！最速でお送りしますよ！呼ばれたらすぐに駆け付けるゾ編!!!!【ハセシン】3日目",
+      "start_iso": "2026-12-16T20:32:35+09:00",
+      "duration": "06:38:50",
+      "url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "haseshin_d4_01",
+          "time_str": "00:03:12",
+          "seconds": 192,
+          "heading": "1日休養明けログインで人力車「エサホ車」レベル4（時速250km・段差飛び抑制）アプデ発表！",
+          "summary": "1日休養明けの冒頭でBGMを切り、愛機の人力車『エサホ車』に運営アプデでレベル4（公称時速250km＆車体浮き抑制）が実装されたことをしんみり（かつ熱く）発表。さっそく試運転へ飛び出した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "ハセシン"
+          ],
+          "heat": 82,
+          "tags": [
+            "エサホ車",
+            "時速250km",
+            "レベル4アプデ"
+          ],
+          "image": "https://i.ytimg.com/vi/f2BOEPOw1KQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ&t=192s"
+        },
+        {
+          "id": "haseshin_d4_02",
+          "time_str": "01:39:51",
+          "seconds": 5991,
+          "heading": "ボイスニトロ「突撃！」250km爆走実演＆累計80人送迎・指名手配犯も運営公認送迎トーク",
+          "summary": "笹木咲＆椎名唯華を乗せて「大声で喋れば喋るほど加速するボイスニトロ」の本領・時速250km高速爆走を実演。「累計80人乗せて稼ぎ7000〜8000万」「指名手配犯の250km送迎も運営確認済み」と軽快なガイドトークで乗客を沸かせた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "ハセシン",
+            "笹木咲",
+            "椎名唯華"
+          ],
+          "heat": 86,
+          "tags": [
+            "ボイスニトロ",
+            "250km爆走",
+            "累計80人送迎"
+          ],
+          "image": "https://i.ytimg.com/vi/f2BOEPOw1KQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ&t=5991s"
+        },
+        {
+          "id": "haseshin_d4_03",
+          "time_str": "03:29:59",
+          "seconds": 12599,
+          "heading": "250km爆走中に乗客・宇佐美を車体から初射出ダウン！「俺鳥になったのかと思った」→救急治療費を男気奢り",
+          "summary": "「右膝が治ったから250km出る！」と宇佐美を乗せて爆走していた最中、乗客が誤操作で車体から飛び出し初射出ダウン！「初めてだよ乗せてる状態で人射出したの！」「鳥になったのかと思った」と爆笑しつつ、駆けつけた救急隊の治療費を「今日は奢ったろ！」と男気で全額負担した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "ハセシン",
+            "宇佐美"
+          ],
+          "heat": 88,
+          "tags": [
+            "乗客初射出",
+            "鳥になった",
+            "男気奢り"
+          ],
+          "image": "https://i.ytimg.com/vi/f2BOEPOw1KQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ&t=12599s"
+        },
+        {
+          "id": "haseshin_d4_04",
+          "time_str": "04:53:46",
+          "seconds": 17626,
+          "heading": "運営公認50kmモード人力車で人生初のコンビニ強盗→ステージ1突破も警官5人に囲まれ即逮捕＆初プリズン",
+          "summary": "犯罪使用が許可されている50kmモードの人力車で「初めてやってみたいな」と北のコンビニ強盗へ単騎挑戦。レジ発砲から神経衰弱ギミックのステージ1を突破するも警察5人に包囲されて即逮捕され、本署で「鬼電の彼女」コントを挟みながら初プリズンを満喫した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "ハセシン",
+            "ウルカ"
+          ],
+          "heat": 91,
+          "tags": [
+            "初コンビニ強盗",
+            "50kmモード",
+            "初プリズン"
+          ],
+          "image": "https://i.ytimg.com/vi/f2BOEPOw1KQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ&t=17626s"
         }
       ]
     }
