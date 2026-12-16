@@ -406,6 +406,47 @@
       "faction": "人力車（エッサホイ車）",
       "character_name": "",
       "is_oshi": false
+    },
+    {
+      "name": "葛葉",
+      "aliases": [
+        "葛葉",
+        "Kuzuha",
+        "吉田クザ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Kuzuha/streams",
+      "role_id": "gang",
+      "faction": "あっとギャング",
+      "character_name": "吉田ザエンペラークザ",
+      "is_oshi": false
+    },
+    {
+      "name": "花芽なずな",
+      "aliases": [
+        "花芽なずな",
+        "なずな",
+        "なずぴ"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@nazunakaga/streams",
+      "role_id": "police",
+      "faction": "LSPD（警察）",
+      "character_name": "",
+      "is_oshi": false
+    },
+    {
+      "name": "ゆらぎゆら",
+      "aliases": [
+        "ゆらぎゆら",
+        "ゆら"
+      ],
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@_YuraYuragi/streams",
+      "role_id": "mechanic",
+      "faction": "やすらぎメカニック",
+      "character_name": "",
+      "is_oshi": false
     }
   ]
 }

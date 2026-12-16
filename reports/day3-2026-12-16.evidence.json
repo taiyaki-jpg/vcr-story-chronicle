@@ -1,0 +1,2317 @@
+{
+  "day": 3,
+  "window_jst": [
+    "2026-12-15T06:00:00+09:00",
+    "2026-12-16T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        160,
+        320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "開幕ソロ独白(227..287s)で227s「俺なんでこんなとこにいんだ」、244s「なんで俺毎回死ぬの?これ」、259s「前回もこれ死んで…アイテムルーム行って蘇生するわ」と本人発話を一貫確認",
+      "note": "本人自動字幕でログイン直後の即死バグ再発とアイテムルーム蘇生を確認"
+    },
+    {
+      "topic_id": "kamito_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3760,
+        3910
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "3793s相手の「タイムトラベラーマジ」呼びかけに対し3807s「職業は気持ち的に侍やってます」、3866s「外れたら侍でもやれるわ。結構枠開いてるね」、3879s「うちの時代では違法じゃなかったから」とKamito本人の応答を確認",
+      "note": "本人自動字幕でギャング候補との侍RP・抽選倍率トークを確認"
+    },
+    {
+      "topic_id": "kamito_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4750,
+        4980
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "4796s「新しい馬を探しに行こう」でKamito本人を特定し、4833..4895sで修理代5000万を支払ったのは担当警官側であることを前後応答(4901s「1番のギャングだろ、あれ」4925s「警察って儲かるんすね」4935s「米俵払いとかできたりしないですか?」)で確認",
+      "note": "本人自動字幕で逮捕・警官の5000万支払い目撃・米俵払い交渉を確認（支払主体は警官と明確に分離）"
+    },
+    {
+      "topic_id": "kamito_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5720,
+        6015
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "ディーラー単独試乗・検討独白(5748..6004s)で5830s「赤にしてマリオになろうかな」、5850s「この車両は犯罪には使用できません」、5986s「面白いし2000万だし買ってもいっか」と本人発話・購入結果を確認",
+      "note": "本人自動字幕で2000万円ゴーカート購入と犯罪不可表記を確認"
+    },
+    {
+      "topic_id": "kamito_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7290,
+        7460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "7331s「おお、RPR決まった1枠」、7388s「大量の無職今」と実況後、7411..7427sでかんせるの「許可いただいたんで今日からおカフェイクサバっていうのやります」に対し「素晴らしい、私も後で伺いますよ」と応答往復を確認",
+      "note": "本人自動字幕であみだくじ見届けとかんせるとの開店報告会話を確認"
+    },
+    {
+      "topic_id": "kamito_d3_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8090,
+        8295
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "8099s「クラクションをちょっと弄って欲しくて」、8196s「純正日本人です」、8233s「5台くらいで走ってたんですけど自分だけ気づいたらはぐれちゃって」、8273s「口で出します」とメカニック店員との応答往復を確認",
+      "note": "本人自動字幕でゴーカートのクラクション相談・はぐれRP・変更不可の結末を確認"
+    },
+    {
+      "topic_id": "kamito_d3_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8800,
+        9020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "8878s相手の「初めましてアヴァンギャルド」に対し8881s「初めましてKamitoと申します」、8971s「Kamitoギャングやるんだ?」への応答8983s「ギャングなれなかった人たち集めて自警団みたいな…」と神成きゅぴ視点(7822s)突合で本人発言を確認",
+      "note": "本人自動字幕および神成きゅぴ視点との突合で病院遭遇とゴーカート自警団トークを確認"
+    },
+    {
+      "topic_id": "kamito_d3_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9895,
+        10065
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "9912s「Kamitoさん今後どうするか決まってる?」→9920s「ノラリクラリと特に決まってないっすね」→10028s「今日からミミたやのことはピーチ姫と呼びます」→10052s「僕で大丈夫ですか?」を兎咲ミミ(9994s)・英リサ(6679s)視点と3点突合確認",
+      "note": "本人・兎咲ミミ・英リサの3視点字幕でSnow Rabbit電撃加入を確認"
+    },
+    {
+      "topic_id": "kamito_d3_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10540,
+        10675
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "10610s「昨日12番だ、また…2番! 早いんじゃないこれ俺2番」と独白し、10650sイブラヒム「2番の方」に対し10652s「はい、2番です」と応答して着席する流れを確認",
+      "note": "本人自動字幕でパチスロ3日目抽選2番当選と点呼応答を確認"
+    },
+    {
+      "topic_id": "kamito_d3_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11660,
+        11820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "11697s「ホッパーエラーなったらビッグ消えた気がすんだけど俺」、11763s「やめるわ」、11785s「ビッグ引いて400しかクレジット増えなかったんですけど…録画渡そうか?」、11803s「3ビッグでマイナス」と本人連呼・離席を確認",
+      "note": "本人自動字幕で新台チーターの払い出し不具合遭遇を確認"
+    },
+    {
+      "topic_id": "kamito_d3_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13210,
+        13420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "13231sゴーカート「犯罪は使用できません」発言からKamito位置を確定し、13377s「俺じゃプール行ってきてもいいですか?」、13395s「前回僕プールやってた時3分で1000万稼いでたっす俺」、13415s「じゃプール行ってきます」と公認獲得・出動を確認",
+      "note": "本人自動字幕でSnow Rabbit公認プール清掃員としての出動許可を確認"
+    },
+    {
+      "topic_id": "kamito_d3_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15880,
+        16025
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "単独プール清掃中の独白(15916..16002s)で15957s「回収範囲強化レベル3になったから…一気に3列の汚れを取ることができる」、16002s「俺のプールに第1の革命が起きた」と本人発話を一貫確認",
+      "note": "本人自動字幕で回収範囲Lv3解放と3列同時回収達成を確認"
+    },
+    {
+      "topic_id": "kamito_d3_13",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18735,
+        18965
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "18809s相手の「ギャングやらない?」に対し18811s「ギャングです、すでにギャングです俺」、18824s「プール清掃してるからギャングじゃないと思っただろう」、18869s所属13名読み上げ、18951s相手の「連絡先持ってないからここで待ってた」まで往復を確認（相手名は字幕崩れのため断定せず）",
+      "note": "本人自動字幕でプール現場張り込みスカウトとSnow Rabbit所属報告を確認"
+    },
+    {
+      "topic_id": "kamito_d3_14",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19600,
+        19820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "19625..19664sの単独解説「プール清掃は最後の車両解放を解放した後でも線が次に伸びている」に続き、19699..19808sで仲間へ「F1押して市民コンテンツ・スキル」「隠しスキルがあるかアプデ予定」と力説する一貫発話を確認",
+      "note": "本人自動字幕でプール清掃スキルツリー最奥の線発見と仲間へのプレゼンを確認"
+    },
+    {
+      "topic_id": "kamito_d3_15",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20945,
+        21150
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "20965s「Kamitoです」、20971s「シヴァちゃんねるさん今回そんなプール清掃やる時間ないっすよね」、21048s「プール清掃の1番最後のスキル…そっから線伸びてません?」、21133s「僕も実は今回ギャングなんすよ」と通話往復を確認",
+      "note": "本人自動字幕でシヴァちゃんねるへのプール隠しスキル疑惑電話を確認"
+    },
+    {
+      "topic_id": "kamito_d3_16",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24010,
+        24140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "24078s「ていうか一ノ瀬うるはいて草。こいつギャンブルしてんのかよ。喋んねえと思ったらこいつギャンブルしてただろ」、24111s「マジで無線で一言も喋んねえなとは思ってたんだよな」と一ノ瀬視点(23111s)との突合で確認",
+      "note": "本人自動字幕および一ノ瀬うるは視点との突合でパチスロ現行犯発見を確認"
+    },
+    {
+      "topic_id": "kamito_d3_17",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25025,
+        25305
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "25045s「ピンク死んだ…お腹空いたみたい」、25104s「やっぱ早く着替えたいからさ」、25254s「俺の顔も白と黒なんすよ」、25275s「隣で着替えてるの見てたら」を兎咲ミミ(25022s)・神成きゅぴ(24117s)の3視点突合で確認",
+      "note": "3視点字幕突合で8127服屋空腹ダウン・変態通報・きゅぴ蘇生とハイエナ報告を確認"
+    },
+    {
+      "topic_id": "kamito_d3_18",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28600,
+        29065
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "28696s相手(ありけん)の「うち1人汚職したっぽい…スタンミジャパン」に対し28715s「スタンミジャパンはやってるだろうな」、28923s「プール清掃してんじゃない?」→29026s「前回3分で1200万くらい儲けてたよ俺」、29046s「じゃあり君頑張りなちゃんと」で通話相手ありけん・本人発話を完全分離確認",
+      "note": "本人自動字幕でありけんとの警察裏事情通話ときゅぴ乱入を確認"
+    },
+    {
+      "topic_id": "kamito_d3_19",
+      "verification": "own_captions",
+      "checked_seconds": [
+        29110,
+        30010
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "29119s「笹木です（自動字幕では作/佐々木表記）、今会いたいんですけど8054」→29262s「女の子に呼び出されたんで行ってきます」→29319s「ウルトラレアで今世界に1枚しかない」→29948s「ガチャ破片6000万円分と現金4000万でどうですか?」→29982s「1億の取引やべえな」と交渉から成立まで一貫確認",
+      "note": "本人自動字幕で笹木咲の呼び出しとURカード＋エマ2枚の1億円購入成立を確認"
+    },
+    {
+      "topic_id": "kamito_d3_20",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31750,
+        32570
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=daRvJkoyVdw"
+      ],
+      "speaker_check": "32116s「Kamitoです…足元よく見てください、私足袋を履いてるので」「銃弾も弾けます」と本人プレゼンを兎咲ミミ(32091s)視点と突合し、終盤32483s「再起動したら絶対死ぬんすよ」→32515s救急隊「これは無理無理無理」→32553s「時間確認した瞬間に医者が口揃えて無理」の独白まで確認",
+      "note": "本人・兎咲ミミ・叶視点突合でファッションショー甲冑乱入と終了直前ダウンの救急隊拒否オチを確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_01",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        60,
+        240
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "配信冒頭の単独独白ASR(118..239s)で118s「さあやりますか」、130s「ギャングどうなりましたか?」、144..166s「もし俺がギャングに落ちてたんだとしたら警察になってネタバレコメ全部集めて…ストーリーぶっ壊しまーす」と完全本人発話を確認",
+      "note": "本人Twitch音声ASRで開口一番のギャング結果確認とネタバレ牽制宣言を確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_02",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        1200,
+        1380
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "1223s「ツルギさん」呼びかけから1252s「俺マジにじさんじと絶交するわ」、1305s「ローレンさん来たよ」、1371s「大地さんが取らないでって言ってる中車を奪ってきた」をローレン字幕(15150..15183s)と-13805s一致で本人発話を確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合で合流と車両強奪謝罪トークを確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_03",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        3420,
+        3600
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "3482s「話の分かる警察か、会話はいらない」、3528..3548s「俺最後までついていく、地の果てまで行く、俺は別に誰だって殺す、のりあき来ても殺す」、3569s「8209って言ったよな」をローレン字幕(17254..17397s)と-13805s突合で確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合で不破カフェ出撃前の暴走宣言を確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_04",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        17360,
+        17620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "直前の本人ASR(3569..3597s「8209」「殺害する準備してる」)から連続し、ローレン字幕17434..17615s(tw=3629..3810s)で花芽なずな17519s「それツルギがね」、17522s「ツルギもロレも」と本人同席・発話を3視点(ローレン・不破・なずな)で確認",
+      "note": "検証済み-13805sオフセットおよびローレン・不破・なずな3視点字幕で不破カフェ襲撃突入を確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_05",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        17680,
+        18020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "ローレン字幕17690..17990s(tw=3885..4185s)および不破15423..15633s・なずな16976..17183sで17979s「ロレとツルギ」、17984s「俺とツルギ、スタンミに何て言われた」と3視点突合でツルギ本人の立てこもり・斉唱参加を確認",
+      "note": "検証済み-13805sオフセットおよび3視点字幕突合で立てこもりと「せーのスタンミ」斉唱を確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_06",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        4710,
+        4960
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR4844s「俺やってないよな神様」、4938..4946s周囲の「ツルギ言うことあるんじゃない?言えよ早くツルギ」に応じ4950..4955s「俺が社会をぶっ殺そうとしたし、俺がこいつらに指示して殺そうって言った」と自白する瞬間をローレン(18757s)・不破(16484s)視点と3点突合確認",
+      "note": "本人Twitch音声ASRおよびローレン・不破字幕突合で1億円男気チンチロ敗北と主犯格引き受けを確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_07",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        6720,
+        6960
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR6893..6912s「ボドについて行きたい感があんだよな…ボドボスでやりたい気持ちがクソ強い」、6942..6958s「あ、電話で赤ちゃんが起きたらしい→それはごめんボド、お嫁さんにもごめんそれは」と2人の掛け合いをローレン視点(20526..20940s)と突合確認",
+      "note": "本人Twitch音声ASRでボドカへの想いと赤ちゃん起床の平謝りを確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_08",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        20820,
+        21100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "直前の本人ASR(6942s赤ちゃん謝罪)から約2分後のローレン字幕20940s(tw=7135s)でボドカが「おいツルギ鬼電かけてくんじゃねえよ」、20944s「出てよすぐ出てよ」、21048..21086s再会報告とツルギ名指しの掛け合いを確認",
+      "note": "検証済み-13805sオフセットでボドカ再会と鬼電ツッコミを確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_09",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        8180,
+        8400
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR8215s「柊ツルギです、お願いします」、8259s「この3人で何かして暴れたいです、ボスについていきたいです」、8318s「兄貴と姉貴でいいと思います」、8356..8372s年末年始の訳あり事情説明をローレン字幕(22021..22178s)と-13806s一致で確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合でPaulownia Crane面接を確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_10",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        9770,
+        9970
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR9828..9861s「シヴァごめんね…居場所なくなったのは俺のせいじゃねえっす」、9934sローレン「ボド俺とツルギがボドについていきますってスタンスだから」→9953sボドカ「俺今お前に対して泣きそうやわほんま」をローレン字幕(23580..23764s)と-13806s一致で確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合でシヴァ乱入と屋上本音会議を確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_11",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        24050,
+        24490
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "ローレン字幕24072s「ツルギは多分ギャングやりたいのよ」→24095s「俺ギャングやりたいけどこの3人だったら飲食も全然やりたい」、24375sボドカ「2人はどうしたいん?」→24380s(tw=10574s)「俺はマジでこの3人だったら何でもオッケー」、24469s警察残り1枠確認まで前後連続確認",
+      "note": "検証済み-13806sオフセットで北署案の議論と3人最優先発言・警察1枠判明を確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_12",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        11530,
+        11680
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR11540s「改めてお願いします」、11552s「全力でやらしてもらいます」、11612s「無線が072ですね」→11619s「072めっちゃいい響き普通に」、11633s「もうね即決でしたよ」、11658s「他のギャングは一切なかった」をローレン字幕(25346..25464s)と-13807s一致で確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合でPaulownia Crane正式加入と無線072を確認"
+    },
+    {
+      "topic_id": "tsurugi_d3_13",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        26600,
+        27050
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "ローレン字幕26611s「喉壊れたりせんのツルギとかって」→26614s「今壊れてるっす」、26738s「ツルギのこのネックレスええな」、26755..27037s(tw=12949..13231s)ボドカのネズミマスク推しとスタンミ・不破湊推薦を前後会話で本人帰属確認",
+      "note": "検証済み-13806sオフセットで紫衣装ネズミ小僧押しと残り1枠議論を確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_14",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        27360,
+        27660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "ローレン字幕27424s「喜んでたツルギ」で同席確認、27590s関優太「後ろ向いたら100mぐらい後ろいるよね」→27596s「ローバのQ後ろ投げてますよ」、27631s「俺とローレンさんが後々キャリーしなきゃいけない」と3名＋関優太の掛け合いを確認",
+      "note": "検証済み-13806sオフセットで関優太遭遇とボドカのローバQ後ろ投げイジりを確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_15",
+      "verification": "verified_offset",
+      "checked_seconds": [
+        30150,
+        30500
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78",
+        "https://www.twitch.tv/videos/2959421066"
+      ],
+      "speaker_check": "ローレン字幕30260s(tw=16454s)「ローレンとボドカに鍵渡さなくていい、あいつら裏切ってくる、山放り出されてます俺」→30279s「早口すぎて何言ってるかわかんなかった」、30356s「ツルギ死んだ、転落した」、30413s「ツルギ君がボドカさんとローレンさんに殺されたって」→30419s「飲みすぎてます」と一連のオチを確認",
+      "note": "検証済み-13806sオフセットで鍵裏切り訴え・崖転落死・酔っ払い扱いの流れを確認",
+      "offset_anchors": [
+        {
+          "tw_seconds": 1345,
+          "yt_seconds": 15150,
+          "diff": -13805,
+          "cue": "「俺も逃げたわ」"
+        },
+        {
+          "tw_seconds": 1371,
+          "yt_seconds": 15176,
+          "diff": -13805,
+          "cue": "「大地さんが取らないでって言ってる中車を奪ってきた」"
+        },
+        {
+          "tw_seconds": 3450,
+          "yt_seconds": 17254,
+          "diff": -13804,
+          "cue": "「マジで通じる」"
+        },
+        {
+          "tw_seconds": 4763,
+          "yt_seconds": 18568,
+          "diff": -13805,
+          "cue": "「4人分の計1億円を誰が被るか問題でしょこれ」"
+        },
+        {
+          "tw_seconds": 4952,
+          "yt_seconds": 18757,
+          "diff": -13805,
+          "cue": "「俺がこいつらに指示して殺そうって言った」"
+        },
+        {
+          "tw_seconds": 6762,
+          "yt_seconds": 20567,
+          "diff": -13805,
+          "cue": "「あんまないみたいにはなっちゃってんだもんな今」"
+        },
+        {
+          "tw_seconds": 8215,
+          "yt_seconds": 22021,
+          "diff": -13806,
+          "cue": "「柊ツルギです、お願いします」"
+        },
+        {
+          "tw_seconds": 9953,
+          "yt_seconds": 23759,
+          "diff": -13806,
+          "cue": "ボドカ「俺今お前に対して泣きそうやわほんま」"
+        },
+        {
+          "tw_seconds": 11619,
+          "yt_seconds": 25426,
+          "diff": -13807,
+          "cue": "「072めっちゃいい響き普通に」"
+        },
+        {
+          "tw_seconds": 17127,
+          "yt_seconds": 30932,
+          "diff": -13805,
+          "cue": "「縦はせっかくなんで桜入れましょう」"
+        }
+      ]
+    },
+    {
+      "topic_id": "tsurugi_d3_16",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        17010,
+        17150
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2959421066",
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "本人ASR17024s「8086ね」、17031s「明らか目の前だろ見ろよ」、17092s「ツルギ左」、17127..17129s「縦はせっかくなんで桜入れましょう」、17141s「ビデオだこれ」をローレン字幕(30827..30947s)と-13805s一致で確認",
+      "note": "本人Twitch音声ASRおよびローレン視点突合で8086アジト桜集合写真を確認"
+    },
+    {
+      "topic_id": "lauren_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        220,
+        480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "282s「親が持ってたんで、生まれたらここだったんで」のトレーラーボケに続き、295s「てか橘さん、かわいそうだったね、昨日運転してる人が下手だったもんね」→310s橘ひなのの「お前らがうざすぎてなずぴは泣いちゃった」の応答往復でローレン本人発話を確認",
+      "note": "本人自動字幕で開幕青花場での橘ひなの・デュークとの掛け合いを確認（冒頭8分待機カット済みアーカイブのためstart_isoは実測18:22:39）"
+    },
+    {
+      "topic_id": "lauren_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5840,
+        6120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "5962s「一瞬で終わった」、6002s「俺警察だよ、もうギャングじゃなくなったから」、6035s「ボドやめたでこれGTA、VCR引退」、6061s「最初の2枠が6に来るまでに受かった時点で俺も察し」と本人独白・会話を確認",
+      "note": "本人自動字幕であみだくじ落選とボドカ6番落選の振り返りを確認"
+    },
+    {
+      "topic_id": "lauren_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9080,
+        9340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "9175s「俺8、俺8、俺8」、9222sイブラヒム「8番の方」に「8です、8です、嬉しい、にじさんじ多すぎ」と本人応答を確認（イブラヒム視点4874sとも実時刻完全一致）",
+      "note": "本人自動字幕およびイブラヒム視点突合で抽選8番獲得を確認"
+    },
+    {
+      "topic_id": "lauren_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12260,
+        12520
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "12313s周囲の「ローレンとか奥歯砕けてる」に12316s「マジ終わった」と応え、12427..12471sのソロ独白で「めっちゃ負けてる…バグはしょうがない、猫カフェの時もやってたからマジで分かる、運営さんも頑張ってくれてる」と本人発言を確認",
+      "note": "本人自動字幕でチーター不具合による損失と運営への理解発言を確認"
+    },
+    {
+      "topic_id": "lauren_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15060,
+        15320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "15150s「俺も逃げたわ、鍵かけてなかったバイクに」、15176s「大地さんが取らないでって言ってる中車奪ってきた」を柊ツルギASR(1345s/1371s)と-13805sで完全一致確認し、15221..15316sの単独独白でバイク返却と感謝を確認",
+      "note": "本人自動字幕および柊ツルギ本人ASRとの突合で合流とバイク返却を確認"
+    },
+    {
+      "topic_id": "lauren_d3_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17360,
+        17620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "17434s「ふわっちのカフェの中に警察が3人、署長がギルル・トミックス・なずな」、17454s「引き金の合図の言葉何?→じゃあもう出ますか」、17514s花芽なずなの「パトカー盗んで煽ってきたやつが」へのやり取りを不破(15220s)・なずな(16803s)視点と突合確認",
+      "note": "本人・不破・なずな3視点突合でカフェ襲撃の事前合図と面接決裂を確認"
+    },
+    {
+      "topic_id": "lauren_d3_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17780,
+        18040
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "17877s「俺らせーので言おう、証言が合うか誰のせいか」、17895s「スタンミにやれって言われました」、17901s「こんな即興で揃うわけないもんね」、17948s再斉唱まで不破(15617s)・なずな(17168s)視点と3点突合確認",
+      "note": "3視点字幕突合で鎮圧後の「せーのスタンミ」大合唱を確認"
+    },
+    {
+      "topic_id": "lauren_d3_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18440,
+        18780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "18622s「じゃあ俺から行くわ」→18624s「見せたれローレンさん」、18705s不破と無罪抜け、18753s「全部言えよ」→18757sツルギ自白までを不破(16347s)および柊ツルギ本人ASR(4723..4954s)と3点突合確認",
+      "note": "本人・不破字幕および柊ツルギASR突合で1億円男気チンチロ全経緯を確認"
+    },
+    {
+      "topic_id": "lauren_d3_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20820,
+        21100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "20922s「お疲れ様ですボス…9100来てもらっていいすか」、20940sボドカの「おいツルギ鬼電かけてくんじゃねえよ」、21048s再会「ちゃんと落ちました、ストーリーから除外されました」で3名のやり取りを確認",
+      "note": "本人自動字幕でボドカ深夜ログイン合流と落選報告を確認"
+    },
+    {
+      "topic_id": "lauren_d3_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21920,
+        22200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "21994sおなつの「電話くれたのはローレン君でしたっけ?」に21996s「はいそうです私が電話させていただきました」、22011s「真ん中私がローレン・イロアスと申します」、22086s「ランポ買ったり全部俺がやってました」を柊ツルギASR(8187..8353s)と完全突合確認",
+      "note": "本人自動字幕および柊ツルギ本人ASR突合でPaulownia Crane面接を確認"
+    },
+    {
+      "topic_id": "lauren_d3_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23540,
+        23860
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "23589sシヴァの「あんたのせいで俺の人生壊れたんすよ」乱入後、23715..23755sでローレンが「創設ギャングだったらモチベ続くと思うけど…ボドが惰性になっちゃうんじゃないか」と語り、23759sボドカが「俺今お前に対して泣きそうやわ、お前全部分かるやん俺の気持ち」と応じる往復を確認",
+      "note": "本人自動字幕でシヴァ乱入とボドカ・ローレンの本音会議を確認"
+    },
+    {
+      "topic_id": "lauren_d3_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25260,
+        25540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "25346s「改めてお願いします」、25400s「俺花摘み現場のトレーラー買ってあるんでみんなに鍵渡しますよ」、25418sおなつ側「無線が072ですね」→25426s「072めっちゃいい響き」、25440s「もう即決でしたよ」と加入確定のやり取りを確認",
+      "note": "本人自動字幕でPaulownia Crane正式加入と無線072・トレーラー共有を確認"
+    },
+    {
+      "topic_id": "lauren_d3_13",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27360,
+        27660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "27541s関優太「俺院長だからね」→27585..27592s「一緒にApexやったんよ、すぐ後ろ向いたら100mぐらい後ろいるよね」に対し27596s「それローバのQ後ろ投げてますよ」、27643sボドカ「ローバQに関しては悪いと思ってないんで」と4者会話を確認",
+      "note": "本人自動字幕で関優太との治療遭遇とボドカのローバQ後ろ投げイジりを確認"
+    },
+    {
+      "topic_id": "lauren_d3_14",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30740,
+        31020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qH9A-6cDu78"
+      ],
+      "speaker_check": "30825s「8086」、30849s「ローレンさんってやるの初めてか?→いやマジで初めて」、30932s「縦はせっかくなんで桜入れましょう、はいチーズ」、30968..30997s「Paulownia Crane、桐と鶴で和風な感じ」の全員会話を確認",
+      "note": "本人自動字幕で8086アジト桜集合写真とチーム名由来確認を記録"
+    },
+    {
+      "topic_id": "mimi_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7280,
+        7560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "7333s「やったやったやった!行くぞリサ」と当選歓喜後、7428s「うちら2番目だったじゃん」、7466s「らむちに電話してみる同盟だから」、7534s「可愛いの一言も言えねえのかよ」と兎咲ミミ本人の当選〜電話応答を確認",
+      "note": "本人自動字幕および英リサ視点突合でギャング設立当選と直後の通話を確認"
+    },
+    {
+      "topic_id": "mimi_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9900,
+        10120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "9994s「今日からうちのボスに従え」、10004sKamitoの「ミミたやのことはピーチ姫と呼びます」に「ピーチ姫」と応え、10084..10106s「麗女さんを断って…私がちょっと心が痛むから」とボス判断を確認",
+      "note": "本人自動字幕およびKamito・英リサ視点突合でメンバー確定過程を確認"
+    },
+    {
+      "topic_id": "mimi_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11700,
+        11920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "11759s「ATMあんだけど」、11848s仲間の「ミミさんの部屋あるよ」に対し11860s「私の部屋か?ここでライブもできる」、11897s「ビリヤードあるぞ」を伊波ライ視点(11590..11720s)と突合確認",
+      "note": "本人自動字幕および伊波ライ視点突合で7269アジト内見を確認"
+    },
+    {
+      "topic_id": "mimi_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22960,
+        23240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "23019s「私10万、ばぁうさん1000万」、23089s「私10万しかないんですよ」、23170s周囲の「今ミミがチンチロファームしてるから」、23205s「負けた、10万から増えなかった」と一連の勝負結果を確認",
+      "note": "本人自動字幕で10万対1000〜5000万のチンチロファームと敗北を確認"
+    },
+    {
+      "topic_id": "mimi_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24980,
+        25280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "25076s「死にながら脱がないでもらっていい?」、25099s「きゅぴ、もしもし、隣で変態が死んでて8127に来れる?」、25213s「お前キモいよ」をKamito(25098..25239s)・神成きゅぴ(24096s)視点と3点突合確認",
+      "note": "3視点突合で8127服屋でのKamito通報シーンを確認"
+    },
+    {
+      "topic_id": "mimi_d3_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31720,
+        32180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=8dI6nbGfhgo"
+      ],
+      "speaker_check": "31723s「集合ファッションショー始めますアジト集合7269」、32042s「私先行こう」、32057s「上はピチピチで下はダボダボの可愛さを表現しました、この仮面は一応うさぎです」とKamito(32083s)視点突合で確認",
+      "note": "本人およびKamito視点突合でファッションショー開催と自身の衣装発表を確認"
+    },
+    {
+      "topic_id": "lisa_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4050,
+        4280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2AYhb3n64DI"
+      ],
+      "speaker_check": "4165s「ヘイらむ、唾つけてくれてありがとな」、4190s「ミミたやが強運でした」、4254s「うちはKamitoさんにしか唾つけてない」と兎咲ミミ視点(7482s)との対応および一人称「うち」で本人発話を確認",
+      "note": "本人自動字幕で当選直後の白波らむね・一ノ瀬うるは通話を確認"
+    },
+    {
+      "topic_id": "lisa_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6610,
+        6860
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2AYhb3n64DI"
+      ],
+      "speaker_check": "6683s「ボスミミたやで私がサブ副ボス」、6694s「じゃ私デイジーね」、6748s「こちらママ友、ぷりちゃんですか?」、6811s「パパ友が入ってくれるなら心強い、カジノの前来れるかな」とKamito(10024s)・ミミ(9999s)視点突合で確認",
+      "note": "3視点突合で副ボス就任・Kamito掛け合い・ぷりっつ加入確定を確認"
+    },
+    {
+      "topic_id": "lisa_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14650,
+        14880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2AYhb3n64DI"
+      ],
+      "speaker_check": "14722s「これエニ、さっき警察から巻き上げたやつ、一文無しのフリして500万もらった」、14798s「エニさんってGTAどんぐらいやってるんすか?」、14822s「うちはついてくだけだったから…人殺しぐらいしかやることなくて」と2者往復会話を確認",
+      "note": "本人自動字幕で警察500万支援報告と光葉エニとの会話を確認"
+    },
+    {
+      "topic_id": "lisa_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25240,
+        25460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2AYhb3n64DI"
+      ],
+      "speaker_check": "25283s仲間の「リサさん頑張って」に25285s「オッケー行くぞ1分で」、25338s「もうパト巻いたぞ」、25360s「普通に20秒ぐらいで巻いた」、25454s「エニさん何取れた?→SMGボディ」と逃走成功まで確認",
+      "note": "本人自動字幕でピンク車での20秒パトカー振り切りとSMGボディ獲得を確認"
+    },
+    {
+      "topic_id": "lisa_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28440,
+        28700
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2AYhb3n64DI"
+      ],
+      "speaker_check": "28505s「エントリーナンバー1番英リサ、お腹空いたんでご飯食べます」「うさぎをモチーフにした帽子と冬っぽくサンタさんの服」、28620sカゲツ本命衣装に「だからそれ紫だつってんだろ」と兎咲ミミ(31821s)視点突合で確認",
+      "note": "本人および兎咲ミミ視点突合でエントリー1番発表とカゲツツッコミを確認"
+    },
+    {
+      "topic_id": "uruha_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1250,
+        1490
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=njJ6cA_8q74"
+      ],
+      "speaker_check": "1313s「こんにちは一ノ瀬うるはです」、1370sローレン「青40」、1392s「どっちかが嘘ついてるね」、1425..1446s独白「偏見だけどローレンさんが嘘ついてる可能性高くね、本能が言ってた」と通話〜独白の一貫性を確認",
+      "note": "本人自動字幕でローレンへの薬相場通話と嘘疑惑独白を確認"
+    },
+    {
+      "topic_id": "uruha_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8520,
+        8740
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=njJ6cA_8q74"
+      ],
+      "speaker_check": "8544..8573s「ひなーのからかかってきて…悲しい別れっぽくしといた、もう今うちの心は警察に向いてない」、8601s「SHAKAさん就職先が決まりました、ミミさんとリサさんのとこ」、8698..8731s「来てほしかったと思うんだけどごめんね」と通話往復を確認",
+      "note": "本人自動字幕で警察組へのお断り報告とSHAKAへの振った風通話を確認"
+    },
+    {
+      "topic_id": "uruha_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9920,
+        10120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=njJ6cA_8q74"
+      ],
+      "speaker_check": "9948s「クリスマスにまつわるものと冬の動物にちなんだモチーフ」、9972s「スノーラビット、スノラビでよくね、ミミちゃんだし」、10026s「スノーラビットにしてスノラビって呼んでもいいし、可愛い」、10068s「ピンクかな」と決定過程を確認",
+      "note": "本人自動字幕でSnow Rabbit命名とピンク決定・アジト候補列挙を確認"
+    },
+    {
+      "topic_id": "uruha_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22980,
+        23260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=njJ6cA_8q74"
+      ],
+      "speaker_check": "23111sKamito「てめえ無線で喋んないなと思ったらずっと打ってた」に対し23124s「うちゆうちゃんから営業の電話かかってきた時に行くねって話してたから」と応答し、23163s「終わりたいのに終われない」、23247s「ガオって言ったら頑張って7を揃えて」と本人発話をKamito(24078s)視点突合で確認",
+      "note": "本人およびKamito視点突合でパチスロ没頭現行犯摘発を確認"
+    },
+    {
+      "topic_id": "kanae_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9800,
+        10040
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=UFleoyezTL4"
+      ],
+      "speaker_check": "9869s「叶さん無線に入ってもらいたく12.15」に応答後、9894s「12番台は僕のものですよ」、9918s「自分のラッキーストライク置いてあった」、10016s「昨日とレートが違うんだけど」と本人発話を確認",
+      "note": "本人自動字幕で無線12.15確認・12番台タバココント・レート変化発見を確認"
+    },
+    {
+      "topic_id": "kanae_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13960,
+        14180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=UFleoyezTL4"
+      ],
+      "speaker_check": "14085s「ドリルで引き戻した」、14111s「レインボー先生やべ、めっちゃ出る、5連6連目」、14153s「いやこっちの方が稼げる」、14164s「ギャングの方そろそろ顔出さないとやばいから戻るわ」と本人独白・退店を確認",
+      "note": "本人自動字幕でレインボー先生降臨の6連チャンとギャング帰還を確認"
+    },
+    {
+      "topic_id": "kanae_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22240,
+        22460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=UFleoyezTL4"
+      ],
+      "speaker_check": "22294s「ヘリとかじゃないまず絶対必要なのは」、22316s「豆ヘリだと警察のヘリに吹き飛ばされる」、22380..22408s「ギャングで使うお金と個人で儲かるお金分けると楽、薬はギャングのお金」、22451s「ボスの判断で生活保護も」と提案の主導を確認",
+      "note": "本人自動字幕でSnow Rabbit財政ルールと大型ヘリ優先方針の提案を確認"
+    },
+    {
+      "topic_id": "kanae_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31200,
+        31420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=UFleoyezTL4"
+      ],
+      "speaker_check": "31326s「ここで死ぬと明日のインが大変だよ」、31336s「こっから1分で病院まで行ける」、31373s救急隊「これは無理無理無理」後の31383s「これだったら明日起きた瞬間に起こしてもらえるでしょう」とKamito(32468..32519s)視点突合で確認",
+      "note": "本人およびKamito視点突合で終了直前の病院搬送と救急隊拒否を確認"
+    },
+    {
+      "topic_id": "hal_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1860,
+        2140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Luwv4QTEtNE"
+      ],
+      "speaker_check": "2084s「僕何もしてないんですけど」、2109s「職質僕受けたんだよちゃんと」、2118s「勝手に逆上して指名手配された初見です」を橘ひなの視点(1594..1622s)と完全一致突合確認",
+      "note": "本人および橘ひなの視点突合で銀城による誤認指名手配騒動を確認"
+    },
+    {
+      "topic_id": "hal_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7560,
+        7820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Luwv4QTEtNE"
+      ],
+      "speaker_check": "7581s「やばい就活しないと」、7668s「マジで就職活動しないとやばいわこれ」、7716s「13人らしいぞワンチャン行けるな」、7746s「今リモセンが兎咲さんに連絡してくれてる」を伊波(7226s)・カゲツ(6963s)視点と3点突合確認",
+      "note": "3視点字幕突合で落選直後の就活会議とリモーネ先生のミミ交渉を確認"
+    },
+    {
+      "topic_id": "hal_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11420,
+        11700
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Luwv4QTEtNE"
+      ],
+      "speaker_check": "11478s「テニスコート熱」、11525s「ブルーフラワーから近いしナイトクラブも近い」、11614..11646s「9081ゴミの仕事の真横だ、僕らゴミ収集から始まってるんですよ、テニスコートギャング復帰してきたわ」と内見出発(11695s)まで本人発言を確認",
+      "note": "本人自動字幕でSnow Rabbitアジト候補議論と内見出発を確認"
+    },
+    {
+      "topic_id": "rai_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7200,
+        7560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6KqSddaFrik"
+      ],
+      "speaker_check": "7293s「あと1個横だったのに」、7484s「面接通過、電話面接通過した」、7492s「もうついていきますどこにでも」、7506s「3人高級車持ってるとか話させてもらってかなり高めに見てる」を渋谷ハル(7746s)・カゲツ(7189s)視点突合で確認",
+      "note": "3視点字幕突合であみだくじ惜敗と兎咲ミミへの電話面接通過を確認"
+    },
+    {
+      "topic_id": "rai_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11560,
+        11880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6KqSddaFrik"
+      ],
+      "speaker_check": "11636s「ヘリポートもあるぞ」、11762s「あったあった、中段全部歩けるよ」の後、11800s「死人が出ました、1人死亡確認」、11815s「事故物件になっちゃった」、11835s「3人死んだ、ヘリポートから前の道路出してほしい」まで一連の経過を確認",
+      "note": "本人自動字幕で7269豪邸内見と連続3名転落死・事故物件化を確認"
+    },
+    {
+      "topic_id": "rai_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23500,
+        23760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6KqSddaFrik"
+      ],
+      "speaker_check": "23524s「マークスマンピストル…とりあえず100発買ったわ」、23561s「え、死んだ?叶さん」、23585s「俺らに何かを伝えようとしてる」、23615s「叶さん楽しいですか?楽しいなら2回連打→楽しいらしいわ」と無線やり取り・合流を確認",
+      "note": "本人自動字幕でハンティング準備とダウン中の叶へのモールス信号コントを確認"
+    },
+    {
+      "topic_id": "rai_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31400,
+        31720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6KqSddaFrik"
+      ],
+      "speaker_check": "31443s「こいつミギーみたいになってる」、31519..31546s白波らむね「おなつさんの紫ギャング男子軍が来て邪魔された、ローレンいた」、31982s(Kamito)/31591s(本人)流れのファッションショー参加を確認（本人発表はKamito31982s・カゲツ31518sとも一致）",
+      "note": "本人自動字幕でキャリー遊び・紫ギャング服屋占領報告・ファッションショー開始を確認"
+    },
+    {
+      "topic_id": "kagetsu_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6940,
+        7200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fXWB3ynsEtQ"
+      ],
+      "speaker_check": "7003s「全部落ちたぞ結構すごいスピード、こんな全滅なことあんだ」、7184s「ガチ惜しかったね」、7190s「点数高め」を渋谷ハル(7581s)・伊波ライ(7289s)視点と3点突合確認",
+      "note": "3視点字幕突合であみだくじ全滅とSnow Rabbit面接評価を確認"
+    },
+    {
+      "topic_id": "kagetsu_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15540,
+        15780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fXWB3ynsEtQ"
+      ],
+      "speaker_check": "15617s「とりあえず適当に絡んで引っ張ってくから」、15625s「職質任意ですかって任意なら嫌ですって言って追いかけさせるから僕」、15681s「ツルギがうちの悪い噂をカゲツさんに言って…内部破壊しようとしてる」と陽動実行・帰還を確認",
+      "note": "本人自動字幕で警察陽動作戦と柊ツルギの内部破壊未遂トークを確認"
+    },
+    {
+      "topic_id": "kagetsu_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25700,
+        26000
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fXWB3ynsEtQ"
+      ],
+      "speaker_check": "25738s「カゲツタイマーセットできる?」、25759s「やべえ俺初めてなんだけどチェイス」、25856s「もうちょっとちぎるわ」、25911s「もう1回戻る」、25981..25990s「バレないじゃん逃げた逃げた!」と単独運転・逃走成功を確認",
+      "note": "本人自動字幕で人生初カーチェイスと白バイ・パトカー振り切り成功を確認"
+    },
+    {
+      "topic_id": "kagetsu_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31340,
+        31620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fXWB3ynsEtQ"
+      ],
+      "speaker_check": "31469s「エントリー4番叢雲カゲツです、薄ピンクと白でうさぎ強調」、31487s「本命がちょっと着替えます」、31501s全員「紫だろ」に31505s「ピンクに見えるかなと思って」と兎咲ミミ(31907..31944s)・英リサ(28592..28628s)視点突合で確認",
+      "note": "3視点字幕突合でファッションショーでの本命紫衣装ボケを確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3160,
+        3380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "3231sソロ独白「吉田平から直々にエンペラーを奪い取ったということでザエンペラー吉田ザエンペラー葛葉です」、3273s「葛葉ではないです吉田です」、3340..3360s「警察を志す身として…大丈夫ならさようなら」と一貫発話を確認",
+      "note": "本人自動字幕でDay 3初参戦のキャラ名乗りと人質見捨てコントを確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9440,
+        9680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "9470s「ワクワクするなディテール凝ってて」、9567s「目押しむずいんだよ、目押しが下手すぎる俺」、9618s「ペカったら777だ」とパチスロ初実戦の本人リアクションを確認",
+      "note": "本人自動字幕でパチスロVCR初実戦と目押し苦戦を確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11080,
+        11340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "11124s「ホワイトチョコって言ったら落ちた」、11142s相手「吉田さんですかね?→はい吉田です」、11243s「外付けSSDみたいなやつ」、11291..11337s「ソースと塩どっち派→ソースだろ→終わったんだ俺」と通話往復を確認",
+      "note": "本人自動字幕で千凛あゆむへの再面接電話と焼きそば問答を確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15740,
+        15980
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "15746s「26年の運全部使ったかもしれない」、15874s「敬語を外すべきか…人となり分かんねえからな」、15919s「あっとさん頼もしそうな感じプンプンする、器があるよね」、15969s「ここいい」と本人発話を確認",
+      "note": "本人自動字幕であっとギャング合流と7299アジト内見を確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22120,
+        22360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "22128s「今日で俺の生涯年収超えたわ」、22198s「マジビッグしか出ねえ4000万」、22205s「いいんですかイブラヒムさんこれ、店長が神に見える」、22324s「1ゲーム連しかもビッグ、ビッグマンモードだ」と本人発話と店長応答を確認",
+      "note": "本人自動字幕でチーター大爆発とイブラヒム店長との実機トークを確認"
+    },
+    {
+      "topic_id": "kuzuha_d3_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25240,
+        25460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=sc3dP89YT1M"
+      ],
+      "speaker_check": "25283s「打ってる時に死んだらクレジットどうなるんすか」、25297s「俺の4000枚は…危ねえ7%だった」、25329s「救急何人いんのここ4人?」、25426s「もう閉店、換金どこや」と閉店換金まで本人発言を確認",
+      "note": "本人自動字幕で4000枚消失危機・救急隊4人ツッコミ・閉店換金を確認"
+    },
+    {
+      "topic_id": "ebio_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6940,
+        7800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=I2JYdDsDKqk"
+      ],
+      "speaker_check": "7064s「開運のやつ1分前に食べたらいいって言われてたのに食べてなかったわ」、7226s「始まりの場所、ここで出会ったもんね」、7309s叶の「君たちの物語は僕が見届けました」、7738s「ここにもうずっと根を張るつもり」をぺいんと(7273s)・りりむ(938..1182s)視点と3点突合確認",
+      "note": "3視点字幕突合でチーム野菜落選・開運食べ忘れ・解散記念撮影を確認"
+    },
+    {
+      "topic_id": "ebio_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12880,
+        13120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=I2JYdDsDKqk"
+      ],
+      "speaker_check": "12906s「あっと君がかなり来て欲しいって言ってくれて4人行けるみたいです」、12966s「スピーカーでみんなで謝った方がいい」、13007..13017sおなつへの通話「他んとこで4人で入れるってなったんで」と本人主導の報告・謝罪を確認",
+      "note": "本人自動字幕であっと組4人加入決定とおなつ組への謝罪通話を確認"
+    },
+    {
+      "topic_id": "ebio_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14520,
+        14760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=I2JYdDsDKqk"
+      ],
+      "speaker_check": "14553s「今ここ3個目」、14667..14676s「クラフト後で置けるなら関係ない、スーパーに近い方が強い」、14745..14755s「今回俺ヘリできるから…打ち合い全然強くないから」と本人発言を確認",
+      "note": "本人自動字幕であっとギャング拠点巡りとスーパー近接重視の提案を確認"
+    },
+    {
+      "topic_id": "ebio_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27420,
+        27660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=I2JYdDsDKqk"
+      ],
+      "speaker_check": "27525s「2000万やりすぎ1000万にしとく」、27574s「参加額1000万で1位総取り」、27587s「ボスから行くわ」、27633..27645s「いくらだっけ?15万オッケー、合計45」と一連の勝負を確認",
+      "note": "本人自動字幕で衣装待機中のチンチロ大会と15万精算ボケを確認"
+    },
+    {
+      "topic_id": "ebio_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30280,
+        30560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=I2JYdDsDKqk"
+      ],
+      "speaker_check": "30321s周囲の「エビオのサンタありだよな」→30360s「サンタ空き巣ね」、30422s「せーのスーツ」、30473s「せーのメイド」、30499s「最前線メタね」、30555s「ワインダメだからシャンメリー」をぺいんと(30730..30812s)視点と完全突合確認",
+      "note": "本人およびぺいんと視点突合でスーツ×メイド決定とモチーフ会議を確認"
+    },
+    {
+      "topic_id": "peinto_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7220,
+        7480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RqMi__Rg3rc"
+      ],
+      "speaker_check": "7273s「感情が湧くよりも早すぎて」、7329s「俺たちの夏3秒ぐらいで終わったやん」、7407s「またどっかのデスティニーでね」、7479s「最高のメンバーだと思ってたからな」をエビオ(7018s)・りりむ(970s)視点と3点突合確認",
+      "note": "3視点字幕突合でチーム野菜落選直後の反応を確認"
+    },
+    {
+      "topic_id": "peinto_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11340,
+        11580
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RqMi__Rg3rc"
+      ],
+      "speaker_check": "11371..11483s単独移動中の熱い独白「あみだくじが暗転したんだ俺…とんでもない物語が起きた、あまりにもストーリーだね、エビオがギャングやりたいの知ってたから」に続き、11528..11577s合流報告「スーパーマーケットで面接受けて合格か不合格が出る手前で電話かかってきた」をりりむ視点(5367s)と突合確認",
+      "note": "本人および魔界ノりりむ視点突合でスーパー面接脱出からの奇跡再集結を確認"
+    },
+    {
+      "topic_id": "peinto_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30640,
+        30880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RqMi__Rg3rc"
+      ],
+      "speaker_check": "30673s「服装で政治してない?」、30730s「せーのスーツ」、30781s「せーのメイド」、30849s終盤ソロ独白「めっちゃ時間かかったね服決めんの、俺も良かったけどな普通に」をエビオ視点(30422s)と突合確認",
+      "note": "本人およびエビオ視点突合で衣装投票決定と終了後の本人独白を確認"
+    },
+    {
+      "topic_id": "ririmu_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        900,
+        1660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=NQekMcdZ_DM"
+      ],
+      "speaker_check": "928s「今このドキドキを見に来たから」、1108s「他撮りで4人で映るの初めてね」、1186s「待って感動するんだけどこの写真いい」、1549..1582s「メロとりりむちゃんは知らないのか野菜を→じゃがいもって野菜なのかな→それがきっかけなんだ」をエビオ視点(7233..7709s)と突合確認",
+      "note": "本人およびエビオ視点突合で解散記念撮影とチーム野菜由来トークを確認"
+    },
+    {
+      "topic_id": "ririmu_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5320,
+        5660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=NQekMcdZ_DM"
+      ],
+      "speaker_check": "5387s「パチプロになろうと思ってパチンコ行ってたけどパチンコより大切だなと思ってここに来た」、5463s「電話かかってきて震えた」、5499..5634sドリンク売り2連続乱入「今ちょっといい感じだったんだよね」「天丼うますぎだろ」を確認",
+      "note": "本人自動字幕で再集結の感動トークとドリンク売り天丼ハプニングを確認"
+    },
+    {
+      "topic_id": "ririmu_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18100,
+        18340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=NQekMcdZ_DM"
+      ],
+      "speaker_check": "18137s「連続で赤ギャングやると思わんかったな」、18184sあっと「俺はシェリー推してる」に18199s「私もめっちゃシェリーかっこいい」、18246..18255s「吉田さんカジノファーム中だね」と本人発話を確認",
+      "note": "本人自動字幕でチーム名シェリー議論と7299アジト集合時のメンバー動向を確認"
+    },
+    {
+      "topic_id": "ema_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11360,
+        11620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=y23e7DoL3Fk"
+      ],
+      "speaker_check": "11485s「8で4人入れるから12人、あと1人」、11599s「もしもし藍沢エマです、さっき私あっとさんのところのギャングに入ったんですけど、強い人が入ったら入るみたいな言ってたさっき」と本人名乗り・勧誘電話を確認",
+      "note": "本人自動字幕であっとギャング戦力計算とモンドへの勧誘電話を確認"
+    },
+    {
+      "topic_id": "ema_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12900,
+        13140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=y23e7DoL3Fk"
+      ],
+      "speaker_check": "12923s「もしもし藍沢です、エビオさんたちまだ迷ってるらしくて」、12984sモンド「予定通りのメンバーになるんだったら行くよ」、13020s「決まったとしても10秒後にちょっと待ってになるから」→13045s仲間への共有まで確認",
+      "note": "本人自動字幕でモンド加入内諾とエビオに関する助言の共有を確認"
+    },
+    {
+      "topic_id": "ema_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        29760,
+        30000
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=y23e7DoL3Fk"
+      ],
+      "speaker_check": "29812s「2人がメイド服みたいなの着てて」、29896..29931s「緑のも良かったよね、あれすっごいメロ系、スーツにするうちら」、29995s「もう2時半なのか今日何もしてない」と女子会議の本人発話を確認",
+      "note": "本人自動字幕であっとギャング赤衣装の女子側スーツ選定会議を確認"
+    },
+    {
+      "topic_id": "rou_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6520,
+        6960
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_2G-XjH3GLU"
+      ],
+      "speaker_check": "6588s葛葉の「小柳は今面接中?」に6591s「いや俺はもう採用してもらったっす、あゆむボスに」、6885..6928s「もう決まったよ早、RPRさんとコンさん…外れた、パシフィックの前行く」と本人応答を確認",
+      "note": "本人自動字幕であゆむ採用マウントとあみだくじ結果確認を記録"
+    },
+    {
+      "topic_id": "rou_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12820,
+        13120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_2G-XjH3GLU"
+      ],
+      "speaker_check": "12893sあゆむ「チームなので一緒に見て話してもらえると」、12994s「建物は外見で決めた方がいい、あゆむさんの直感を信じて」→13007s相手「早口だなオタク君引いてるよ」、13106s「ボスやりよる」と応答を確認",
+      "note": "本人自動字幕でCapella面接計画とアジト外見論のやり取りを確認"
+    },
+    {
+      "topic_id": "rou_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18780,
+        19060
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_2G-XjH3GLU"
+      ],
+      "speaker_check": "18817s「これBAN対象だ」、18849s「いつでもファーストテイク」、18879s「警官誘拐して一発ギャグさせる」、19033s「サバゲー会場で貸し出して料金取っていいんじゃない?」と内見トークを確認",
+      "note": "本人自動字幕でレックブース・屋上迷路アジト内見を確認"
+    },
+    {
+      "topic_id": "rou_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24920,
+        25160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_2G-XjH3GLU"
+      ],
+      "speaker_check": "24989s「アジトの番号は6173っす」、25075s「すいません遅れました」、25096s相手「ロウさんのために作ってきたから」、25129..25150s「俺黄色派だな…黄色で俺明日からいないから本当頼むね」→相手「ロウさん失うのは痛いからやめとくか」と本人名指し応答を確認",
+      "note": "本人自動字幕で6173アジト決定とチームカラー会議の黄色脱退ボケを確認"
+    },
+    {
+      "topic_id": "ibrahim_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4780,
+        5020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-1aL2Z0alPM"
+      ],
+      "speaker_check": "4830s「それでは番号1番の方いらっしゃいますか?」、4846s「2番の方」、4874s「8番の方」、4944s「他の方一般入場となりますので」とKamito(10637s)・ローレン(9181s)視点と実時刻一致で店長司会を確認",
+      "note": "3視点突合で20:55抽選入場司会を確認"
+    },
+    {
+      "topic_id": "ibrahim_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6620,
+        7160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-1aL2Z0alPM"
+      ],
+      "speaker_check": "6650s「今本当にディスコがクソ動いてて」、6715s「治るまで今日は休憩適用します」、6765s「めっちゃ汗かいたわ、俺あんなに煽ってチーター」、6829s「これもメーカーの責任だから」、7110s「チーターのせいだこれ」と店長対応を一貫確認",
+      "note": "本人自動字幕で新台チーター不具合発覚と緊急休憩・運営連携を確認"
+    },
+    {
+      "topic_id": "ibrahim_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7900,
+        8140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-1aL2Z0alPM"
+      ],
+      "speaker_check": "7943s「1回電源落として」、8019s「今日一旦全4にしました、チーターで金稼ぎすぎちゃってるんで」、8090..8100s「今日で2日目だけどパチンコ屋さんの店長の気持ち分かった、どんな営業しても文句言われんだなって」と店長発言を確認",
+      "note": "本人自動字幕で全4設定変更とパチンコ屋店長の悲哀トークを確認"
+    },
+    {
+      "topic_id": "ibrahim_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10520,
+        10760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-1aL2Z0alPM"
+      ],
+      "speaker_check": "10551s「告知文を考えます」、10589..10607s「1ゲームで22.5枚…ワンビッグは2000万ぐらい」、10622s「ゲーム性が壊れちゃうから、ちゃんと書きます」、10721s「ディスコで今めっちゃ頑張ってやってる」と店長側の検証発言を確認",
+      "note": "本人自動字幕でチーター払い出し計算と告知・補填検討を確認"
+    },
+    {
+      "topic_id": "ibrahim_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11880,
+        12120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-1aL2Z0alPM"
+      ],
+      "speaker_check": "11926..11991s「今日10億貸し出して6億7000万返したから3億3000万ぐらいの上がり」、12075..12088s「新規組結構いらっしゃるから壁際で5台ぐらい設置しちゃおう」を歌衣メイカ視点(818..834s)と突合確認",
+      "note": "本人および歌衣メイカ視点突合でホルコン収支確認と壁際5台増設決定を確認"
+    },
+    {
+      "topic_id": "yuuhi_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20,
+        240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=1HSV6duDTKo"
+      ],
+      "speaker_check": "49..64s「やばいチーターおもろい、10分15分でガオが5〜6回出た、設定5なのかな55番台」、110s「無線8192だっけ」、144..162s「お豆腐に食べるラー油とジャバン海苔」と店員無線会話を確認",
+      "note": "本人自動字幕で開店前チーター試打と無線8192飯トークを確認"
+    },
+    {
+      "topic_id": "yuuhi_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7680,
+        7920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=1HSV6duDTKo"
+      ],
+      "speaker_check": "7724sKamito「あと1ヶ月経ったら僕30です」→7746s「今の自分が一番若いよ」、7754s「好きな台はハーデスと凱旋」、7784..7790sKamito「一応JKすもんね」に「友達がね」と2者往復会話を確認",
+      "note": "本人自動字幕で待機列でのKamitoとのパチスロ・年齢・JK設定トークを確認"
+    },
+    {
+      "topic_id": "yuuhi_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15380,
+        15620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=1HSV6duDTKo"
+      ],
+      "speaker_check": "15434s「37と39番台は…」、15467s「朝チーター打ってくれてた方優先なんですけど台を増やして23時から打てるようになります」、15612s「パチスロVCR8156店従業員の千燈ゆうひです」と本人名乗りアナウンスを確認",
+      "note": "本人自動字幕で23時チーター再開案内と本人アナウンスを確認"
+    },
+    {
+      "topic_id": "yuuhi_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26100,
+        26340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=1HSV6duDTKo"
+      ],
+      "speaker_check": "26122s「チーター台はパチスロの喜怒哀楽を感じれていい」、26201s「入り口に近い方をチーター台にして」、26267s「関さんは11時からずっといた」、26297..26338s「明日の天元突破と流星群取材はコインプッシャー」と店員会議を確認",
+      "note": "本人自動字幕で閉店後の機種配置・翌日取材の経営会議を確認"
+    },
+    {
+      "topic_id": "meika_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        700,
+        960
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5gVs7yey230"
+      ],
+      "speaker_check": "741s「保証は難しい判断ですが」、759s「私の頭刈り上げてください、ただメーカーが悪い、自分が朝入れなかったばかりに」、880s「ありけんさん朝43番台」、930s「残り3分ほどでチーター再稼働です」とイブラヒム視点(11997..12088s)突合で確認",
+      "note": "本人およびイブラヒム視点突合で副店長出勤直後のお詫びと増台対応を確認"
+    },
+    {
+      "topic_id": "meika_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1420,
+        1660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5gVs7yey230"
+      ],
+      "speaker_check": "1424s「早速46番さん97番さんが駆け抜けております」、1435s客の指摘に1444..1464s「日本語変えます、縁起の悪い言葉言ってしまって…走っているがいいですね勉強になります」、1630sパチンコ右打ち談義まで本人対応を確認",
+      "note": "本人自動字幕で「駆け抜け」禁句謝罪とパチンコ改善談義を確認"
+    },
+    {
+      "topic_id": "meika_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10500,
+        10740
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5gVs7yey230"
+      ],
+      "speaker_check": "10512s「この店の人間じゃないふりして通りすがりのスロッターみたいなアカウント作ろう」、10600s「ド遺伝子開発」、10706..10721s「ツイートしたんすけど推しがプッシュの押しになってる、あえて間違った方の漢字を使う」と本人企画を確認",
+      "note": "本人自動字幕で解析アカウント構想とコインプッシャー匂わせツイートを確認"
+    },
+    {
+      "topic_id": "meika_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14240,
+        14480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5gVs7yey230"
+      ],
+      "speaker_check": "14271s「このフロアマップお借りするね」、14332..14357s「持ち直したよチーター、冷たい汗が出ましたわな、俺らの店は終わらねえ」、14362..14379s「やいごろ君がホイールの上に、めっちゃ可愛いやんけ」と本人作業・振り返りを確認",
+      "note": "本人自動字幕でマスコットやいごろ君設置と3日目振り返りを確認"
+    },
+    {
+      "topic_id": "fuwa_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4220,
+        4460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ASZpxt93W0"
+      ],
+      "speaker_check": "4258s「ここはアンテイク、寄り所のない者たちを助ける」、4292s「212…211」、4367sローレン「俺ハム魚バーガー40個来たんだけど」→4380s「ごめん20渡してあげて」、4442s「サービスあげる一瞬で作るね」と店主接客を確認",
+      "note": "本人自動字幕でアンテイク営業とローレンへの40個誤送付ハプニングを確認"
+    },
+    {
+      "topic_id": "fuwa_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10180,
+        10460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ASZpxt93W0"
+      ],
+      "speaker_check": "10228s「ころん君ごめん、ころんのバイクが」、10245s「納車したばっかの乗り物ごめん」、10293s「黒焦げなっちゃった」、10332s「ごめんきゅぴちゃんありがとう」、10427s「ビジネスの話をしましょう」と爆発〜蘇生〜新物件入室を確認",
+      "note": "本人自動字幕で納車直後バイク爆発・きゅぴ蘇生・新アジト訪問を確認"
+    },
+    {
+      "topic_id": "fuwa_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15220,
+        15660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ASZpxt93W0"
+      ],
+      "speaker_check": "15315s「今枠は2人は開いてるっす」→15389s襲撃勃発→15423s「バックヤードに隠せ」→15618..15630s「せーの、スタンミにやれって言われました」をローレン(17434..17908s)・なずな(16864..17180s)視点と3点突合確認",
+      "note": "3視点字幕突合で不破カフェ襲撃・立てこもり・せーのスタンミを確認"
+    },
+    {
+      "topic_id": "fuwa_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16240,
+        16560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7ASZpxt93W0"
+      ],
+      "speaker_check": "16279s「4人で誰が1億払うか」、16399..16431s「じゃ俺行こうか…すいません僕は無罪です、俺とローレン出ていいね」、16484sツルギ自白、16510..16547s「貫通してた、波動で挟んで死んだ」をローレン(18550..18760s)・ツルギASR(4745..4954s)と3点突合確認",
+      "note": "3視点突合で1億円チンチロでの不破無罪抜けとツルギ自白・貫通騒動を確認"
+    },
+    {
+      "topic_id": "mei_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4940,
+        5180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=C_bxZBP-vD4"
+      ],
+      "speaker_check": "4945s「マウス激マズになっちゃいました」、4971s「視聴者画面を見るんじゃない」、5156..5180s「硬すぎできました」「めいちゃんいつも至高作れてるのになんでだけできないんだろう→ノアさんやってみてよ」と胡桃のあとの掛け合いを確認",
+      "note": "本人自動字幕でマウスウォッシュ連続失敗と胡桃のあとのやり取りを確認"
+    },
+    {
+      "topic_id": "mei_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14740,
+        15020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=C_bxZBP-vD4"
+      ],
+      "speaker_check": "14780s「やり方はなんだ、スペース押してASDで止める」、14918s「ガチのスロットで楽しいんだけど」、14943s「パチンコしたことないや」、14957s相手「新鮮じゃないめいちゃん?」→14959s「新鮮です」と本人応答を確認",
+      "note": "本人自動字幕で人生初パチスロ実戦と新鮮なリアクションを確認"
+    },
+    {
+      "topic_id": "mei_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17120,
+        17360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=C_bxZBP-vD4"
+      ],
+      "speaker_check": "17174s「ちょっと大負けしちゃって」、17221s「今私は哀です」、17254s「初めまして私メイと申します→歌衣メイカです」、17278..17333s「マウスウォッシュも売ってる…アルコールなんで画面ぐわんぐわん→今飲んじゃおうかな」と2者往復を確認",
+      "note": "本人自動字幕でパチスロ全溶け・歌衣メイカ初対面・マウスウォッシュ試飲を確認"
+    },
+    {
+      "topic_id": "mei_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19700,
+        19940
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=C_bxZBP-vD4"
+      ],
+      "speaker_check": "サーキット単独走行独白(19714..19938s)で19714s「車も体も限界が来てる」、19742s「私が思ってる通りの動きをしてくれない、またエンストした」、19760s「レーサー向いてないかも」、19938s「ピット作業」を確認",
+      "note": "本人自動字幕で初F1サーキット走行とエンスト苦戦を確認"
+    },
+    {
+      "topic_id": "hinano_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1560,
+        1800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=JU52ivGVHqA"
+      ],
+      "speaker_check": "1600s「銀城さんブチギレてますよ、無線で報告してたよ」、1622s渋谷ハル「勝手に逆上して指名手配された初見です」に1631s「わあかわいそうに」、1646s相手「橘さん」呼びかけを渋谷ハル視点(2084..2125s)と突合確認",
+      "note": "本人および渋谷ハル視点突合で誤認指名手配対応を確認"
+    },
+    {
+      "topic_id": "hinano_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9400,
+        9640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=JU52ivGVHqA"
+      ],
+      "speaker_check": "9456s相手「上手くなってるひなの」→9457s「練習サーバーでユニオンの穴も入って出れたよ」、9549s「本当に入れた、ごっちゃんとまいたけに聞いてほしい」、9608s相手「何してたか分かる?→遊び」と本人名指し応答を確認",
+      "note": "本人自動字幕でユニオン穴通過チャレンジとヘリ訓練を確認"
+    },
+    {
+      "topic_id": "hinano_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15900,
+        16140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=JU52ivGVHqA"
+      ],
+      "speaker_check": "15956s相手「大丈夫ですか?」→15959s「大丈夫じゃないです」、15983s相手「ひなのさんヘリやばいもんな」→16015s「最速でUターンする練習してたの」、16032..16085s黄色いNPC車衝突でHP減らず「びっくりした」と一連の展開を確認",
+      "note": "本人自動字幕でヘリ墜落ダウンと蘇生直後の爆速NPC衝突を確認"
+    },
+    {
+      "topic_id": "hinano_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19040,
+        19280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=JU52ivGVHqA"
+      ],
+      "speaker_check": "19080s「当たんねえよこの台、どうなってんだよ千燈」、19115..19162s退店独白「もう帰る、もう来ないこんな店、隣めっちゃ当たってた、ギャンブルなんかしない方がいい真面目に働こう」と本人惨敗・退店を確認",
+      "note": "本人自動字幕でパチスロ惨敗と退店宣言を確認（後のきゅぴハイエナ被害の伏線）"
+    },
+    {
+      "topic_id": "hinano_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27040,
+        27280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=JU52ivGVHqA"
+      ],
+      "speaker_check": "27085..27130s「返してSHAKAさん、靴舐めます」→27180s4枚で3000万判明→27199s「じゃあいらない」、直後27207..27244sきゅぴ着信「ハイエナしたんですけどあなたの後10ゲームでビッグ来ました」→「これは神成きゅぴを暗殺する」と本人通話・激怒を確認（なずな視点25360s/25488sと突合し被害者はひなの本人と確定）",
+      "note": "本人および花芽なずな視点突合でカード交渉と神成きゅぴ10Gハイエナ被害を確認"
+    },
+    {
+      "topic_id": "nazuna_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8860,
+        9100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tOilK47tiEY"
+      ],
+      "speaker_check": "8910s教官「もっと高度上げれば対処できる」、8955s「もっと高い方がいいってこと?」、9014s「ロストしました、高度が下がっちゃうどうしても」、9068s「もう1回でいいですか?お願いします」と指導往復を確認",
+      "note": "本人自動字幕で警察ヘリ高度維持・サーマル追跡特訓を確認"
+    },
+    {
+      "topic_id": "nazuna_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16360,
+        16640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tOilK47tiEY"
+      ],
+      "speaker_check": "16405s「ペットショップ向かってもらって8251」、16473s「ただの空き家だ」、16498s「8209、店にしよう」、16530s「署長今日起きてないんで情報知らない」、16597s「ポジティブさと諦めない心」と不破カフェ移動まで確認",
+      "note": "本人自動字幕でペットショップ空き家から不破カフェ8209への移動と署長招集を確認"
+    },
+    {
+      "topic_id": "nazuna_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16800,
+        17200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tOilK47tiEY"
+      ],
+      "speaker_check": "16917s「やばいやばい」、16962s「私無線のちっちゃくしちゃった」、16999s犯人「なずなさんもギャングやな」→17003s「やだ」、17059..17076s「この人たち回復ないわ、めっちゃ雑魚い」を不破(15406..15510s)・ローレン(17786s)視点と3点突合確認",
+      "note": "3視点字幕突合で不破カフェ襲撃での拘束と至近距離実況を確認"
+    },
+    {
+      "topic_id": "nazuna_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17780,
+        18020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tOilK47tiEY"
+      ],
+      "speaker_check": "17898sチンチロ第1投直後に「落ちたんだけど、なんでそこで落ちるんだよ私」、17927..18015s再起動ソロ独白「スタンミさんは警察入らずにあのまま4人と楽しくしてた方が幸せなんじゃないか」「中型始まったら大変でもおもろい」と完全本人発話を確認",
+      "note": "本人自動字幕でチンチロ開始直前の回線落ちと再ログイン中の独白を確認"
+    },
+    {
+      "topic_id": "nazuna_d3_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25360,
+        25660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=tOilK47tiEY"
+      ],
+      "speaker_check": "25627..25656sでなずな本人が「フルカスしていいって私ちょっと待ってって言っちゃった、わかんなかったから」と質問し「フルカスまではいいけどスワップダメ、V12にしないで」と確定する応答を確認（25488sのきゅぴハイエナ被害談は隣接する橘ひなのの発言と分離し除外）",
+      "note": "本人自動字幕で警察車両のフルカス可・V12スワップ禁止ルール確認を記録（隣接する橘ひなの発言は混入防止のため分離）"
+    },
+    {
+      "topic_id": "qpi_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6220,
+        6460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZmcD_rewe88"
+      ],
+      "speaker_check": "6241..6283sソロ解説「こんちゃんボスやん、ママさんギャング始まる、ボドがダメってことはロレさんとツルギもダメ」、6295..6460s関院長との往復「ギャルミルクの人ですよ」「おぎゃおぎゃ言ってたの懐かしい」「今回はカードになってます」を確認",
+      "note": "本人自動字幕で抽選結果実況と関優太院長とのギャルミルク談義を確認"
+    },
+    {
+      "topic_id": "qpi_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7760,
+        8000
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZmcD_rewe88"
+      ],
+      "speaker_check": "7822s「Kamitoギャングやるんだってことは」→Kamitoのゴーカート自警団回答、7943..7996s「セリーは心変わりの予定ないみたいですよ」→関院長「辞めるのかい君は、ボーナスも配れねえんだよ」とKamito視点(8945..9020s)突合で確認",
+      "note": "本人およびKamito視点突合で病院トークと関院長コントを確認"
+    },
+    {
+      "topic_id": "qpi_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18580,
+        18840
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZmcD_rewe88"
+      ],
+      "speaker_check": "18618s「治ってるよ枚数が嬉しい」、18629s「レギュラー先行はマジで熱い」、18640s「臨時収入入ったから今止まらん」、18651s「ジャンジャンバリバリ」、18733s「また1枚掛けでやっちゃった」と本人実戦を確認",
+      "note": "本人自動字幕でパチスロVCRチーター大連チャンを確認"
+    },
+    {
+      "topic_id": "qpi_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24020,
+        24360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZmcD_rewe88"
+      ],
+      "speaker_check": "24096s「変態が死んでるって誰だ変態って」、24117s「やっぱそうだと思ったよ」、24143..24150s「銀城さんが諦めて帰ったチーターハイエナして今1億プラス」、24174s「この3時間で初めて人起こしたかも、急げ閉店しちゃう」をKamito(25270s)・ミミ(25245s)視点と3点突合確認",
+      "note": "3視点突合で8127服屋蘇生出動・1億ハイエナ報告・ホール即帰還を確認"
+    },
+    {
+      "topic_id": "yura_d3_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1160,
+        1400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Tp8WfaHfXe0"
+      ],
+      "speaker_check": "1177s「こうやって人が入れ替わるんですね」、1268s客「カスタムして欲しいなす」に1281s「分かったなすよ」、1327s先輩「ゆらちゃんエクストラ5個お願い」→1359s「分かりました」、1394s「勉強になります」と新人接客を確認",
+      "note": "本人自動字幕で新人メカニック出勤とエクストラLv3カスタム対応を確認"
+    },
+    {
+      "topic_id": "yura_d3_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3240,
+        3480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Tp8WfaHfXe0"
+      ],
+      "speaker_check": "3289s「4002の花摘むとこに出張で修理して欲しいみたいな」、3309s「間違えて捕まったら面白い、私は修理してるだけなんです」、3352..3374s「ゴム・スクラップ・タイヤ・スパナ・プラスチック…とりあえず全部持ってく」と本人出動準備を確認",
+      "note": "本人自動字幕で4002花摘み場への出張修理依頼と素材確認を記録"
+    },
+    {
+      "topic_id": "yura_d3_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10480,
+        10720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Tp8WfaHfXe0"
+      ],
+      "speaker_check": "10493s「かんせるさんカフェ」、10509s「どんなイベントですか?」に対し来店客が10541..10689s「半グレ組織同士で抗争する」「10人で小型やって」「飲食店バトル」、10697s「かんせるさん乗ってみて」と接客と聞き役を確認",
+      "note": "本人自動字幕で来店客の半グレ抗争計画トークと車両接客を確認"
+    },
+    {
+      "topic_id": "yura_d3_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19840,
+        20100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Tp8WfaHfXe0"
+      ],
+      "speaker_check": "終盤ソロ振り返り独白(19867..20098s)で19903s「ちぐさくんの車カスタムもしたわ」、19943s「ゆいさんはゆらぎのことゆらぴって呼んでくれてた」、20046s「次のミッションは呼び方決まってない人に何て呼んでいいですかって聞く」と本人発話を一貫確認",
+      "note": "本人自動字幕でDay 3振り返りと次回呼び方ミッション宣言を確認"
+    }
+  ]
+}
