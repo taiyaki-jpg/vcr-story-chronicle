@@ -4,7 +4,7 @@
 
 ## 対象
 
-- Day 3のみ：`[2026-12-16T06:00:00+09:00, 2026-12-15T06:00:00+09:00)`
+- Day 3のみ：`[2026-12-15T06:00:00+09:00, 2026-12-16T06:00:00+09:00)`
 - 実行時点にかかわらず、既定の「直近に完了したDay」へ読み替えません。Day 4以降は対象外です。
 - まず `AGENTS.md` と `automation/DAILY_TASK.md` を読み、対象区間だけをこの明示指定で置き換えて、他の調査・照合・検証・成果物・失敗時ルールをすべて守ります。
 - 出発点として `automation/day3-2026-12-16-wip` ブランチの `reports/day3-2026-12-16.md` にある候補一覧を使えますが、候補は未検証です。採用は本人字幕・本人音声照合を通ったものだけです。
@@ -19,7 +19,7 @@
 ## 完了条件
 
 - Kamitoと柊ツルギを最優先にし、既存Day 1・Day 2を保持した累積 `data/summary.json`、同期した `data/summary_data.js`、`reports/day3-2026-12-16.md`、`reports/day3-2026-12-16.evidence.json` を完成させます。
-- 重複追加をせず、`tools/validate_summary.py --day 2 --evidence reports/day3-2026-12-16.evidence.json` がPASSしてから既定ブランチへpushします。
+- 重複追加をせず、`tools/validate_summary.py --day 3 --evidence reports/day3-2026-12-16.evidence.json` がPASSしてから既定ブランチへpushします。
 - 完了報告には、配信数、シーン数、事件数、Kamitoと柊ツルギの件数、不足・失敗、コミットを含めます。
 - これは手動再実行です。無人の毎朝自動実行が成功したとは報告しません。
 
