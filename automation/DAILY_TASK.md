@@ -117,6 +117,7 @@ YouTube自動字幕（`ja.json3`）およびWhisper ASRには**話者分離（�
 - トップレベル：`schema_version: 3`、`generated_at`、`server_start_date`、`roles`、`events`、`streams`
 - 配信：`id`、`platform`、`day`、`role_id`、`faction`、`character_name`、`channel`、`title`、`start_iso`、`duration`、`url`、`is_oshi`、`topics`
 - トピック：`id`、`time_str`、`seconds`、`heading`、`summary`、`role_id`、`event_id`、`involved`、`heat`、`tags`、`image`、`jump_url`
+- `image` は空欄にせず各配信の公式サムネイルURLを設定する（YouTube は `https://i.ytimg.com/vi/<id>/maxresdefault.jpg`、存在しない場合のみ `hqdefault.jpg`。Twitch は `tools/source_probe.py meta` の `thumbnail` または `thumb0-1280x720.jpg` の実在URL）。
 - 共有データなので `is_oshi` は全員 `false`。個人の推し・視聴済み等は各ブラウザに残ります。タイトルやファイル名に「特化」と書かず、ファイル名は `summary.json` のままです。
 - IDは全体で一意。トピックは配信内で時系列。`involved` は確認できた正規名だけ。
 - `generated_at` は実際の生成時刻（JST、タイムゾーン付き）。

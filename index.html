@@ -1704,6 +1704,32 @@
       `;
     }
 
+    function resolveTopicImage(stream, topic) {
+      const raw = String((topic && topic.image) || "").trim();
+      if (raw) return raw;
+      const pf = detectPlatform((topic && topic.jump_url) || (stream && stream.url), stream && stream.platform);
+      if (pf === "youtube") {
+        const ytId = extractYouTubeId(topic && topic.jump_url) || extractYouTubeId(stream && stream.url);
+        if (ytId) return `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`;
+      }
+      return "";
+    }
+
+    window.__handleThumbError = function (imgEl, compact) {
+      if (!imgEl) return;
+      const src = imgEl.getAttribute("src") || "";
+      if (!imgEl.dataset.fallbackTried && /\/maxresdefault\.jpg(\?|$)/i.test(src)) {
+        imgEl.dataset.fallbackTried = "1";
+        imgEl.src = src.replace(/\/maxresdefault\.jpg/i, "/hqdefault.jpg");
+        return;
+      }
+      if (compact) {
+        imgEl.parentElement.style.display = "none";
+      } else {
+        imgEl.parentElement.innerHTML = "<div class='w-full h-full flex flex-col items-center justify-center text-slate-400 text-xs p-3 text-center'><span>画像を読み込めません</span></div>";
+      }
+    };
+
     function renderTopicCard(stream, t, options = {}) {
       const { showChannelBadge = false } = options;
       const isBookmarked = Boolean(state.bookmarks[t.id]);
@@ -1715,7 +1741,8 @@
       const jumpUrl = t.jump_url && /^https?:\/\//i.test(t.jump_url)
         ? t.jump_url
         : buildJumpUrl(streamUrl, t.seconds || 0);
-      const hasImage = Boolean(t.image);
+      const thumbUrl = resolveTopicImage(stream, t);
+      const hasImage = Boolean(thumbUrl);
       const badgeColor = getStreamBadgeColor(stream.id);
       const effectiveRoleId = t.role_id || stream.role_id || "other";
       const isOverrideRole = Boolean(t.role_id && t.role_id !== stream.role_id);
@@ -1736,9 +1763,9 @@
                 ${hasImage ? `
                   <button type="button" data-lightbox-stream="${escapeHtml(stream.id)}" data-lightbox-id="${escapeHtml(t.id)}"
                     class="lightbox-trigger group relative block w-full aspect-video rounded-xl overflow-hidden bg-slate-100 border border-slate-200 focus:outline-none">
-                    <img src="${escapeHtml(t.image)}" alt="${escapeHtml(t.heading)}"
+                    <img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(t.heading)}" loading="lazy" decoding="async"
                       class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200 ${isSpoilerMasked ? "spoiler-blur" : ""}"
-                      onerror="this.parentElement.innerHTML='<div class=\\'w-full h-full flex flex-col items-center justify-center text-slate-400 text-xs p-3 text-center\\'><span>画像を読み込めません</span></div>'" />
+                      onerror="window.__handleThumbError(this, false)" />
                     <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-slate-900/80 text-white font-mono text-[11px] font-medium">
                       ${escapeHtml(t.time_str)}
                     </span>
@@ -2228,6 +2255,7 @@
                         const isWatched = Boolean(state.watched[topic.id]);
                         const masked = state.spoilerShield && !isWatched && !state.revealedSpoilers[topic.id];
                         const syncTargets = computeSyncPovs(stream, clock.sortKey);
+                        const povThumb = resolveTopicImage(stream, topic);
                         return `
                           <div class="rounded-xl border border-slate-200 bg-slate-50/40 p-3.5 flex flex-col justify-between gap-2.5 hover:border-slate-300 transition">
                             <div>
@@ -2247,10 +2275,10 @@
                               </div>
 
                               <div class="flex gap-3">
-                                ${topic.image ? `
+                                ${povThumb ? `
                                   <button type="button" data-lightbox-stream="${escapeHtml(stream.id)}" data-lightbox-id="${escapeHtml(topic.id)}"
                                     class="lightbox-trigger w-28 aspect-video rounded-lg overflow-hidden bg-slate-200 shrink-0 relative border border-slate-200">
-                                    <img src="${escapeHtml(topic.image)}" alt="${escapeHtml(topic.heading)}" class="w-full h-full object-cover ${masked ? "spoiler-blur" : ""}" />
+                                    <img src="${escapeHtml(povThumb)}" alt="${escapeHtml(topic.heading)}" loading="lazy" decoding="async" class="w-full h-full object-cover ${masked ? "spoiler-blur" : ""}" onerror="window.__handleThumbError(this, true)" />
                                   </button>
                                 ` : ""}
                                 <div class="min-w-0 flex-1">
@@ -3029,7 +3057,16 @@
       document.getElementById("lightboxTime").textContent = topic.time_str || "00:00:00";
       document.getElementById("lightboxHeading").textContent = topic.heading || "";
       document.getElementById("lightboxSummary").textContent = topic.summary || "";
-      document.getElementById("lightboxImg").src = topic.image || "";
+      const img = document.getElementById("lightboxImg");
+      delete img.dataset.fallbackTried;
+      img.onerror = () => {
+        const src = img.getAttribute("src") || "";
+        if (!img.dataset.fallbackTried && /\/maxresdefault\.jpg(\?|$)/i.test(src)) {
+          img.dataset.fallbackTried = "1";
+          img.src = src.replace(/\/maxresdefault\.jpg/i, "/hqdefault.jpg");
+        }
+      };
+      img.src = resolveTopicImage(stream, topic);
       const jumpUrl = topic.jump_url && /^https?:\/\//i.test(topic.jump_url)
         ? topic.jump_url
         : buildJumpUrl(stream.url, topic.seconds || 0);

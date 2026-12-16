@@ -93,7 +93,7 @@ def fetch_info(url: str) -> dict:
     slim = {k: info.get(k) for k in (
         "id", "title", "channel", "channel_id", "channel_url", "uploader", "uploader_id",
         "duration", "release_timestamp", "timestamp", "live_status", "was_live", "webpage_url",
-        "chapters")}
+        "thumbnail", "chapters")}
     slim["caption_langs"] = sorted((info.get("subtitles") or {}).keys())
     slim["auto_caption_ja"] = any(k.startswith("ja") for k in (info.get("automatic_captions") or {}))
     slim["heatmap_points"] = len(info.get("heatmap") or [])
@@ -109,6 +109,7 @@ def cmd_meta(args: argparse.Namespace) -> int:
     print(f"title={info.get('title')}")
     print(f"duration={hms(info['duration']) if info.get('duration') else None} ({info.get('duration')}s)")
     print(f"start={start or 'UNKNOWN (YouTube: try `chatstart`; never guess a round time)'}")
+    print(f"thumbnail={info.get('thumbnail')}")
     print(f"chapters={len(info.get('chapters') or [])} heatmap_points={info['heatmap_points']}")
     print(f"captions={info['caption_langs']} auto_ja={info['auto_caption_ja']}")
     return 0

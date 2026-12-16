@@ -221,6 +221,11 @@ def main() -> int:
             heat = topic.get("heat")
             if not isinstance(heat, (int, float)) or not 0 <= heat <= 100:
                 err(f"{tid}: heat must be 0..100")
+            image = str(topic.get("image") or "").strip()
+            if not image:
+                warnings.append(f"{tid}: image thumbnail URL is empty")
+            elif not (image.startswith("https://") or image.startswith("http://") or image.startswith("data:image/")):
+                err(f"{tid}: image must be an http(s) URL or data:image URI")
             if seconds and seconds % 1800 == 0:
                 warnings.append(f"{tid}: suspiciously round timestamp {hms(seconds)}; confirm it was directly verified")
 
