@@ -229,6 +229,55 @@ def main() -> int:
             if seconds and seconds % 1800 == 0:
                 warnings.append(f"{tid}: suspiciously round timestamp {hms(seconds)}; confirm it was directly verified")
 
+    # Anti-reward-hack gate (Day 5+; earlier Days predate it): an event must be
+    # one incident, not an all-night theme bucket.  Its displayed time_range
+    # must cover the real times of its topics, and the real span must fit in
+    # three hours.  Widening the label instead of splitting the event fails.
+    def clock_minutes(value: str) -> int | None:
+        m = re.fullmatch(r"(\d{1,2}):([0-5]\d)", value.strip())
+        if not m:
+            return None
+        h = int(m.group(1))
+        return (h + 24 if h < 6 else h) * 60 + int(m.group(2))
+
+    try:
+        y0, m0, d0 = map(int, str(data.get("server_start_date", "")).split("-"))
+        epoch = datetime(y0, m0, d0, 6, tzinfo=JST)
+    except Exception:
+        epoch = None
+    if epoch:
+        for event in events:
+            if not isinstance(event.get("day"), int) or event["day"] < 5:
+                continue
+            eid = event["id"]
+            members = []
+            for stream in streams:
+                try:
+                    start = datetime.fromisoformat(str(stream.get("start_iso", "")))
+                except ValueError:
+                    continue
+                for topic in stream.get("topics") or []:
+                    if topic.get("event_id") == eid and isinstance(topic.get("seconds"), int):
+                        anchor = epoch + timedelta(days=event["day"] - 1)
+                        real = start.astimezone(JST) + timedelta(seconds=topic["seconds"])
+                        members.append((stream.get("id"), (real - anchor).total_seconds() / 60 + 360))
+            if len(members) < 2 or len({x[0] for x in members}) < 2:
+                err(f"{eid}: multi-POV event needs topics from at least 2 streams")
+                continue
+            lo, hi = min(x[1] for x in members), max(x[1] for x in members)
+            if hi - lo > 180:
+                err(f"{eid}: real topic span is {hi - lo:.0f} min (>180); split theme buckets into incidents or drop event_id")
+            parts = re.split(r"[〜~\-]", str(event.get("time_range") or ""))
+            bounds = [clock_minutes(x) for x in parts] if len(parts) == 2 else [None]
+            if len(bounds) != 2 or None in bounds:
+                err(f"{eid}: time_range must be HH:MM〜HH:MM")
+            else:
+                a, b = bounds
+                if b < a:
+                    b += 1440
+                if lo < a - 15 or hi > b + 15:
+                    err(f"{eid}: topics fall outside displayed time_range {event.get('time_range')!r} (real span {lo:.0f}..{hi:.0f} clock-min)")
+
     day_topic_seconds: dict[str, int] = {}
     for stream in streams:
         if args.day is not None and stream.get("day") == args.day:
@@ -250,6 +299,10 @@ def main() -> int:
                     err(f"evidence missing {len(missing)} Day {args.day} topics: {sorted(missing)[:10]}")
                 if extra:
                     warnings.append(f"evidence has {len(extra)} ids not in Day {args.day} JSON")
+                checks = [str(r.get("speaker_check") or "").strip() for r in rows or []]
+                dup = sorted({c for c in checks if c and checks.count(c) > 1})
+                if dup:
+                    err(f"evidence speaker_check must be topic-specific, not copy-pasted ({len(dup)} duplicated text(s))")
                 for tid in day_topic_ids & set(by_id):
                     row = by_id[tid]
                     ver = row.get("verification")
@@ -281,6 +334,15 @@ def main() -> int:
                         anchors = row.get("offset_anchors")
                         if not isinstance(anchors, list) or len(anchors) < 3:
                             err(f"{tid}: verified_offset requires offset_anchors with >= 3 anchors")
+                        else:
+                            offsets = []
+                            for a in anchors:
+                                if all(isinstance(a.get(k), int) for k in ("target_seconds", "reference_seconds", "offset_seconds")):
+                                    if abs(a["target_seconds"] - a["reference_seconds"] - a["offset_seconds"]) > 1:
+                                        err(f"{tid}: offset anchor arithmetic does not hold: {a}")
+                                    offsets.append(a["offset_seconds"])
+                            if offsets and max(offsets) - min(offsets) > 2:
+                                err(f"{tid}: offset anchors disagree by {max(offsets) - min(offsets)}s (>2s)")
                     if not row.get("sources"):
                         err(f"{tid}: evidence sources are required")
                     if not str(row.get("note") or "").strip():

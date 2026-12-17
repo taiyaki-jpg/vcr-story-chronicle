@@ -9,3 +9,4 @@
 - `summarize_streams.py` is a legacy metadata/chapter/heatmap collector. Its output is unverified candidate data and must not overwrite the canonical dataset.
 - Shared data keeps every `is_oshi` value `false`; personal pins, watched state, memos, and mutes belong in each viewer's browser storage.
 - Preserve previous Days and unrelated changes. A partial rerun must not delete streams it did not research.
+- Daily runs must never modify `tools/validate_summary.py`, CI workflows, or the audit rules in `automation/DAILY_TASK.md` to make data pass. Fix or drop the data instead, and report validator bugs separately.
