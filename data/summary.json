@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T08:47:42+09:00",
+  "generated_at": "2026-12-22T08:54:31+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -938,6 +938,54 @@
         "gang"
       ],
       "heat": 85,
+      "tags": [
+        "飛行場襲撃",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day7_oilrig_buzz",
+      "day": 7,
+      "time_range": "18:10〜20:00",
+      "title": "フェンリル（赤）新犯罪「オイルリグ」実装への反応・情報収集",
+      "summary": "ぺいんと・葛葉・魔界ノりりむが新犯罪オイルリグの情報をチェックし、大型犯罪への意欲を高めた。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 85,
+      "tags": [
+        "オイルリグ",
+        "新犯罪",
+        "フェンリル"
+      ]
+    },
+    {
+      "id": "evt_day7_sr_cruiser",
+      "day": 7,
+      "time_range": "22:15〜23:10",
+      "title": "Snow Rabbit クルーザー（客船）強盗＆警察ヘリポートEMP防衛",
+      "summary": "伊波ライ・叢雲カゲツが22:30:11 JSTに出撃を確認。Kamito・兎咲ミミ・一ノ瀬うるは・渋谷ハル・叶・英リサが挑み、橘ひなの・花芽なずな・神成きゅぴら警察陣はヘリポートEMP防衛で応戦した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 90,
+      "tags": [
+        "クルーザー強盗",
+        "EMP",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day7_sr_airfield",
+      "day": 7,
+      "time_range": "01:05〜01:45",
+      "title": "Snow Rabbit 深夜の飛行場襲撃（Kamito・カゲツ・ミミ秒単位同期）",
+      "summary": "01:09:33〜36 JSTにKamito・叢雲カゲツ・兎咲ミミがギミック連携を同期。渋谷ハル・伊波ライ・一ノ瀬うるは・叶とともに激戦を駆け抜けた。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 88,
       "tags": [
         "飛行場襲撃",
         "SnowRabbit"
@@ -16141,6 +16189,973 @@
           ],
           "image": "https://i.ytimg.com/vi/7e4aPAVRpww/maxresdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=7e4aPAVRpww&t=18234s"
+        }
+      ]
+    },
+    {
+      "id": "yt_-ZaUEyzYY4s",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（プール清掃員）",
+      "character_name": "",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】１位故の焦燥感【Kamito】",
+      "start_iso": "2026-12-19T20:09:33+09:00",
+      "duration": "06:56:32",
+      "url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d7_01",
+          "time_str": "00:00:15",
+          "seconds": 15,
+          "heading": "「１位故の焦燥感」Day 7ログイン",
+          "summary": "プール清掃ランキング首位を背負いつつDay 7をスタート。周囲の動きを気にしながらもいつものテンションで街へ出た。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 74,
+          "tags": [
+            "プール清掃",
+            "オープニング"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=15s"
+        },
+        {
+          "id": "kamito_d7_02",
+          "time_str": "00:44:00",
+          "seconds": 2640,
+          "heading": "新武器アサルトライフル追加をチェック",
+          "summary": "本日のアプデで追加されたアサルトの話題を確認し、Snow Rabbitの装備・火力更新へ備えた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 78,
+          "tags": [
+            "アサルト",
+            "アプデ"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=2640s"
+        },
+        {
+          "id": "kamito_d7_03",
+          "time_str": "02:05:15",
+          "seconds": 7515,
+          "heading": "プール清掃ランキング1位・コイン差を確認",
+          "summary": "「1位51番コイン297枚」とランキング順位を確認し、首位の座を守る緊張感と焦燥感を噛みしめた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 82,
+          "tags": [
+            "プール清掃",
+            "ランキング1位"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=7515s"
+        },
+        {
+          "id": "kamito_d7_04",
+          "time_str": "02:33:25",
+          "seconds": 9205,
+          "heading": "Snow Rabbit クルーザー（客船）強盗へ突入",
+          "summary": "「このままクルーザー入っちゃっていいの？」と仲間と呼吸を合わせ、武器・ヘリを準備して客船強盗へ出撃した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "渋谷ハル",
+            "英リサ",
+            "叶"
+          ],
+          "heat": 87,
+          "tags": [
+            "クルーザー強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=9205s"
+        },
+        {
+          "id": "kamito_d7_05",
+          "time_str": "04:28:40",
+          "seconds": 16120,
+          "heading": "「やばい、右手に塩素とモップがつき始めた」迷言誕生",
+          "summary": "プール清掃のやり込みが極まり「右手に塩素とモップがつき始めた」「店長から塩素のコップ渡されて」とキレッキレの独白が飛び出した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 90,
+          "tags": [
+            "プール清掃",
+            "迷言"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=16120s"
+        },
+        {
+          "id": "kamito_d7_06",
+          "time_str": "05:00:02",
+          "seconds": 18002,
+          "heading": "深夜の飛行場襲撃「みみさんとリモ戦になりそう」",
+          "summary": "飛行場襲撃の局面で兎咲ミミとギミック・防衛の呼吸を合わせ、Snow Rabbit全員で激戦へ飛び込んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "叢雲カゲツ",
+            "渋谷ハル"
+          ],
+          "heat": 86,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=18002s"
+        },
+        {
+          "id": "kamito_d7_07",
+          "time_str": "05:45:28",
+          "seconds": 20728,
+          "heading": "プール清掃「本腰入れないとスキルツリー見れない可能性」",
+          "summary": "強盗の合間にもプール清掃の進捗を気にし、「本腰入れないとスキルツリー見れない可能性が出てくる」と焦燥感を吐露した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 83,
+          "tags": [
+            "プール清掃",
+            "スキルツリー"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=20728s"
+        },
+        {
+          "id": "kamito_d7_08",
+          "time_str": "06:15:03",
+          "seconds": 22503,
+          "heading": "終盤もプール清掃＆メカニックカスタム談義",
+          "summary": "深夜の締めでもプール清掃とカスタム相談（「カスタムするよって言ってるじゃん」）を交えてDay 7を走り抜けた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "紫宮るな"
+          ],
+          "heat": 79,
+          "tags": [
+            "プール清掃",
+            "メカニック"
+          ],
+          "image": "https://i.ytimg.com/vi/-ZaUEyzYY4s/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-ZaUEyzYY4s&t=22503s"
+        }
+      ]
+    },
+    {
+      "id": "yt_a71mH-RhRsk",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（ボス）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#07 ギャンブルはまだできませｎ【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-19T17:59:19+09:00",
+      "duration": "09:03:13",
+      "url": "https://www.youtube.com/watch?v=a71mH-RhRsk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d7_01",
+          "time_str": "04:35:29",
+          "seconds": 16529,
+          "heading": "クルーザー強盗出撃「大好き、クルーザー」",
+          "summary": "Snow Rabbitボスとしてクルーザー強盗を楽しみながら出撃し、チームを率いた。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 83,
+          "tags": [
+            "クルーザー強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/a71mH-RhRsk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=a71mH-RhRsk&t=16529s"
+        },
+        {
+          "id": "mimi_d7_02",
+          "time_str": "07:10:16",
+          "seconds": 25816,
+          "heading": "深夜の飛行場襲撃でギミック対応",
+          "summary": "Kamito・叢雲カゲツと同時刻（01:09 JST）にギミック・連携を進めて飛行場襲撃に挑んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "叢雲カゲツ"
+          ],
+          "heat": 82,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/a71mH-RhRsk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=a71mH-RhRsk&t=25816s"
+        }
+      ]
+    },
+    {
+      "id": "yt_0bcaqY84HrA",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】えーこちらすでにダウン済。【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-19T19:29:56+09:00",
+      "duration": "07:32:48",
+      "url": "https://www.youtube.com/watch?v=0bcaqY84HrA",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d7_01",
+          "time_str": "03:05:30",
+          "seconds": 11130,
+          "heading": "クルーザー強盗で「サーマル見ると味方と敵わかんなくなる」",
+          "summary": "上空・周囲のサーマル視認の難しさを共有しつつクルーザー強盗へ参戦した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 82,
+          "tags": [
+            "クルーザー強盗",
+            "サーマル"
+          ],
+          "image": "https://i.ytimg.com/vi/0bcaqY84HrA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0bcaqY84HrA&t=11130s"
+        },
+        {
+          "id": "uruha_d7_02",
+          "time_str": "06:07:25",
+          "seconds": 22045,
+          "heading": "深夜の飛行場襲撃でダウン・生存報告",
+          "summary": "激戦の中で「人ダウンしてるかも、生きてる」と無線報告しながら粘り強く戦った。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito"
+          ],
+          "heat": 80,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/0bcaqY84HrA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0bcaqY84HrA&t=22045s"
+        }
+      ]
+    },
+    {
+      "id": "yt_KgtR8rCmS8U",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（副ボス）",
+      "character_name": "",
+      "channel": "英リサ.Hanabusa Lisa",
+      "title": "【VCR STORY】アサルト追加されたって　# ６ 【ぶいすぽっ！/英リサ】",
+      "start_iso": "2026-12-19T22:51:01+09:00",
+      "duration": "04:11:12",
+      "url": "https://www.youtube.com/watch?v=KgtR8rCmS8U",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lisa_d7_01",
+          "time_str": "00:02:45",
+          "seconds": 165,
+          "heading": "クルーザー強盗へ即合流「海側と浜側お願い」",
+          "summary": "22:51ログイン直後にクルーザー強盗の配置（海側・浜側）を確認してSnow Rabbitへ合流した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "英リサ",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 83,
+          "tags": [
+            "クルーザー強盗",
+            "途中合流"
+          ],
+          "image": "https://i.ytimg.com/vi/KgtR8rCmS8U/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=KgtR8rCmS8U&t=165s"
+        },
+        {
+          "id": "lisa_d7_02",
+          "time_str": "00:08:55",
+          "seconds": 535,
+          "heading": "新武器アサルトライフルの所持確認",
+          "summary": "タイトル通り追加されたアサルトライフルについて仲間と確認しながら戦力を整えた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "英リサ"
+          ],
+          "heat": 78,
+          "tags": [
+            "アサルト",
+            "装備"
+          ],
+          "image": "https://i.ytimg.com/vi/KgtR8rCmS8U/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=KgtR8rCmS8U&t=535s"
+        }
+      ]
+    },
+    {
+      "id": "yt_0isl3hpMQ98",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】配置ってどうやって考えんねん！！！ VCR STORY Day7【GTA Ⅴ】",
+      "start_iso": "2026-12-19T18:00:58+09:00",
+      "duration": "10:30:28",
+      "url": "https://www.youtube.com/watch?v=0isl3hpMQ98",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibu_d7_01",
+          "time_str": "04:30:26",
+          "seconds": 16226,
+          "heading": "クルーザー強盗前に「配置って決まってる？」相談",
+          "summary": "「配置ってどうやって考えんねん！」のタイトル通り、クルーザー強盗の役割分担を仲間と相談した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "叢雲カゲツ"
+          ],
+          "heat": 81,
+          "tags": [
+            "クルーザー強盗",
+            "配置相談"
+          ],
+          "image": "https://i.ytimg.com/vi/0isl3hpMQ98/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0isl3hpMQ98&t=16226s"
+        },
+        {
+          "id": "shibu_d7_02",
+          "time_str": "07:08:33",
+          "seconds": 25713,
+          "heading": "深夜の飛行場襲撃でも「いろんな配置を試したい」",
+          "summary": "飛行場襲撃でも積極的な配置の試行錯誤を続け、チーム戦力を高めた。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "叢雲カゲツ"
+          ],
+          "heat": 80,
+          "tags": [
+            "飛行場襲撃",
+            "配置"
+          ],
+          "image": "https://i.ytimg.com/vi/0isl3hpMQ98/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0isl3hpMQ98&t=25713s"
+        }
+      ]
+    },
+    {
+      "id": "yt_TUT0206b-dQ",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "伊波ライ / Inami Rai【にじさんじ】",
+      "title": "【 VCR STORY 】#6 我々はクルーザーを占領する【 伊波ライ / にじさんじ 】",
+      "start_iso": "2026-12-19T18:01:56+09:00",
+      "duration": "08:59:42",
+      "url": "https://www.youtube.com/watch?v=TUT0206b-dQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "inami_d7_01",
+          "time_str": "04:28:15",
+          "seconds": 16095,
+          "heading": "クルーザー強盗「車いらないよね」22:30出撃",
+          "summary": "叢雲カゲツと同時刻（22:30:11 JST）に出撃を確認し、「我々はクルーザーを占領する」の意気込みで突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "伊波ライ",
+            "叢雲カゲツ",
+            "Kamito"
+          ],
+          "heat": 83,
+          "tags": [
+            "クルーザー強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/TUT0206b-dQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=TUT0206b-dQ&t=16095s"
+        },
+        {
+          "id": "inami_d7_02",
+          "time_str": "07:20:11",
+          "seconds": 26411,
+          "heading": "深夜の飛行場襲撃で警察増援を警戒",
+          "summary": "「警察が来るみたい」と周囲の状況を報告しつつ飛行場防衛・戦闘へ参加した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "伊波ライ",
+            "Kamito"
+          ],
+          "heat": 79,
+          "tags": [
+            "飛行場襲撃",
+            "警察警戒"
+          ],
+          "image": "https://i.ytimg.com/vi/TUT0206b-dQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=TUT0206b-dQ&t=26411s"
+        }
+      ]
+    },
+    {
+      "id": "yt_E2Oo6p-luzE",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】SnowRabbitで悪いことするぞ day7【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-19T18:02:16+09:00",
+      "duration": "09:01:22",
+      "url": "https://www.youtube.com/watch?v=E2Oo6p-luzE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d7_01",
+          "time_str": "04:27:55",
+          "seconds": 16075,
+          "heading": "クルーザー強盗出撃を伊波ライと同時確認",
+          "summary": "「クルーザーだから車いらないよね」と22:30:11 JSTに出撃準備を整え、海からの作戦へ出た。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "叢雲カゲツ",
+            "伊波ライ",
+            "Kamito"
+          ],
+          "heat": 82,
+          "tags": [
+            "クルーザー強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/E2Oo6p-luzE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=E2Oo6p-luzE&t=16075s"
+        },
+        {
+          "id": "kagetsu_d7_02",
+          "time_str": "07:07:20",
+          "seconds": 25640,
+          "heading": "飛行場襲撃「みみさんとリモ戦になりそう」",
+          "summary": "Kamitoと3秒差（01:09:36 JST）で飛行場襲撃の展開を共有し、Snow Rabbit全員で突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "叢雲カゲツ",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 82,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/E2Oo6p-luzE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=E2Oo6p-luzE&t=25640s"
+        }
+      ]
+    },
+    {
+      "id": "yt_lAwzNYq4T9w",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃7 利益確定 | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-19T20:52:22+09:00",
+      "duration": "06:09:00",
+      "url": "https://www.youtube.com/watch?v=lAwzNYq4T9w",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d7_01",
+          "time_str": "02:08:05",
+          "seconds": 7685,
+          "heading": "クルーザー強盗の陸脱出ルートを確認",
+          "summary": "「クルーザー乗って陸に突っ込んでガレージから車出して逃げる」と離脱プランを確認した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "叶",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 83,
+          "tags": [
+            "クルーザー強盗",
+            "離脱プラン"
+          ],
+          "image": "https://i.ytimg.com/vi/lAwzNYq4T9w/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=lAwzNYq4T9w&t=7685s"
+        },
+        {
+          "id": "kanae_d7_02",
+          "time_str": "04:37:54",
+          "seconds": 16674,
+          "heading": "深夜の飛行場襲撃「警察近い、海気をつけて」",
+          "summary": "迫る警察部隊を警戒しながら海側の動きを無線共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day7_sr_airfield",
+          "involved": [
+            "叶",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 81,
+          "tags": [
+            "飛行場襲撃",
+            "警戒"
+          ],
+          "image": "https://i.ytimg.com/vi/lAwzNYq4T9w/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=lAwzNYq4T9w&t=16674s"
+        }
+      ]
+    },
+    {
+      "id": "yt_nupbNZgkykU",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】おそめ【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-19T22:55:44+09:00",
+      "duration": "06:15:13",
+      "url": "https://www.youtube.com/watch?v=nupbNZgkykU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d7_01",
+          "time_str": "00:05:43",
+          "seconds": 343,
+          "heading": "クルーザー強盗対応：ヘリポートでEMP防衛",
+          "summary": "遅めのログイン直後にクルーザー強盗へ急行し、「ヘリポートでEMP使って止められて」と空中防衛の攻防を報告した。",
+          "role_id": "police",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "Kamito"
+          ],
+          "heat": 86,
+          "tags": [
+            "クルーザー強盗",
+            "EMP",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/nupbNZgkykU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nupbNZgkykU&t=343s"
+        },
+        {
+          "id": "hinano_d7_02",
+          "time_str": "01:40:22",
+          "seconds": 6022,
+          "heading": "花芽なずなのヘリ操縦を大絶賛「マジヘリうますぎ」",
+          "summary": "深夜の空中戦でなずなの巧みなヘリ操作を「マジヘリうますぎ」と称賛しながら連携した。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな"
+          ],
+          "heat": 84,
+          "tags": [
+            "警察ヘリ",
+            "連携"
+          ],
+          "image": "https://i.ytimg.com/vi/nupbNZgkykU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nupbNZgkykU&t=6022s"
+        }
+      ]
+    },
+    {
+      "id": "yt_eKTBkkO_sqk",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "花芽なずな / Nazuna Kaga",
+      "title": "【VCR STORY】毎日ヘリ。【ぶいすぽ/花芽なずな】",
+      "start_iso": "2026-12-19T19:23:39+09:00",
+      "duration": "10:25:28",
+      "url": "https://www.youtube.com/watch?v=eKTBkkO_sqk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "nazuna_d7_01",
+          "time_str": "03:24:36",
+          "seconds": 12276,
+          "heading": "クルーザー強盗でEMP連携対応",
+          "summary": "橘ひなのと同じくクルーザー強盗の警察ヘリ戦線でEMPを駆使して対応した。",
+          "role_id": "police",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "クルーザー強盗",
+            "EMP"
+          ],
+          "image": "https://i.ytimg.com/vi/eKTBkkO_sqk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eKTBkkO_sqk&t=12276s"
+        },
+        {
+          "id": "nazuna_d7_02",
+          "time_str": "04:26:47",
+          "seconds": 16007,
+          "heading": "終盤も「ヘリ出します」と10時間超の連続フライト",
+          "summary": "タイトル「毎日ヘリ。」の通り深夜まで休む間もなくヘリを出動させ続けた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "花芽なずな"
+          ],
+          "heat": 80,
+          "tags": [
+            "警察ヘリ",
+            "長時間勤務"
+          ],
+          "image": "https://i.ytimg.com/vi/eKTBkkO_sqk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=eKTBkkO_sqk&t=16007s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Qdexo5fTyTM",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】昨日のコヴァ高・・たのしかったなぁ・・💰【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-19T18:01:24+09:00",
+      "duration": "09:00:29",
+      "url": "https://www.youtube.com/watch?v=Qdexo5fTyTM",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d7_01",
+          "time_str": "00:05:15",
+          "seconds": 315,
+          "heading": "パチスロ総額の振り返り「いくら負けてるんだろう？」",
+          "summary": "冒頭からパチスロ累計負け額に頭を抱えつつ、コヴァ高の思い出話を交えて勤務へ向かった。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "神成きゅぴ"
+          ],
+          "heat": 77,
+          "tags": [
+            "パチスロ",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/Qdexo5fTyTM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Qdexo5fTyTM&t=315s"
+        },
+        {
+          "id": "qpi_d7_02",
+          "time_str": "04:10:29",
+          "seconds": 15029,
+          "heading": "クルーザー強盗対応の警察側連携",
+          "summary": "クルーザー戦線の合流状況を確認しつつ警察として出動した。",
+          "role_id": "police",
+          "event_id": "evt_day7_sr_cruiser",
+          "involved": [
+            "神成きゅぴ",
+            "橘ひなの"
+          ],
+          "heat": 78,
+          "tags": [
+            "クルーザー強盗",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/Qdexo5fTyTM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Qdexo5fTyTM&t=15029s"
+        }
+      ]
+    },
+    {
+      "id": "yt_0ncS8-DYk9c",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "紫宮るな /shinomiya runa",
+      "title": "【 VCR STORY 】また鼻水生活になった【 ぶいすぽっ！/紫宮るな 】",
+      "start_iso": "2026-12-19T18:16:57+09:00",
+      "duration": "08:44:43",
+      "url": "https://www.youtube.com/watch?v=0ncS8-DYk9c",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "runa_d7_01",
+          "time_str": "00:01:53",
+          "seconds": 113,
+          "heading": "鼻水生活の嘆きからメカニック出勤",
+          "summary": "体調ネタで笑いを取りながらメカニック業務をスタートさせた。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 74,
+          "tags": [
+            "メカニック",
+            "オープニング"
+          ],
+          "image": "https://i.ytimg.com/vi/0ncS8-DYk9c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0ncS8-DYk9c&t=113s"
+        },
+        {
+          "id": "runa_d7_02",
+          "time_str": "05:02:19",
+          "seconds": 18139,
+          "heading": "混戦エリアでの出張修理リクエスト対応",
+          "summary": "「修理お願いします、援護して」と緊迫する現場の修理対応もこなした。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 78,
+          "tags": [
+            "メカニック",
+            "出張修理"
+          ],
+          "image": "https://i.ytimg.com/vi/0ncS8-DYk9c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0ncS8-DYk9c&t=18139s"
+        }
+      ]
+    },
+    {
+      "id": "yt_EspBG5pSoXs",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】ロスサントスの街をイグナスでビュ～～ン【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-19T18:04:14+09:00",
+      "duration": "09:00:02",
+      "url": "https://www.youtube.com/watch?v=EspBG5pSoXs",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d7_01",
+          "time_str": "00:01:05",
+          "seconds": 65,
+          "heading": "念願のイグナス納車「イグナスレッツゴー！」",
+          "summary": "「ロスサントスの街をイグナスでビュ～～ン」のタイトル通り、愛車イグナスでテンション高くスタートした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 84,
+          "tags": [
+            "イグナス",
+            "納車"
+          ],
+          "image": "https://i.ytimg.com/vi/EspBG5pSoXs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=EspBG5pSoXs&t=65s"
+        },
+        {
+          "id": "lauren_d7_02",
+          "time_str": "04:26:57",
+          "seconds": 16017,
+          "heading": "新犯罪オイルリグへの興味＆街中ヘリの難しさを実感",
+          "summary": "「オイルリグやりてえ」と新大型犯罪への意欲を語りつつ、宝石店周辺の街中ヘリ操作の難しさを振り返った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 81,
+          "tags": [
+            "オイルリグ",
+            "ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/EspBG5pSoXs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=EspBG5pSoXs&t=16017s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3xGbfksoM9c",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "Kuzuha Channel",
+      "title": "【VCR STORY】ナッツオイルリグ【GTA】#5",
+      "start_iso": "2026-12-19T18:36:49+09:00",
+      "duration": "08:29:58",
+      "url": "https://www.youtube.com/watch?v=3xGbfksoM9c",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kuzuha_d7_01",
+          "time_str": "00:02:53",
+          "seconds": 173,
+          "heading": "新犯罪「ナッツオイルリグ」の情報をチェック",
+          "summary": "タイトル通り話題の新犯罪オイルリグについて開始直後から仲間と情報を集めた。",
+          "role_id": "gang",
+          "event_id": "evt_day7_oilrig_buzz",
+          "involved": [
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ"
+          ],
+          "heat": 85,
+          "tags": [
+            "オイルリグ",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/3xGbfksoM9c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3xGbfksoM9c&t=173s"
+        }
+      ]
+    },
+    {
+      "id": "yt_EAGSkjntn1w",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗DAY7 : 今日も大型犯罪するぞッ！！！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-19T19:00:29+09:00",
+      "duration": "08:06:31",
+      "url": "https://www.youtube.com/watch?v=EAGSkjntn1w",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d7_01",
+          "time_str": "00:53:53",
+          "seconds": 3233,
+          "heading": "次の大型としてオイルリグを話題に",
+          "summary": "赤ギャングメンバーと「次オイルリグがどうちゃら」と大型犯罪の計画を語り合った。",
+          "role_id": "gang",
+          "event_id": "evt_day7_oilrig_buzz",
+          "involved": [
+            "魔界ノりりむ",
+            "葛葉",
+            "ぺいんと"
+          ],
+          "heat": 82,
+          "tags": [
+            "オイルリグ",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/EAGSkjntn1w/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=EAGSkjntn1w&t=3233s"
+        }
+      ]
+    },
+    {
+      "id": "yt_xFHaGtyYedw",
+      "platform": "youtube",
+      "day": 7,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】新しい犯罪が…く…? DAY.7【ぺいんと】",
+      "start_iso": "2026-12-19T18:01:23+09:00",
+      "duration": "09:05:15",
+      "url": "https://www.youtube.com/watch?v=xFHaGtyYedw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d7_01",
+          "time_str": "00:09:20",
+          "seconds": 560,
+          "heading": "新犯罪オイルリグ実装に反応「いや、オイルリグマジか」",
+          "summary": "「新しい犯罪が来る」と沸きながらオイルリグ実装情報をチェックしてテンションを上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day7_oilrig_buzz",
+          "involved": [
+            "ぺいんと",
+            "葛葉",
+            "魔界ノりりむ"
+          ],
+          "heat": 84,
+          "tags": [
+            "オイルリグ",
+            "新犯罪"
+          ],
+          "image": "https://i.ytimg.com/vi/xFHaGtyYedw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xFHaGtyYedw&t=560s"
         }
       ]
     }

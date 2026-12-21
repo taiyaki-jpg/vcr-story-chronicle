@@ -1,0 +1,464 @@
+{
+  "day": 7,
+  "window_jst": [
+    "2026-12-19T06:00:00+09:00",
+    "2026-12-20T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_01@00:00:15] かみと-KamitoChannel- Kamito本人の冒頭挨拶を確認 — 逐語抜粋: 15s「どうも皆さんおはようございます。」",
+      "note": "Kamito本人の冒頭挨拶を確認"
+    },
+    {
+      "topic_id": "kamito_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2540,
+        2760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_02@00:44:00] かみと-KamitoChannel- Kamito本人のアサルト言及字幕を確認 — 逐語抜粋: 2640s「あ、なんかあのアサルト」",
+      "note": "Kamito本人のアサルト言及字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d7_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7420,
+        7640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_03@02:05:15] かみと-KamitoChannel- Kamito本人の順位確認字幕を確認 — 逐語抜粋: 7515s「1位51番コインブー297枚。第2位」",
+      "note": "Kamito本人の順位確認字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d7_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9100,
+        9340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_04@02:33:25] かみと-KamitoChannel- Kamito本人のクルーザー突入字幕を確認 — 逐語抜粋: 9205s「これもこのままクルーザー入っちゃっていいの?」",
+      "note": "Kamito本人のクルーザー突入字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d7_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16020,
+        16240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_05@04:28:40] かみと-KamitoChannel- Kamito本人の迷言字幕を確認 — 逐語抜粋: 16120s「やばい。右手に演素とモップがつき始めた」",
+      "note": "Kamito本人の迷言字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d7_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17900,
+        18120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_06@05:00:02] かみと-KamitoChannel- Kamito本人の飛行場無線を確認（カゲツ視点と3秒差一致） — 逐語抜粋: 18000s「みさんとリモ戦になりそう。」 / 18002s「ギミックすればいい。」",
+      "note": "Kamito本人の飛行場無線を確認（カゲツ視点と3秒差一致）"
+    },
+    {
+      "topic_id": "kamito_d7_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20640,
+        20860
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_07@05:45:28] かみと-KamitoChannel- Kamito本人の焦点独白を確認 — 逐語抜粋: 20728s「プール清楚ね、本越し入れないとね、」 / 20731s「スキルツリー見れない可能性が出てくる」",
+      "note": "Kamito本人の焦点独白を確認"
+    },
+    {
+      "topic_id": "kamito_d7_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22400,
+        22620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-ZaUEyzYY4s"
+      ],
+      "speaker_check": "[kamito_d7_08@06:15:03] かみと-KamitoChannel- Kamito本人の終盤会話を確認 — 逐語抜粋: 22503s「今ね、プール製造してる。」 / 22505s「あ、オッケー。俺メカニックにいんねんけどさ。」",
+      "note": "Kamito本人の終盤会話を確認"
+    },
+    {
+      "topic_id": "mimi_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16420,
+        16640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=a71mH-RhRsk"
+      ],
+      "speaker_check": "[mimi_d7_01@04:35:29] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人のクルーザー出撃字幕を確認 — 逐語抜粋: 16529s「え、クルーザー楽しみ。大好き。クルーザー。」",
+      "note": "兎咲ミミ本人のクルーザー出撃字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25720,
+        25940
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=a71mH-RhRsk"
+      ],
+      "speaker_check": "[mimi_d7_02@07:10:16] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の飛行場字幕を確認 — 逐語抜粋: 25816s「あ、ギミックすればいい。」",
+      "note": "兎咲ミミ本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11040,
+        11260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0bcaqY84HrA"
+      ],
+      "speaker_check": "[uruha_d7_01@03:05:30] 一ノ瀬うるは 一ノ瀬うるは本人のクルーザー字幕を確認 — 逐語抜粋: 11130s「これね、クルーザーのデサーマル見ると味方と敵わかんなくなるんだよね。」",
+      "note": "一ノ瀬うるは本人のクルーザー字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21960,
+        22160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0bcaqY84HrA"
+      ],
+      "speaker_check": "[uruha_d7_02@06:07:25] 一ノ瀬うるは 一ノ瀬うるは本人の飛行場字幕を確認 — 逐語抜粋: 22045s「人ダウンしてるかも。無理だ。生きてる。」",
+      "note": "一ノ瀬うるは本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "lisa_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        80,
+        280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=KgtR8rCmS8U"
+      ],
+      "speaker_check": "[lisa_d7_01@00:02:45] 英リサ.Hanabusa Lisa 英リサ本人のクルーザー合流字幕を確認 — 逐語抜粋: 165s「え、じゃあ海側と浜川ではい、お願いします。路がね。」",
+      "note": "英リサ本人のクルーザー合流字幕を確認"
+    },
+    {
+      "topic_id": "lisa_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        440,
+        660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=KgtR8rCmS8U"
+      ],
+      "speaker_check": "[lisa_d7_02@00:08:55] 英リサ.Hanabusa Lisa 英リサ本人のアサルト言及を確認 — 逐語抜粋: 535s「、アサルトライフル持ってる?」",
+      "note": "英リサ本人のアサルト言及を確認"
+    },
+    {
+      "topic_id": "shibu_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16120,
+        16340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0isl3hpMQ98"
+      ],
+      "speaker_check": "[shibu_d7_01@04:30:26] 渋谷ハル 渋谷ハル本人の配置相談字幕を確認 — 逐語抜粋: 16226s「シかさんとは春僕の配置って決まってる?」",
+      "note": "渋谷ハル本人の配置相談字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25620,
+        25840
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0isl3hpMQ98"
+      ],
+      "speaker_check": "[shibu_d7_02@07:08:33] 渋谷ハル 渋谷ハル本人の飛行場字幕を確認 — 逐語抜粋: 25710s「本当に」 / 25713s「ちょっとろんな配置を試してみたいなと。」 / 25715s「え、私どこ?」",
+      "note": "渋谷ハル本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "inami_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16000,
+        16200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TUT0206b-dQ"
+      ],
+      "speaker_check": "[inami_d7_01@04:28:15] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人のクルーザー出撃字幕を確認 — 逐語抜粋: 16095s「はいはいはいはい。クルーザーだから車いらないよね。」",
+      "note": "伊波ライ本人のクルーザー出撃字幕を確認"
+    },
+    {
+      "topic_id": "inami_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26320,
+        26540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=TUT0206b-dQ"
+      ],
+      "speaker_check": "[inami_d7_02@07:20:11] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の飛行場字幕を確認 — 逐語抜粋: 26411s「警察が来るみたい。この後」",
+      "note": "伊波ライ本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15980,
+        16180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=E2Oo6p-luzE"
+      ],
+      "speaker_check": "[kagetsu_d7_01@04:27:55] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人のクルーザー字幕を確認 — 逐語抜粋: 16075s「クルーザーだから車いらないよね。」",
+      "note": "叢雲カゲツ本人のクルーザー字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25540,
+        25760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=E2Oo6p-luzE"
+      ],
+      "speaker_check": "[kagetsu_d7_02@07:07:20] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の飛行場字幕を確認 — 逐語抜粋: 25640s「耳みさんとリモ戦になりそう。」",
+      "note": "叢雲カゲツ本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7580,
+        7800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=lAwzNYq4T9w"
+      ],
+      "speaker_check": "[kanae_d7_01@02:08:05] Kanae Channel 叶本人のクルーザー離脱字幕を確認 — 逐語抜粋: 7685s「あのクルーザー乗って陸に突っ込んでガレージから車出して逃げるやつかな?」",
+      "note": "叶本人のクルーザー離脱字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16580,
+        16800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=lAwzNYq4T9w"
+      ],
+      "speaker_check": "[kanae_d7_02@04:37:54] Kanae Channel 叶本人の飛行場字幕を確認 — 逐語抜粋: 16674s「警察近い。多分海気をつけて。」",
+      "note": "叶本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "hinano_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        240,
+        460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nupbNZgkykU"
+      ],
+      "speaker_check": "[hinano_d7_01@00:05:43] 橘ひなの / Hinano Tachibana 橘ひなの本人のクルーザーEMP無線を確認 — 逐語抜粋: 343s「ヘリポートでEMP使って止められて」",
+      "note": "橘ひなの本人のクルーザーEMP無線を確認"
+    },
+    {
+      "topic_id": "hinano_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5920,
+        6140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nupbNZgkykU"
+      ],
+      "speaker_check": "[hinano_d7_02@01:40:22] 橘ひなの / Hinano Tachibana 橘ひなの本人の賞賛無線を確認 — 逐語抜粋: 6022s「い、マジヘリうますぎ。ナズピあるあるあるあるあるあるあるある。バタフライって名前じゃないけど」",
+      "note": "橘ひなの本人の賞賛無線を確認"
+    },
+    {
+      "topic_id": "nazuna_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12180,
+        12400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=eKTBkkO_sqk"
+      ],
+      "speaker_check": "[nazuna_d7_01@03:24:36] 花芽なずな / Nazuna Kaga 花芽なずな本人のEMP無線を確認 — 逐語抜粋: 12276s「EMP」",
+      "note": "花芽なずな本人のEMP無線を確認"
+    },
+    {
+      "topic_id": "nazuna_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15900,
+        16120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=eKTBkkO_sqk"
+      ],
+      "speaker_check": "[nazuna_d7_02@04:26:47] 花芽なずな / Nazuna Kaga 花芽なずな本人の出動字幕を確認 — 逐語抜粋: 16007s「ヘリ出します。」",
+      "note": "花芽なずな本人の出動字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        220,
+        440
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Qdexo5fTyTM"
+      ],
+      "speaker_check": "[qpi_d7_01@00:05:15] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の冒頭字幕を確認 — 逐語抜粋: 315s「マジか。長パチスロでいくら負けてるんだろう?総額。」",
+      "note": "神成きゅぴ本人の冒頭字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14920,
+        15140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Qdexo5fTyTM"
+      ],
+      "speaker_check": "[qpi_d7_02@04:10:29] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の対応字幕を確認 — 逐語抜粋: 15029s「警察に聞いても迷ってたわ。さん」",
+      "note": "神成きゅぴ本人の対応字幕を確認"
+    },
+    {
+      "topic_id": "runa_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20,
+        220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0ncS8-DYk9c"
+      ],
+      "speaker_check": "[runa_d7_01@00:01:53] 紫宮るな /shinomiya runa 紫宮るな本人の冒頭字幕を確認 — 逐語抜粋: 113s「鼻水がえすぎて」",
+      "note": "紫宮るな本人の冒頭字幕を確認"
+    },
+    {
+      "topic_id": "runa_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18040,
+        18260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0ncS8-DYk9c"
+      ],
+      "speaker_check": "[runa_d7_02@05:02:19] 紫宮るな /shinomiya runa 紫宮るな本人の修理字幕を確認 — 逐語抜粋: 18139s「修理お願いします。援護して。」",
+      "note": "紫宮るな本人の修理字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=EspBG5pSoXs"
+      ],
+      "speaker_check": "[lauren_d7_01@00:01:05] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の冒頭納車字幕を確認 — 逐語抜粋: 65s「イグナスレッツゴー。」",
+      "note": "ローレン本人の冒頭納車字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d7_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15920,
+        16140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=EspBG5pSoXs"
+      ],
+      "speaker_check": "[lauren_d7_02@04:26:57] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の意欲字幕を確認 — 逐語抜粋: 16017s「うわ、オイルリグやりてえ。え、てか宝石のあの街中ヘリー結構むずいね。ビ」",
+      "note": "ローレン本人の意欲字幕を確認"
+    },
+    {
+      "topic_id": "kuzuha_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        80,
+        280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3xGbfksoM9c"
+      ],
+      "speaker_check": "[kuzuha_d7_01@00:02:53] Kuzuha Channel 葛葉本人のオイルリグ言及を確認 — 逐語抜粋: 173s「夏オイルリグじゃないの?」",
+      "note": "葛葉本人のオイルリグ言及を確認"
+    },
+    {
+      "topic_id": "ririmu_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3140,
+        3360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=EAGSkjntn1w"
+      ],
+      "speaker_check": "[ririmu_d7_01@00:53:53] 魔界ノりりむ 魔界ノりりむ本人のオイルリグ言及を確認 — 逐語抜粋: 3233s「次オイルリグがどうちゃらこうらっすよね。」",
+      "note": "魔界ノりりむ本人のオイルリグ言及を確認"
+    },
+    {
+      "topic_id": "peinto_d7_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        460,
+        680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xFHaGtyYedw"
+      ],
+      "speaker_check": "[peinto_d7_01@00:09:20] ぺいんと ぺいんと本人のオイルリグ反応を確認 — 逐語抜粋: 560s「いや、オイルリグマジか。」",
+      "note": "ぺいんと本人のオイルリグ反応を確認"
+    }
+  ]
+}
