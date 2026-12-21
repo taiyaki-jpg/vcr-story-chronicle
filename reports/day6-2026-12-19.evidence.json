@@ -1,0 +1,555 @@
+{
+  "day": 6,
+  "window_jst": [
+    "2026-12-18T06:00:00+09:00",
+    "2026-12-19T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_01@00:01:21] かみと-KamitoChannel- Kamito本人の冒頭挨拶を確認 — 逐語抜粋: 81s「プール清掃系VTuberの神トです。」",
+      "note": "Kamito本人の冒頭挨拶を確認"
+    },
+    {
+      "topic_id": "kamito_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1400,
+        1620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_02@00:24:52] かみと-KamitoChannel- Kamito本人のスキル相談字幕を確認 — 逐語抜粋: 1492s「あ、そうなんですよ。それについてちょっとあのみ、あのちょっとご相談したいことがありましてあの本日ちょっとプール」",
+      "note": "Kamito本人のスキル相談字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3020,
+        3260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_03@00:51:59] かみと-KamitoChannel- Kamito本人の出撃宣言字幕を確認 — 逐語抜粋: 3119s「分からあの、中型宝石強盗やりますよ。」",
+      "note": "Kamito本人の出撃宣言字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5080,
+        5280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_04@01:26:18] かみと-KamitoChannel- Kamito本人の罰金リアクションを確認 — 逐語抜粋: 5178s「俺の人生は罰金切られた。ご飯食べた。も、切られた。え、ちょっと待って。」",
+      "note": "Kamito本人の罰金リアクションを確認"
+    },
+    {
+      "topic_id": "kamito_d6_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8100,
+        8340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_05@02:16:47] かみと-KamitoChannel- Kamito本人の作戦会話字幕を確認 — 逐語抜粋: 8207s「次のさ、中型って何行く予定とか分かってる?次ユニオン行くよ。ユニオン」",
+      "note": "Kamito本人の作戦会話字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10180,
+        10400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_06@02:51:30] かみと-KamitoChannel- Kamito本人のSMG獲得報告を確認 — 逐語抜粋: 10290s「銀行強盗してSMGゲットしたよ。1」",
+      "note": "Kamito本人のSMG獲得報告を確認"
+    },
+    {
+      "topic_id": "kamito_d6_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14140,
+        14360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_07@03:57:14] かみと-KamitoChannel- Kamito本人の屋上戦術指示を確認 — 逐語抜粋: 14234s「番はこの宝石点の正面入り口に警察を近づけないことが屋上部隊のミッション。」",
+      "note": "Kamito本人の屋上戦術指示を確認"
+    },
+    {
+      "topic_id": "kamito_d6_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15220,
+        15420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_08@04:15:11] かみと-KamitoChannel- Kamito本人の混戦無線を確認 — 逐語抜粋: 15311s「ごめんタックルされた大丈夫だがっぷりなんかしああヘリは落っててないけどシバルやばそうじゃねダブルダウン」",
+      "note": "Kamito本人の混戦無線を確認"
+    },
+    {
+      "topic_id": "kamito_d6_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18560,
+        18780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_09@05:10:59] かみと-KamitoChannel- Kamito本人のスキル確認字幕を確認 — 逐語抜粋: 18659s「ではしご清掃が追加されるからこれ」",
+      "note": "Kamito本人のスキル確認字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24500,
+        24720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_10@06:50:08] かみと-KamitoChannel- Kamito本人のランキング確認字幕を確認 — 逐語抜粋: 24608s「シバチャンネルと6レベ差。え、3位とは」 / 24616s「。レベル倍率、え、レベル倍率1.2倍」",
+      "note": "Kamito本人のランキング確認字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27900,
+        28140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_11@07:46:47] かみと-KamitoChannel- Kamito本人の終盤出撃字幕を確認 — 逐語抜粋: 28007s「あ、それここ置いといてもらってもいいすか?多分持ってったらあのあれ切られちゃう。罰金切られちゃうから。」",
+      "note": "Kamito本人の終盤出撃字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d6_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30500,
+        31260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
+      ],
+      "speaker_check": "[kamito_d6_12@08:29:56] かみと-KamitoChannel- Kamito本人の終盤トークを確認 — 逐語抜粋: 30596s「ジに半額、半額だけ出したいな。半額、半額だけ出させてくれたら。」 / 31206s「市民のこのアルバイト唯一プール清掃に」",
+      "note": "Kamito本人の終盤トークを確認"
+    },
+    {
+      "topic_id": "mimi_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5440,
+        5660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PXlkhI_eSDI"
+      ],
+      "speaker_check": "[mimi_d6_01@01:32:09] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の合流・ヘリ警戒字幕を確認 — 逐語抜粋: 5529s「台来ちゃうらしいから。警察のヘリが」",
+      "note": "兎咲ミミ本人の合流・ヘリ警戒字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18020,
+        18240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PXlkhI_eSDI"
+      ],
+      "speaker_check": "[mimi_d6_02@05:01:59] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の後半字幕を確認 — 逐語抜粋: 18119s「さっきの辺一旦自分のあれとなんか車の今誰か窓割れたぞ。」",
+      "note": "兎咲ミミ本人の後半字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3960,
+        4180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7wi-BaQtY1Y"
+      ],
+      "speaker_check": "[uruha_d6_01@01:07:43] 一ノ瀬うるは 一ノ瀬うるは本人の宝石店1回目報告を確認 — 逐語抜粋: 4063s「人バイクかされて多分連れてかれたと思う。警察に」",
+      "note": "一ノ瀬うるは本人の宝石店1回目報告を確認"
+    },
+    {
+      "topic_id": "uruha_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13080,
+        13280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7wi-BaQtY1Y"
+      ],
+      "speaker_check": "[uruha_d6_02@03:39:32] 一ノ瀬うるは 一ノ瀬うるは本人の感想字幕を確認 — 逐語抜粋: 13172s「いいな。宝石地上おもろいわ。」",
+      "note": "一ノ瀬うるは本人の感想字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26440,
+        26660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7wi-BaQtY1Y"
+      ],
+      "speaker_check": "[uruha_d6_03@07:22:14] 一ノ瀬うるは 一ノ瀬うるは本人の飛行場字幕を確認 — 逐語抜粋: 26534s「飛行場になんか赤チーム」",
+      "note": "一ノ瀬うるは本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3400,
+        3620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xMrUeIDUOpw"
+      ],
+      "speaker_check": "[shibu_d6_01@00:58:29] 渋谷ハル 渋谷ハル本人の宝石店1回目字幕を確認 — 逐語抜粋: 3509s「回メカニック行きたいから屋上組乗せてからメカニック行くわ。あ、今宝石点の前います。オ、オッケー。」 / 3521s「個消えちゃったから僕今アイテムルームで補填行ってて宝石点の前で配るからちょっと待ってて。」",
+      "note": "渋谷ハル本人の宝石店1回目字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13620,
+        13840
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xMrUeIDUOpw"
+      ],
+      "speaker_check": "[shibu_d6_02@03:48:46] 渋谷ハル 渋谷ハル本人の配置字幕を確認 — 逐語抜粋: 13726s「え、屋上はさ、この宝石点の向い側は何を下ろせばいいの?」",
+      "note": "渋谷ハル本人の配置字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25140,
+        25360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xMrUeIDUOpw"
+      ],
+      "speaker_check": "[shibu_d6_03@07:00:46] 渋谷ハル 渋谷ハル本人の飛行場確認字幕を確認 — 逐語抜粋: 25246s「え、これ飛行場すよね。」",
+      "note": "渋谷ハル本人の飛行場確認字幕を確認"
+    },
+    {
+      "topic_id": "inami_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        280,
+        500
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xR8yWlDwb_Y"
+      ],
+      "speaker_check": "[inami_d6_01@00:06:28] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の合流字幕を確認 — 逐語抜粋: 388s「台だけ宝石の正面に止めに来れない?」",
+      "note": "伊波ライ本人の合流字幕を確認"
+    },
+    {
+      "topic_id": "inami_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10040,
+        10260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xR8yWlDwb_Y"
+      ],
+      "speaker_check": "[inami_d6_02@02:49:11] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の終盤字幕を確認 — 逐語抜粋: 10151s「あ、これいいな。でも警察が分かる。」",
+      "note": "伊波ライ本人の終盤字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4400,
+        4600
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=w-bEFk1LwkU"
+      ],
+      "speaker_check": "[kagetsu_d6_01@01:14:54] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の宝石店1回目後字幕を確認 — 逐語抜粋: 4494s「えい。返してもらってないとさっき警察に返してもらえる。」",
+      "note": "叢雲カゲツ本人の宝石店1回目後字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13980,
+        14180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=w-bEFk1LwkU"
+      ],
+      "speaker_check": "[kagetsu_d6_02@03:54:35] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の2回目字幕を確認 — 逐語抜粋: 14075s「え、警察は受かったんですか?」",
+      "note": "叢雲カゲツ本人の2回目字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26800,
+        27020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=w-bEFk1LwkU"
+      ],
+      "speaker_check": "[kagetsu_d6_03@07:28:20] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の飛行場報告を確認 — 逐語抜粋: 26900s「こないだ飛行機の入り口あの警察張り付いてあの打ちに来ちゃってるからあの守った方がいいかも。機入り口」",
+      "note": "叢雲カゲツ本人の飛行場報告を確認"
+    },
+    {
+      "topic_id": "kanae_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        180,
+        420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Wwz3qlPYeuc"
+      ],
+      "speaker_check": "[kanae_d6_01@00:04:49] Kanae Channel 叶本人の後編冒頭字幕を確認 — 逐語抜粋: 289s「そう。コがもうかなりじわじわ。今日警察死ますよ。」",
+      "note": "叶本人の後編冒頭字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5080,
+        5300
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Wwz3qlPYeuc"
+      ],
+      "speaker_check": "[kanae_d6_02@01:26:22] Kanae Channel 叶本人の飛行場確認字幕を確認 — 逐語抜粋: 5182s「あ、あっちか。え、これ飛行場すよね。うん。」",
+      "note": "叶本人の飛行場確認字幕を確認"
+    },
+    {
+      "topic_id": "runa_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RA4V0QyLE-E"
+      ],
+      "speaker_check": "[runa_d6_01@00:01:11] 紫宮るな /shinomiya runa 紫宮るな本人の冒頭確認字幕を確認 — 逐語抜粋: 71s「Disccordのメカニックチャンネル」",
+      "note": "紫宮るな本人の冒頭確認字幕を確認"
+    },
+    {
+      "topic_id": "runa_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18120,
+        18340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RA4V0QyLE-E"
+      ],
+      "speaker_check": "[runa_d6_02@05:03:35] 紫宮るな /shinomiya runa 紫宮るな本人のガチャ談義を確認 — 逐語抜粋: 18215s「あの車ガチャ4回ぐらいやったんよ。」",
+      "note": "紫宮るな本人のガチャ談義を確認"
+    },
+    {
+      "topic_id": "nazuna_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        240,
+        480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Ic15DWEuNFs"
+      ],
+      "speaker_check": "[nazuna_d6_01@00:05:53] 花芽なずな / Nazuna Kaga 花芽なずな本人の警戒字幕を確認 — 逐語抜粋: 353s「次宝石かも。」",
+      "note": "花芽なずな本人の警戒字幕を確認"
+    },
+    {
+      "topic_id": "nazuna_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7960,
+        8180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Ic15DWEuNFs"
+      ],
+      "speaker_check": "[nazuna_d6_02@02:14:13] 花芽なずな / Nazuna Kaga 花芽なずな本人の索敵無線を確認 — 逐語抜粋: 8053s「あと屋上にはいるから気をつけて。屋上ヘリポットヘリポットヘリポートいるよ。ペさん。」",
+      "note": "花芽なずな本人の索敵無線を確認"
+    },
+    {
+      "topic_id": "nazuna_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20020,
+        20240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Ic15DWEuNFs"
+      ],
+      "speaker_check": "[nazuna_d6_03@05:35:18] 花芽なずな / Nazuna Kaga 花芽なずな本人の空中戦無線を確認 — 逐語抜粋: 20118s「オ、オッケー。これさ、ケツンさんと黒ロ君ている?ヘリーマークされてるんだけど私今。」",
+      "note": "花芽なずな本人の空中戦無線を確認"
+    },
+    {
+      "topic_id": "qpi_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        880,
+        1100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ci0bpTpayWo"
+      ],
+      "speaker_check": "[qpi_d6_01@00:16:31] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の序盤字幕を確認 — 逐語抜粋: 991s「500万からすね。」",
+      "note": "神成きゅぴ本人の序盤字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13160,
+        13400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ci0bpTpayWo"
+      ],
+      "speaker_check": "[qpi_d6_02@03:41:12] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の警察対応字幕を確認 — 逐語抜粋: 13272s「これ警察署近いから警察署の人はかも。」",
+      "note": "神成きゅぴ本人の警察対応字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d6_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25580,
+        25800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ci0bpTpayWo"
+      ],
+      "speaker_check": "[qpi_d6_03@07:08:09] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の深夜字幕を確認 — 逐語抜粋: 25689s「宝石。」",
+      "note": "神成きゅぴ本人の深夜字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        300,
+        540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0k4h3ZmN5Yo"
+      ],
+      "speaker_check": "[lauren_d6_01@00:06:55] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の冒頭会話を確認 — 逐語抜粋: 415s「まるで参加してた。そんなボロボロの車で薬作りに行ったらハイゼンベルグに殺される。ハイゼンベルグ。ハイゼンベルグ」",
+      "note": "ローレン本人の冒頭会話を確認"
+    },
+    {
+      "topic_id": "lauren_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14280,
+        14500
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0k4h3ZmN5Yo"
+      ],
+      "speaker_check": "[lauren_d6_02@03:59:47] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の宝石店字幕を確認 — 逐語抜粋: 14387s「宝石点ゴとても宝石はここにあるけどな。」",
+      "note": "ローレン本人の宝石店字幕を確認"
+    },
+    {
+      "topic_id": "kuzuha_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10120,
+        10340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=W0C1FuTVgGs"
+      ],
+      "speaker_check": "[kuzuha_d6_01@02:50:10] Kuzuha Channel 葛葉本人のユニオン確認字幕を確認 — 逐語抜粋: 10210s「じゃ、今から次やる犯罪はユニオンってこと?」",
+      "note": "葛葉本人のユニオン確認字幕を確認"
+    },
+    {
+      "topic_id": "ririmu_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        40,
+        260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=vkXTk89eeZs"
+      ],
+      "speaker_check": "[ririmu_d6_01@00:02:18] 魔界ノりりむ 魔界ノりりむ本人の冒頭ハプニングを確認 — 逐語抜粋: 138s「これヘリが壊れてる前でどうしたらいいん」",
+      "note": "魔界ノりりむ本人の冒頭ハプニングを確認"
+    },
+    {
+      "topic_id": "ririmu_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10200,
+        10420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=vkXTk89eeZs"
+      ],
+      "speaker_check": "[ririmu_d6_02@02:51:38] 魔界ノりりむ 魔界ノりりむ本人のユニオン出撃字幕を確認 — 逐語抜粋: 10298s「その時刻ユジユニオンリベンジしてい」",
+      "note": "魔界ノりりむ本人のユニオン出撃字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d6_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3060,
+        3280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7e4aPAVRpww"
+      ],
+      "speaker_check": "[peinto_d6_01@00:52:44] ぺいんと ぺいんと本人の振り返り字幕を確認 — 逐語抜粋: 3164s「あの昨日あれだ。ユニオンで全部取られたから俺が。」",
+      "note": "ぺいんと本人の振り返り字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d6_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18140,
+        18360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=7e4aPAVRpww"
+      ],
+      "speaker_check": "[peinto_d6_02@05:03:54] ぺいんと ぺいんと本人のユニオン準備字幕を確認 — 逐語抜粋: 18234s「これワンチャンだからユニオンになるかもしんないってこと。」",
+      "note": "ぺいんと本人のユニオン準備字幕を確認"
+    }
+  ]
+}
