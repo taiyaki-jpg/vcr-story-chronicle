@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T08:37:31+09:00",
+  "generated_at": "2026-12-22T08:35:59+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -634,6 +634,249 @@
         "透明バグ",
         "ラルフ変装",
         "ファンサ賭け"
+      ]
+    },
+    {
+      "id": "evt_day5_capella_ship",
+      "day": 5,
+      "time_range": "19:15〜20:05",
+      "title": "Capella 客船強盗（7億2000万級回収＆警察ヘリ初サーマル出動）",
+      "summary": "小柳ロウ率いるCapella（紫）が客船強盗に挑み、花芽なずな・神成きゅぴら警察ヘリ＆地上部隊と激しい攻防を繰り広げた。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 84,
+      "tags": [
+        "客船強盗",
+        "Capella"
+      ]
+    },
+    {
+      "id": "evt_day5_snowrabbit_airfield",
+      "day": 5,
+      "time_range": "20:00〜21:00",
+      "title": "Snow Rabbit 飛行場襲撃（全員逮捕＆罰金1600万精算）",
+      "summary": "Kamito・兎咲ミミ・一ノ瀬うるは・渋谷ハル・伊波ライ・叢雲カゲツらが飛行場襲撃に挑むも逮捕され、罰金1600万の精算へ。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 86,
+      "tags": [
+        "飛行場襲撃",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day5_shenrir_jewel",
+      "day": 5,
+      "time_range": "20:20〜21:05",
+      "title": "フェンリル（赤）宝石店強盗（「神をも喰らう！」＆パトリオット突撃）",
+      "summary": "エクス・アルビオ、ぺいんと、魔界ノりりむ、藍沢エマらが掛け声とともに宝石店へ突入。最後は愛車パトリオットでの正面ベイト突撃で味方を逃がした。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 90,
+      "tags": [
+        "宝石店強盗",
+        "フェンリル",
+        "パトリオット"
+      ]
+    },
+    {
+      "id": "evt_day5_paulownia_ship1",
+      "day": 5,
+      "time_range": "20:27〜21:16",
+      "title": "Paulownia Crane 客船強盗1回目（2連勝・屋上グレダウン）",
+      "summary": "ローレンが屋上でグレネードに倒れるも味方のまるんが戦利品を持ち帰り2連勝を達成。警察側・橘ひなのヘリと熱戦を演じた。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 89,
+      "tags": [
+        "客船強盗",
+        "PaulowniaCrane"
+      ]
+    },
+    {
+      "id": "evt_day5_pachi_7day_riot",
+      "day": 5,
+      "time_range": "20:50〜23:20",
+      "title": "パチスロVCR8156店「7の付く日」開店＆Kamitoら来店狂騒曲",
+      "summary": "イブラヒム店長・歌衣メイカ副店長・千燈ゆうひが仕切る「7の付く日」イベントにKamito・神成きゅぴ・紫宮るならが次々来店し店内が沸き立った。",
+      "role_ids": [
+        "citizen",
+        "gang",
+        "police",
+        "mechanic"
+      ],
+      "heat": 85,
+      "tags": [
+        "パチスロ",
+        "7の付く日"
+      ]
+    },
+    {
+      "id": "evt_day5_snowrabbit_jewel1",
+      "day": 5,
+      "time_range": "22:40〜23:25",
+      "title": "Snow Rabbit 宝石店強盗1回目（叶脱出＆Kamitoプール情報30分オチ）",
+      "summary": "叶が回収と脱出を導く一方、捕まったKamitoはLv3プール清掃情報(1件120万)を取引するも30分送りとなり嘆いた。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 88,
+      "tags": [
+        "宝石店強盗",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day5_shenrir_ship",
+      "day": 5,
+      "time_range": "23:05〜23:55",
+      "title": "フェンリル（赤）客船強盗（魔界ノりりむ無双防衛＆葛葉ヘリ酔い）",
+      "summary": "魔界ノりりむがハシゴ側を4人まとめて防衛して「覚醒」と称えられる裏で、葛葉は離脱ヘリでガチ酔いし、藍沢エマは海中手錠で確保された。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 93,
+      "tags": [
+        "客船強盗",
+        "魔界ノりりむ無双",
+        "ヘリ酔い"
+      ]
+    },
+    {
+      "id": "evt_day5_pachi_midnight",
+      "day": 5,
+      "time_range": "23:40〜02:55",
+      "title": "深夜パチスロ戦線（ローレン5000万勝負・Kamito設定1合算100振り返り）",
+      "summary": "日付変更後のパチスロVCR8156店でもローレン、神成きゅぴ、Kamitoらが訪れ、イブラヒム・千燈ゆうひ・歌衣メイカと深夜まで盛り上がった。",
+      "role_ids": [
+        "citizen",
+        "gang",
+        "police"
+      ],
+      "heat": 84,
+      "tags": [
+        "パチスロ",
+        "深夜戦線"
+      ]
+    },
+    {
+      "id": "evt_day5_baller_boom",
+      "day": 5,
+      "time_range": "00:05〜00:35",
+      "title": "Kamito愛車「ボーラーLE」防弾貫通＆V12突然の爆破事件",
+      "summary": "防弾仕様のはずのボーラーLE検証中に突然爆発が起き、叶「なんで僕死んだ？」・渋谷ハル「窓撃ってたら急に爆発」・紫宮るなの防弾貫通検証へ発展。",
+      "role_ids": [
+        "gang",
+        "mechanic"
+      ],
+      "heat": 94,
+      "tags": [
+        "ボーラーLE",
+        "防弾貫通",
+        "爆発"
+      ]
+    },
+    {
+      "id": "evt_day5_paulownia_airfield",
+      "day": 5,
+      "time_range": "00:15〜00:45",
+      "title": "Paulownia Crane 飛行場襲撃（ファンキー回収＆ツルギ護送心理操作）",
+      "summary": "ローレンがファンキーを回収し中型3連勝へ向け戦う裏で、捕まった柊ツルギが護送パトカー内で警察リキャップを熱血煽りする名場面が生まれた。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 90,
+      "tags": [
+        "飛行場襲撃",
+        "PaulowniaCrane"
+      ]
+    },
+    {
+      "id": "evt_day5_kuzuha_tsurugi",
+      "day": 5,
+      "time_range": "00:45〜00:55",
+      "title": "葛葉×柊ツルギ初邂逅（ジャギ声ノイキャン消失＆LTK決勝3キルトーク）",
+      "summary": "修理待ち中に2人が鉢合わせ。お互いの声割れ・ノイキャン消失やLTK決勝の3キルネタで大爆笑を巻き起こした。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 96,
+      "tags": [
+        "葛葉",
+        "柊ツルギ",
+        "LTK"
+      ]
+    },
+    {
+      "id": "evt_day5_paulownia_ship2",
+      "day": 5,
+      "time_range": "00:55〜02:00",
+      "title": "Paulownia Crane 客船強盗2回目＆ペッパーvs白マンタ「キャラ弁」ヘリ実況",
+      "summary": "ローレンがツルギにヘリポートの階段ワンパン防衛を伝授。上空ではペッパーと白マンタのヘリ戦を2人でプロレス実況し大盛り上がりとなった。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 91,
+      "tags": [
+        "客船強盗",
+        "キャラ弁",
+        "ヘリ実況"
+      ]
+    },
+    {
+      "id": "evt_day5_snowrabbit_jewel2",
+      "day": 5,
+      "time_range": "01:25〜01:56",
+      "title": "Snow Rabbit 宝石店強盗2回目（叶2連続脱出＆時計台見張り連携）",
+      "summary": "深夜の宝石店強盗2回目でも叶が金品脱出を決め、Kamitoの時計台見張りや橘ひなの警察ヘリの追跡が交錯した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 88,
+      "tags": [
+        "宝石店強盗",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day5_shenrir_union",
+      "day": 5,
+      "time_range": "01:55〜02:55",
+      "title": "フェンリル（赤）初ユニオン大型強盗（四つ股発電機＆パトカー4台大誘爆）",
+      "summary": "エクス・アルビオ率いる赤ギャング初のユニオン強盗。花芽なずな・橘ひなのら警察ヘリの粘着と激しい攻防の末、四つ股の発電機とパトカー約4台が大誘爆し、ぺいんと単独ヘリ生還＆葛葉1v1惜敗で幕を閉じた。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 97,
+      "tags": [
+        "ユニオン",
+        "発電機誘爆",
+        "フェンリル"
+      ]
+    },
+    {
+      "id": "evt_day5_shibuharu_invisible_tree",
+      "day": 5,
+      "time_range": "02:40〜03:05",
+      "title": "渋谷ハル「透明バグ＆歩くクリスマスツリー」深夜ドッキリ",
+      "summary": "深夜、アバターが透明化して装飾だけが宙に浮いた渋谷ハルに英リサ・ゆらぎゆらが遭遇し、大爆笑のハプニングとなった。",
+      "role_ids": [
+        "gang",
+        "mechanic"
+      ],
+      "heat": 86,
+      "tags": [
+        "透明バグ",
+        "クリスマスツリー"
       ]
     }
   ],
@@ -12521,6 +12764,2249 @@
           ],
           "image": "https://i.ytimg.com/vi/f2BOEPOw1KQ/maxresdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=f2BOEPOw1KQ&t=17626s"
+        }
+      ]
+    },
+    {
+      "id": "yt_ToDHjJT3yRI",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（プール清掃員）",
+      "character_name": "",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】第一の終着点【Kamito】",
+      "start_iso": "2026-12-17T18:12:02+09:00",
+      "duration": "08:53:15",
+      "url": "https://www.youtube.com/watch?v=ToDHjJT3yRI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d5_01",
+          "time_str": "00:03:46",
+          "seconds": 226,
+          "heading": "Day 5アプデ確認：クルーザー強盗・ハングレ・湖削除をチェック",
+          "summary": "配信冒頭で本日のアップデート内容（中型犯罪『クルーザー強盗』追加、ハングルミッション『輸送トラック爆破』追加、マーケット近くの湖削除）を読み上げ、今日の立ち回りを確認した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 72,
+          "tags": [
+            "アプデ",
+            "クルーザー強盗"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=226s"
+        },
+        {
+          "id": "kamito_d5_02",
+          "time_str": "02:09:17",
+          "seconds": 7757,
+          "heading": "飛行場襲撃で逮捕・罰金1600万をSnow Rabbit全員分精算",
+          "summary": "Snow Rabbitの飛行場襲撃に参加して逮捕され、罪状と罰金1600万円の共有・振り込みを実施。「罰金券以外は払えません」とルールを確認しながら敗戦処理を進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "渋谷ハル"
+          ],
+          "heat": 83,
+          "tags": [
+            "飛行場襲撃",
+            "罰金1600万",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=7757s"
+        },
+        {
+          "id": "kamito_d5_03",
+          "time_str": "02:52:16",
+          "seconds": 10336,
+          "heading": "「7の付く日」パチスロVCR8156店へ乗り込み、台選びの駆け引き",
+          "summary": "大型前にパチスロ店へ立ち寄り、最終台がログ入りかと疑いながら打ち出し。「ちょっと西がえぐくてこの台」と気合を入れてレバーを叩いた。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 78,
+          "tags": [
+            "パチスロ",
+            "7の付く日"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=10336s"
+        },
+        {
+          "id": "kamito_d5_04",
+          "time_str": "03:05:00",
+          "seconds": 11100,
+          "heading": "隣の台パ実況から良台発掘まで、パチスロ島の熱い空気",
+          "summary": "「隣の人が台パしてますね」と周囲の熱狂を実況しながら空き台をチェック。「いい台だね」と当たり台を探って粘り続けた。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 80,
+          "tags": [
+            "パチスロ",
+            "台パン実況"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=11100s"
+        },
+        {
+          "id": "kamito_d5_05",
+          "time_str": "04:44:58",
+          "seconds": 17098,
+          "heading": "宝石店逮捕後、Lv3プール清掃情報(1件120万)を取引→30分収監オチ",
+          "summary": "宝石店強盗1回目の後、減刑を狙ってシヴァちゃんねるにプール清掃Lv3（1件120万）の情報を渡したが、結局30分送りに。「あれだけの情報渡して」「30分かよ」「人の心とかないんか？」と嘆いた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "Kamito",
+            "シヴァちゃんねる"
+          ],
+          "heat": 91,
+          "tags": [
+            "宝石店強盗",
+            "減刑取引",
+            "30分送り"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=17098s"
+        },
+        {
+          "id": "kamito_d5_06",
+          "time_str": "06:05:55",
+          "seconds": 21955,
+          "heading": "愛車「ボーラーLE」防弾貫通＆突然のV12大爆破事件",
+          "summary": "防弾仕様のはずのボーラーLEで検証中に突然車両が爆発。「あれ乗った？防弾グラフ乗った？」「なんか爆発が起きたよ。今」と叶・渋谷ハルらと騒然となった。",
+          "role_id": "gang",
+          "event_id": "evt_day5_baller_boom",
+          "involved": [
+            "Kamito",
+            "叶",
+            "渋谷ハル"
+          ],
+          "heat": 93,
+          "tags": [
+            "ボーラーLE",
+            "防弾貫通",
+            "爆発"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=21955s"
+        },
+        {
+          "id": "kamito_d5_07",
+          "time_str": "07:23:40",
+          "seconds": 26620,
+          "heading": "宝石店強盗2回目で時計台見張り役を担当・警察動向を報告",
+          "summary": "Snow Rabbit宝石店強盗2回目で時計台周辺の警戒・報告役を担い、警察が時計台周囲へ集まってくる動きを無線で逐一共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは"
+          ],
+          "heat": 85,
+          "tags": [
+            "宝石店強盗",
+            "時計台",
+            "見張り"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=26620s"
+        },
+        {
+          "id": "kamito_d5_08",
+          "time_str": "08:28:02",
+          "seconds": 30482,
+          "heading": "警察署でサボり中のシヴァちゃんねるを詰問「何サボってんすか！」",
+          "summary": "終盤に警察署のバー付近でシヴァちゃんねるを発見し、「何サボってんすか！」とツッコミ。「仕事中っすよ、邪魔しないで」と言い合いつつ、真のプーラーへの警戒を語った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "シヴァちゃんねる"
+          ],
+          "heat": 82,
+          "tags": [
+            "シヴァちゃんねる",
+            "プーラー"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=30482s"
+        },
+        {
+          "id": "kamito_d5_09",
+          "time_str": "08:46:45",
+          "seconds": 31605,
+          "heading": "深夜の振り返り：パチスロ「設定1で合算100」の引きを自画自賛",
+          "summary": "配信終盤、今日打ったパチスロが実は設定1だったにもかかわらず合算100付近まで引き当てたことを振り返り、驚きのヒキを笑いながら締めた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "パチスロ",
+            "設定1",
+            "合算"
+          ],
+          "image": "https://i.ytimg.com/vi/ToDHjJT3yRI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ToDHjJT3yRI&t=31605s"
+        }
+      ]
+    },
+    {
+      "id": "tw_2961232546",
+      "platform": "twitch",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "柊ツルギ (Twitch)",
+      "title": "VCR GTA 5日目 有能ギャング生活2日目",
+      "start_iso": "2026-12-17T23:05:06+09:00",
+      "duration": "05:01:25",
+      "url": "https://www.twitch.tv/videos/2961232546",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "tsurugi_d5_01",
+          "time_str": "00:04:20",
+          "seconds": 260,
+          "heading": "喉ケア用品を全買いしてログイン・声枯れネタから出撃準備",
+          "summary": "加湿器・薬・鼻うがいまで買い揃えた喉ケア事情を語りつつ、黒衣装・SMG・アーマー・弾300発を準備してPaulownia Crane2日目へログインした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ"
+          ],
+          "heat": 75,
+          "tags": [
+            "喉ケア",
+            "ログイン準備"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=0h4m20s"
+        },
+        {
+          "id": "tsurugi_d5_02",
+          "time_str": "00:21:00",
+          "seconds": 1260,
+          "heading": "ローレンとのSMGラーク相談「じゃあロレツルギ？」",
+          "summary": "大型・中型に向けた役割分担でローレンとSMGラークを担当する流れになり、飛行場かハングレかを相談しながら作戦を組んだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 78,
+          "tags": [
+            "PaulowniaCrane",
+            "ラーク"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=0h21m0s"
+        },
+        {
+          "id": "tsurugi_d5_03",
+          "time_str": "00:54:20",
+          "seconds": 3260,
+          "heading": "ローレンと合流してSF6「ドリーム目押し」談義",
+          "summary": "合流後の移動・待機時間にローレンとストリートファイター6のジョティ／ガイル／エドのコンボ・目押しトークで盛り上がった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 74,
+          "tags": [
+            "SF6",
+            "雑談"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=0h54m20s"
+        },
+        {
+          "id": "tsurugi_d5_04",
+          "time_str": "01:17:20",
+          "seconds": 4640,
+          "heading": "飛行場襲撃逮捕後、護送パトカー内でリキャップを熱血心理操作",
+          "summary": "飛行場襲撃で捕まった護送中、警察側リキャップを「運ぶだけの人生で終わっていいんすか？戦いましょう！」と煽り倒し、戦場へ戻らせるトーク力を発揮した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_airfield",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 90,
+          "tags": [
+            "飛行場襲撃",
+            "護送トーク"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=1h17m20s"
+        },
+        {
+          "id": "tsurugi_d5_05",
+          "time_str": "01:42:35",
+          "seconds": 6155,
+          "heading": "葛葉と初邂逅「クーズジーやん！」ジャギ声ノイキャン消失＆LTKトーク",
+          "summary": "葛葉と鉢合わせし、お互いの声（「このジャギジャギやばいでしょ」→ノイキャンで消失）や「LTK決勝の3キルからずっと3キルしてる」談義で爆笑した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_kuzuha_tsurugi",
+          "involved": [
+            "柊ツルギ",
+            "葛葉"
+          ],
+          "heat": 96,
+          "tags": [
+            "葛葉",
+            "LTK",
+            "初邂逅"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=1h42m35s"
+        },
+        {
+          "id": "tsurugi_d5_06",
+          "time_str": "01:56:12",
+          "seconds": 6972,
+          "heading": "客船2回目ヘリポート防衛：ローレンから「階段ワンパン＆あえて流す」徹底講義",
+          "summary": "客船強盗2回目の配置決め中、ローレンからヘリポートの不利構造と「階段登りは無防備だからヘッショワンパン」「追いすぎずあえて流す」戦術をマンツーマンで学んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship2",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 88,
+          "tags": [
+            "客船強盗",
+            "戦術講義"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=1h56m12s"
+        },
+        {
+          "id": "tsurugi_d5_07",
+          "time_str": "02:15:39",
+          "seconds": 8139,
+          "heading": "ペッパーvs白マンタ「キャラ弁」ヘリ対決を熱狂実況",
+          "summary": "客船2回目の上空でペッパーと白マンタが織りなすヘリ戦をローレンらとプロレス実況。「キャラ便になるのか」「お互いお尻同士で戦ってる」と大盛り上がりした。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship2",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 91,
+          "tags": [
+            "客船強盗",
+            "ヘリ実況",
+            "キャラ弁"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=2h15m39s"
+        },
+        {
+          "id": "tsurugi_d5_08",
+          "time_str": "03:03:50",
+          "seconds": 11030,
+          "heading": "ファンキー宅への「1kg全トッピングクレープ2個」送りつけ談義＆V12計画",
+          "summary": "ファンキーの自宅に1kg級の全トッピングクレープを2個送ったエピソードで大爆笑し、さらに賞金の使い道（V12かセリカか）やSMクラブ同行の誘いを交わした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "柊ツルギ",
+            "ローレン・イロアス"
+          ],
+          "heat": 86,
+          "tags": [
+            "クレープ",
+            "V12",
+            "PaulowniaCrane"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eff98519f96b2befee88_hiiragitsurugi_316870986866_1797516301/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2961232546?t=3h3m50s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3AH2LgOxpkQ",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】おはようございますギャング２日目【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-17T18:19:29+09:00",
+      "duration": "08:47:16",
+      "url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d5_01",
+          "time_str": "02:07:50",
+          "seconds": 7670,
+          "heading": "客船強盗1回目：屋上ポジションでエントリー",
+          "summary": "Paulownia Craneの客船強盗1回目に向けてボイラー・ジャグジー・ヘリポート・屋上の配置を組み、ローレンは屋上を担当して突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship1",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 82,
+          "tags": [
+            "客船強盗",
+            "PaulowniaCrane"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=7670s"
+        },
+        {
+          "id": "lauren_d5_02",
+          "time_str": "02:56:05",
+          "seconds": 10565,
+          "heading": "客船強盗1回目勝利・屋上でグレダウンもまるん脱出で2連勝",
+          "summary": "自身は屋上でグレネードに倒れたが、味方のまるんが戦利品を持ち帰って2連勝を達成。無線で生還の喜びを分かち合った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship1",
+          "involved": [
+            "ローレン・イロアス",
+            "まるん"
+          ],
+          "heat": 89,
+          "tags": [
+            "客船強盗",
+            "2連勝"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=10565s"
+        },
+        {
+          "id": "lauren_d5_03",
+          "time_str": "05:05:04",
+          "seconds": 18304,
+          "heading": "ハングレ待機から方針転換・大型犯罪準備へ切り替え",
+          "summary": "釈放後にハングレミッションの通知を待っていたがなかなか来ず、「もうこれハングレはやめて大型に備える」と切り替えた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 74,
+          "tags": [
+            "ハングレ",
+            "作戦転換"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=18304s"
+        },
+        {
+          "id": "lauren_d5_04",
+          "time_str": "05:40:20",
+          "seconds": 20420,
+          "heading": "合間にSF6ジョティ＆ドリーム目押しトークでリラックス",
+          "summary": "準備の合間にツルギらとストリートファイター6談義へ。ジョティのしゃがみ動作やドリーム成功ネタで盛り上がった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 76,
+          "tags": [
+            "SF6",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=20420s"
+        },
+        {
+          "id": "lauren_d5_05",
+          "time_str": "06:03:15",
+          "seconds": 21795,
+          "heading": "飛行場襲撃でファンキーを回収し中型3連勝へ",
+          "summary": "飛行場襲撃でファンキーを屋上からピック・回収する連携を組み、「ファンキーさんめっちゃ撃ててたよね」とねぎらいながら戦い抜いた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_airfield",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ",
+            "ファンキー"
+          ],
+          "heat": 87,
+          "tags": [
+            "飛行場襲撃",
+            "中型3連勝"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=21795s"
+        },
+        {
+          "id": "lauren_d5_06",
+          "time_str": "06:40:07",
+          "seconds": 24007,
+          "heading": "客船強盗2回目：ツルギにヘリポートの不利構造と立ち回りを講義",
+          "summary": "「ヘリポートから登ってくるやつ撃ちまくるだけ」「打ち合う回数は一番多いけどめっちゃ不利」と構造を言語化してツルギに戦術を伝授した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship2",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 86,
+          "tags": [
+            "客船強盗",
+            "戦術講義"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=24007s"
+        },
+        {
+          "id": "lauren_d5_07",
+          "time_str": "06:57:07",
+          "seconds": 25027,
+          "heading": "客船2回目上空：ペッパーvs白マンタ戦をツッコミ実況",
+          "summary": "「ペッパーvs白マンタ」「白マンタは華麗にさばいていく」と警察・ギャング混戦の上空バトルを実況席ノリで盛り上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_paulownia_ship2",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 90,
+          "tags": [
+            "客船強盗",
+            "ヘリ実況"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=25027s"
+        },
+        {
+          "id": "lauren_d5_08",
+          "time_str": "07:48:58",
+          "seconds": 28138,
+          "heading": "1kgクレープ2個届けられた話に爆笑＆V12カスタム相談",
+          "summary": "1kg級の全トッピングクレープを送りつけたいたずら話に大笑いし、続いて「V12積むかヘリ買うか」と次の大型投資を相談した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "柊ツルギ"
+          ],
+          "heat": 84,
+          "tags": [
+            "クレープ",
+            "V12"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=28138s"
+        },
+        {
+          "id": "lauren_d5_09",
+          "time_str": "08:08:47",
+          "seconds": 29327,
+          "heading": "深夜パチスロ戦線で5000万のイラスト台に挑み即判断",
+          "summary": "パチスロVCR8156店へ立ち寄り、5000万レートで話題の台をチェックしながら短時間で切り上げた。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_midnight",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 79,
+          "tags": [
+            "パチスロ",
+            "深夜戦線"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=29327s"
+        },
+        {
+          "id": "lauren_d5_10",
+          "time_str": "08:39:57",
+          "seconds": 31197,
+          "heading": "しろやのひなのUR引き＆「ツルギ許可制」約束＋神運営への感謝",
+          "summary": "しろやが引いたひなのUR（かも？）を巡り、「ツルギに許可取ってからじゃないとお金渡せない」と約束を遵守。終盤は「マジで神運営だと思う俺」とサーバーを絶賛して締めた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス",
+            "しろや"
+          ],
+          "heat": 86,
+          "tags": [
+            "カードガチャ",
+            "神運営"
+          ],
+          "image": "https://i.ytimg.com/vi/3AH2LgOxpkQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3AH2LgOxpkQ&t=31197s"
+        }
+      ]
+    },
+    {
+      "id": "yt_fO2U6nPab1Q",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃5 今日はチルいんじゃないかと思ってる | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-17T21:12:35+09:00",
+      "duration": "05:49:18",
+      "url": "https://www.youtube.com/watch?v=fO2U6nPab1Q",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d5_02",
+          "time_str": "01:27:05",
+          "seconds": 5225,
+          "heading": "宝石店強盗1回目で単独脱出に成功・戦利品回収を主導",
+          "summary": "Snow Rabbitの宝石店強盗1回目で味方が捕まる中、状況を見ながら冷静に回収と離脱を進めて成功へ導いた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "叶",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 87,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/fO2U6nPab1Q/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=fO2U6nPab1Q&t=5225s"
+        },
+        {
+          "id": "kanae_d5_01",
+          "time_str": "03:05:40",
+          "seconds": 11140,
+          "heading": "ボーラーLE爆破現場に遭遇「なんで僕死んだ？」",
+          "summary": "KamitoのボーラーLE防弾テスト＆突然の爆発現場で巻き込まれてダウンし、「なんで僕死んだ？」と驚きのリアクションを上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_baller_boom",
+          "involved": [
+            "叶",
+            "Kamito",
+            "渋谷ハル"
+          ],
+          "heat": 88,
+          "tags": [
+            "ボーラーLE",
+            "爆発"
+          ],
+          "image": "https://i.ytimg.com/vi/fO2U6nPab1Q/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=fO2U6nPab1Q&t=11140s"
+        },
+        {
+          "id": "kanae_d5_03",
+          "time_str": "04:20:45",
+          "seconds": 15645,
+          "heading": "宝石店強盗2回目でも再び金持ち脱出を決めて大稼ぎ",
+          "summary": "2回目の宝石店強盗でも粘り強く脱出ルートを確保し、「本命の方任せていこうかな」と連携して成功させた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "叶",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 88,
+          "tags": [
+            "宝石店強盗",
+            "2連続脱出"
+          ],
+          "image": "https://i.ytimg.com/vi/fO2U6nPab1Q/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=fO2U6nPab1Q&t=15645s"
+        }
+      ]
+    },
+    {
+      "id": "yt_da5mrjD3N78",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "Kuzuha Channel",
+      "title": "【VCR STORY】金集め【金欠GTA】#3",
+      "start_iso": "2026-12-17T18:18:22+09:00",
+      "duration": "08:51:19",
+      "url": "https://www.youtube.com/watch?v=da5mrjD3N78",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kuzuha_d5_01",
+          "time_str": "05:05:42",
+          "seconds": 18342,
+          "heading": "客船強盗でヘリ酔い爆発「俺マジヘリ酔いすごくて」",
+          "summary": "フェンリル（赤）の客船強盗で離脱・移動ヘリに乗った際、「俺マジヘリ酔いすごくて」「歩いて行きたい」と本気の酔い訴えで味方を笑わせた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "葛葉",
+            "エクス・アルビオ",
+            "ぺいんと"
+          ],
+          "heat": 86,
+          "tags": [
+            "客船強盗",
+            "ヘリ酔い"
+          ],
+          "image": "https://i.ytimg.com/vi/da5mrjD3N78/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=da5mrjD3N78&t=18342s"
+        },
+        {
+          "id": "kuzuha_d5_02",
+          "time_str": "06:29:06",
+          "seconds": 23346,
+          "heading": "柊ツルギと初邂逅「ジャギ声ノイキャン消失」＆LTK決勝3キルトーク",
+          "summary": "修理待ち中に柊ツルギと鉢合わせ。「このジャギ声は涼じ（ツルギ）じゃん」「ノイズキャンセルで消えちゃったよ」と爆笑し、LTK決勝3キル談義で盛り上がった。",
+          "role_id": "gang",
+          "event_id": "evt_day5_kuzuha_tsurugi",
+          "involved": [
+            "葛葉",
+            "柊ツルギ"
+          ],
+          "heat": 95,
+          "tags": [
+            "柊ツルギ",
+            "LTK",
+            "初邂逅"
+          ],
+          "image": "https://i.ytimg.com/vi/da5mrjD3N78/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=da5mrjD3N78&t=23346s"
+        },
+        {
+          "id": "kuzuha_d5_03",
+          "time_str": "07:59:14",
+          "seconds": 28754,
+          "heading": "初ユニオン大型強盗で四つ股を死守し1v1惜敗、警察へ「縛りプレイ」イジり",
+          "summary": "ユニオン終盤、四つ股での激しい攻防の末にラスト1v1で惜しくも敗れたが、「その頭縛りプレイじゃないですか？」と警察側と笑顔で健闘を称え合った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "葛葉",
+            "エクス・アルビオ",
+            "ぺいんと"
+          ],
+          "heat": 94,
+          "tags": [
+            "ユニオン",
+            "四つ股",
+            "1v1"
+          ],
+          "image": "https://i.ytimg.com/vi/da5mrjD3N78/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=da5mrjD3N78&t=28754s"
+        }
+      ]
+    },
+    {
+      "id": "yt_xj2rxvwYEIo",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】 毎日乗んねん【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-17T18:06:09+09:00",
+      "duration": "09:07:34",
+      "url": "https://www.youtube.com/watch?v=xj2rxvwYEIo",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d5_01",
+          "time_str": "02:56:59",
+          "seconds": 10619,
+          "heading": "客船強盗1回目：警察ヘリ＆地上連携で「3強抜いたよ」報告",
+          "summary": "Paulownia Craneの客船強盗1回目に対し警察ヘリで上空監視・指示を担当。「抜いた」「ナイス」と連携し、地上と息を合わせて対応した。",
+          "role_id": "police",
+          "event_id": "evt_day5_paulownia_ship1",
+          "involved": [
+            "橘ひなの"
+          ],
+          "heat": 82,
+          "tags": [
+            "客船強盗",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/xj2rxvwYEIo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xj2rxvwYEIo&t=10619s"
+        },
+        {
+          "id": "hinano_d5_02",
+          "time_str": "05:02:13",
+          "seconds": 18133,
+          "heading": "フェンリル客船強盗で上空張り付き「ボイラー2・ジャグジ1」情報共有",
+          "summary": "赤ギャングの客船強盗で「ヘリ私」と上空を担当し、敵配置と人数（10〜11人）を逐一無線へ落とし込んだ。",
+          "role_id": "police",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "橘ひなの",
+            "エクス・アルビオ",
+            "魔界ノりりむ"
+          ],
+          "heat": 84,
+          "tags": [
+            "客船強盗",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/xj2rxvwYEIo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xj2rxvwYEIo&t=18133s"
+        },
+        {
+          "id": "hinano_d5_03",
+          "time_str": "07:50:18",
+          "seconds": 28218,
+          "heading": "Snow Rabbit宝石店強盗2回目でヘリ追撃＆ピック対応",
+          "summary": "「ユニオンと同時になりそう」と警戒しつつ宝石店強盗2回目へ出動し、屋上・バイク逃げの情報連携を継続した。",
+          "role_id": "police",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "橘ひなの",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 85,
+          "tags": [
+            "宝石店強盗",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/xj2rxvwYEIo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xj2rxvwYEIo&t=28218s"
+        },
+        {
+          "id": "hinano_d5_04",
+          "time_str": "08:11:07",
+          "seconds": 29467,
+          "heading": "ユニオン四つ股でパトカー爆裂誘爆「発電機に突っ込んだ」",
+          "summary": "フェンリルのユニオン強盗終盤、四つ股での激しい押し引きの中で発電機の誘爆が発生し、周囲のパトカーが一斉に吹き飛ぶ大惨事を見届けた。",
+          "role_id": "police",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "エクス・アルビオ"
+          ],
+          "heat": 95,
+          "tags": [
+            "ユニオン",
+            "四つ股",
+            "発電機誘爆"
+          ],
+          "image": "https://i.ytimg.com/vi/xj2rxvwYEIo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xj2rxvwYEIo&t=29467s"
+        }
+      ]
+    },
+    {
+      "id": "yt_bWe-pC43_Iw",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "エクス・アルビオ -Ex Albio-",
+      "title": "絶対に中型を成功させないとヤバすぎる！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+      "start_iso": "2026-12-17T18:04:21+09:00",
+      "duration": "09:06:05",
+      "url": "https://www.youtube.com/watch?v=bWe-pC43_Iw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ebio_d5_01",
+          "time_str": "02:20:30",
+          "seconds": 8430,
+          "heading": "宝石店強盗1回目「神をも喰らう！」掛け声からパトリオット突撃",
+          "summary": "フェンリル（赤）の掛け声で宝石店強盗へ突入し、終盤は2000万の愛車パトリオットで正面からベイト突撃して味方を逃がした。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_jewel",
+          "involved": [
+            "エクス・アルビオ",
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ"
+          ],
+          "heat": 90,
+          "tags": [
+            "宝石店強盗",
+            "パトリオット"
+          ],
+          "image": "https://i.ytimg.com/vi/bWe-pC43_Iw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bWe-pC43_Iw&t=8430s"
+        },
+        {
+          "id": "ebio_d5_02",
+          "time_str": "05:11:01",
+          "seconds": 18661,
+          "heading": "客船強盗で魔界ノりりむが無双防衛「ガチガチ」",
+          "summary": "フェンリル（赤）の客船強盗でりりむがハシゴ側を4人まとめて抑え込み、「りりむやばい、ガチガチ」「覚醒してた」と絶賛した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "エクス・アルビオ",
+            "魔界ノりりむ",
+            "藍沢エマ"
+          ],
+          "heat": 92,
+          "tags": [
+            "客船強盗",
+            "魔界ノりりむ無双"
+          ],
+          "image": "https://i.ytimg.com/vi/bWe-pC43_Iw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bWe-pC43_Iw&t=18661s"
+        },
+        {
+          "id": "ebio_d5_03",
+          "time_str": "07:57:40",
+          "seconds": 28660,
+          "heading": "初ユニオン大型強盗IGL＆四つ股パトカー4台誘爆で騒然",
+          "summary": "フェンリル初のユニオン強盗を率い、全回収後に四つ股へ抜けたところで発電機とパトカー約4台が大誘爆。「びっくりした俺も！」と大爆笑の末に初挑戦を締めくくった。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "エクス・アルビオ",
+            "ぺいんと",
+            "葛葉",
+            "花芽なずな"
+          ],
+          "heat": 95,
+          "tags": [
+            "ユニオン",
+            "発電機誘爆",
+            "初挑戦"
+          ],
+          "image": "https://i.ytimg.com/vi/bWe-pC43_Iw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bWe-pC43_Iw&t=28660s"
+        },
+        {
+          "id": "ebio_d5_04",
+          "time_str": "08:31:41",
+          "seconds": 30701,
+          "heading": "ユニオン報酬振り返り：ブラックマネー7億5000万＋金塊370本",
+          "summary": "拠点に戻り「ブラックマネーだけで7億5000万あった」「のべ棒370個」と桁違いの規模を振り返り、受注前開始ボタン忘れなど次回への反省を共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "エクス・アルビオ",
+            "ぺいんと"
+          ],
+          "heat": 84,
+          "tags": [
+            "ユニオン",
+            "反省会"
+          ],
+          "image": "https://i.ytimg.com/vi/bWe-pC43_Iw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bWe-pC43_Iw&t=30701s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Bka0pzlJoEE",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（ボス）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#05　みんなでいっぱい犯罪したいね【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-17T18:00:25+09:00",
+      "duration": "09:02:40",
+      "url": "https://www.youtube.com/watch?v=Bka0pzlJoEE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d5_01",
+          "time_str": "02:27:17",
+          "seconds": 8837,
+          "heading": "飛行場襲撃：Snow Rabbit出撃〜逮捕後の建て直し確認",
+          "summary": "ボスとして飛行場襲撃をまとめ、パトカー・ヘリの動きを共有しながら敗戦後の精算と建て直しを進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 80,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Bka0pzlJoEE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Bka0pzlJoEE&t=8837s"
+        },
+        {
+          "id": "mimi_d5_02",
+          "time_str": "04:27:53",
+          "seconds": 16073,
+          "heading": "宝石店強盗1回目で突入＆回収連携",
+          "summary": "Snow Rabbitで宝石店強盗1回目に挑み、「そっちで回収してくれる？」と連携しながら警察の包囲網をくぐり抜けた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "兎咲ミミ",
+            "叶",
+            "Kamito"
+          ],
+          "heat": 82,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Bka0pzlJoEE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Bka0pzlJoEE&t=16073s"
+        },
+        {
+          "id": "mimi_d5_03",
+          "time_str": "07:30:08",
+          "seconds": 27008,
+          "heading": "宝石店強盗2回目で2連続成功を目指し奮闘",
+          "summary": "深夜の宝石店強盗2回目にも参加し、Snow Rabbitメンバーと逃走作戦を展開した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "兎咲ミミ",
+            "叶",
+            "Kamito"
+          ],
+          "heat": 83,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Bka0pzlJoEE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Bka0pzlJoEE&t=27008s"
+        }
+      ]
+    },
+    {
+      "id": "yt_AkyUBIIzYUY",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】今日も捕まってしまうのか❓【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-17T18:06:43+09:00",
+      "duration": "08:56:10",
+      "url": "https://www.youtube.com/watch?v=AkyUBIIzYUY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d5_01",
+          "time_str": "02:12:19",
+          "seconds": 7939,
+          "heading": "飛行場襲撃に参戦して激戦の末に確保",
+          "summary": "Snow Rabbit飛行場襲撃で警察と交戦し、逮捕・罰金処理を経て次の作戦へ切り替えた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 80,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/AkyUBIIzYUY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=AkyUBIIzYUY&t=7939s"
+        },
+        {
+          "id": "uruha_d5_02",
+          "time_str": "04:46:44",
+          "seconds": 17204,
+          "heading": "宝石店強盗1回目後の護送・釈放までの掛け合い",
+          "summary": "宝石店強盗1回目の現場・逮捕後のやり取りを笑いながらこなして戻った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "警察署"
+          ],
+          "image": "https://i.ytimg.com/vi/AkyUBIIzYUY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=AkyUBIIzYUY&t=17204s"
+        },
+        {
+          "id": "uruha_d5_03",
+          "time_str": "07:22:24",
+          "seconds": 26544,
+          "heading": "宝石店強盗2回目で逃走ルートを相談",
+          "summary": "宝石店強盗2回目で「地下逃げとかするかもな」と離脱ルートを警戒しながら参戦した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "一ノ瀬うるは",
+            "渋谷ハル",
+            "英リサ"
+          ],
+          "heat": 82,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/AkyUBIIzYUY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=AkyUBIIzYUY&t=26544s"
+        }
+      ]
+    },
+    {
+      "id": "yt_XNvQ-M4c4zc",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】抱え込まない VCR STORY Day5【GTA Ⅴ】",
+      "start_iso": "2026-12-17T18:01:46+09:00",
+      "duration": "02:47:46",
+      "url": "https://www.youtube.com/watch?v=XNvQ-M4c4zc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibu_d5_01",
+          "time_str": "02:19:33",
+          "seconds": 8373,
+          "heading": "飛行場襲撃（Part 1）に参戦・罪状確認と精算",
+          "summary": "配信前半でSnow Rabbit飛行場襲撃に参加し、逮捕後の罪状確認（殺人・銃刀法違反）と罰金精算までの流れを共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 79,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/XNvQ-M4c4zc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=XNvQ-M4c4zc&t=8373s"
+        }
+      ]
+    },
+    {
+      "id": "yt_G_kxx0SFqIw",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】抱え込まない VCR STORY Day5-2【GTA Ⅴ】",
+      "start_iso": "2026-12-17T23:19:51+09:00",
+      "duration": "03:42:52",
+      "url": "https://www.youtube.com/watch?v=G_kxx0SFqIw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibu_d5_02",
+          "time_str": "00:59:40",
+          "seconds": 3580,
+          "heading": "ボーラーLE爆破事件を目撃「僕の視点窓撃ってたら急に爆発した」",
+          "summary": "Kamito・叶のボーラーLE防弾検証中に車両が大爆発。「僕の視点窓撃ってたら急に爆発したんだよな」と驚愕した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_baller_boom",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 91,
+          "tags": [
+            "ボーラーLE",
+            "爆発"
+          ],
+          "image": "https://i.ytimg.com/vi/G_kxx0SFqIw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G_kxx0SFqIw&t=3580s"
+        },
+        {
+          "id": "shibu_d5_03",
+          "time_str": "02:22:22",
+          "seconds": 8542,
+          "heading": "宝石店強盗2回目で脱出・屋上警戒に参加",
+          "summary": "Snow Rabbitの宝石店強盗2回目へ出撃し、「宝石店前の屋上」などの警戒情報を共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "渋谷ハル",
+            "英リサ",
+            "叶"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/G_kxx0SFqIw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G_kxx0SFqIw&t=8542s"
+        },
+        {
+          "id": "shibu_d5_04",
+          "time_str": "03:14:42",
+          "seconds": 11682,
+          "heading": "「透明バグ＆歩くクリスマスツリー」で周囲を爆笑の渦に",
+          "summary": "深夜、「はるさんが透明人間になっちゃった」という透明バグに遭遇し、英リサやゆらぎゆららにイジられて大盛り上がりした。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shibuharu_invisible_tree",
+          "involved": [
+            "渋谷ハル",
+            "英リサ",
+            "ゆらぎゆら"
+          ],
+          "heat": 87,
+          "tags": [
+            "透明バグ",
+            "クリスマスツリー"
+          ],
+          "image": "https://i.ytimg.com/vi/G_kxx0SFqIw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G_kxx0SFqIw&t=11682s"
+        }
+      ]
+    },
+    {
+      "id": "yt_QuRNYo1Kfo0",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（副ボス）",
+      "character_name": "",
+      "channel": "英リサ.Hanabusa Lisa",
+      "title": "【VCR STORY】自分なんでもやります　# ５ 【ぶいすぽっ！/英リサ】",
+      "start_iso": "2026-12-17T23:20:16+09:00",
+      "duration": "03:47:50",
+      "url": "https://www.youtube.com/watch?v=QuRNYo1Kfo0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lisa_d5_01",
+          "time_str": "02:21:56",
+          "seconds": 8516,
+          "heading": "宝石店強盗2回目で屋上情報を連携",
+          "summary": "Snow Rabbit副ボスとして宝石店強盗2回目に参戦し、「宝石店前の屋上」など現場情報を味方と共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "英リサ",
+            "渋谷ハル",
+            "一ノ瀬うるは"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/QuRNYo1Kfo0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QuRNYo1Kfo0&t=8516s"
+        },
+        {
+          "id": "lisa_d5_02",
+          "time_str": "03:32:51",
+          "seconds": 12771,
+          "heading": "渋谷ハルの透明バグ＆「草」イジりで大爆笑",
+          "summary": "深夜に姿が見えない渋谷ハルと遭遇し、その見た目を「草」とイジり倒して配信終盤を盛り上げた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shibuharu_invisible_tree",
+          "involved": [
+            "英リサ",
+            "渋谷ハル",
+            "ゆらぎゆら"
+          ],
+          "heat": 85,
+          "tags": [
+            "透明バグ",
+            "ドッキリ"
+          ],
+          "image": "https://i.ytimg.com/vi/QuRNYo1Kfo0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QuRNYo1Kfo0&t=12771s"
+        }
+      ]
+    },
+    {
+      "id": "yt_laJWPaLWyfk",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "伊波ライ / Inami Rai【にじさんじ】",
+      "title": "【 VCR STORY 】#4 昨日のリベンジ【 伊波ライ / にじさんじ 】",
+      "start_iso": "2026-12-17T19:43:17+09:00",
+      "duration": "08:07:56",
+      "url": "https://www.youtube.com/watch?v=laJWPaLWyfk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "inami_d5_01",
+          "time_str": "00:37:29",
+          "seconds": 2249,
+          "heading": "飛行場襲撃にSnow Rabbitとして参加し逮捕",
+          "summary": "「昨日のリベンジ」をテーマに飛行場襲撃へ出撃したが、警察に確保された。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "伊波ライ",
+            "Kamito",
+            "叢雲カゲツ"
+          ],
+          "heat": 78,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/laJWPaLWyfk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=laJWPaLWyfk&t=2249s"
+        },
+        {
+          "id": "inami_d5_02",
+          "time_str": "02:47:21",
+          "seconds": 10041,
+          "heading": "宝石店強盗1回目で突入・カバー役を担当",
+          "summary": "Snow Rabbitの宝石店強盗1回目でポジションを守りつつ「警察とか来たら邪魔しに行く」と連携した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "伊波ライ",
+            "叶",
+            "Kamito"
+          ],
+          "heat": 80,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/laJWPaLWyfk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=laJWPaLWyfk&t=10041s"
+        },
+        {
+          "id": "inami_d5_03",
+          "time_str": "05:43:26",
+          "seconds": 20606,
+          "heading": "宝石店強盗2回目で逃走アジトを確認しながら参戦",
+          "summary": "深夜の宝石店強盗2回目にも参加し、逃走用アジトの扱いを相談しつつ立ち回った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "伊波ライ",
+            "叶",
+            "叢雲カゲツ"
+          ],
+          "heat": 80,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/laJWPaLWyfk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=laJWPaLWyfk&t=20606s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Y513Z92WdGQ",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】犯罪成功したい day5【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-17T18:02:13+09:00",
+      "duration": "08:59:42",
+      "url": "https://www.youtube.com/watch?v=Y513Z92WdGQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d5_01",
+          "time_str": "02:07:37",
+          "seconds": 7657,
+          "heading": "飛行場襲撃に参加・方面状況を確認",
+          "summary": "Snow Rabbitの飛行場襲撃に参戦し、警察の動きを確認しながら行動した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_airfield",
+          "involved": [
+            "叢雲カゲツ",
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 78,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Y513Z92WdGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Y513Z92WdGQ&t=7657s"
+        },
+        {
+          "id": "kagetsu_d5_02",
+          "time_str": "04:28:27",
+          "seconds": 16107,
+          "heading": "宝石店強盗1回目で連携して警察を警戒",
+          "summary": "宝石店強盗1回目で味方と合流し、「警察とか来たら邪魔しに行く」とサポートを担った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel1",
+          "involved": [
+            "叢雲カゲツ",
+            "叶",
+            "兎咲ミミ"
+          ],
+          "heat": 79,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Y513Z92WdGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Y513Z92WdGQ&t=16107s"
+        },
+        {
+          "id": "kagetsu_d5_03",
+          "time_str": "07:22:49",
+          "seconds": 26569,
+          "heading": "宝石店強盗2回目で金持ち脱出をフォロー",
+          "summary": "宝石店強盗2回目にも出撃し、金持ちの脱出状況を追いながら走り抜いた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_snowrabbit_jewel2",
+          "involved": [
+            "叢雲カゲツ",
+            "叶",
+            "伊波ライ"
+          ],
+          "heat": 80,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/Y513Z92WdGQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Y513Z92WdGQ&t=26569s"
+        }
+      ]
+    },
+    {
+      "id": "yt_jokkY8Z8GBE",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】お金が足りません DAY.5【ぺいんと】",
+      "start_iso": "2026-12-17T18:01:30+09:00",
+      "duration": "09:00:34",
+      "url": "https://www.youtube.com/watch?v=jokkY8Z8GBE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d5_01",
+          "time_str": "02:27:56",
+          "seconds": 8876,
+          "heading": "フェンリル（赤）宝石店強盗に参戦",
+          "summary": "赤ギャングの宝石店強盗へ参加し、「宝石来てくれたら雑に打つよ」と周囲の警察へ備えた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_jewel",
+          "involved": [
+            "ぺいんと",
+            "エクス・アルビオ",
+            "葛葉"
+          ],
+          "heat": 82,
+          "tags": [
+            "宝石店強盗",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/jokkY8Z8GBE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jokkY8Z8GBE&t=8876s"
+        },
+        {
+          "id": "peinto_d5_02",
+          "time_str": "05:01:53",
+          "seconds": 18113,
+          "heading": "客船強盗で配置確認〜回収戦線",
+          "summary": "客船強盗でメンバーの配置（ボイラー等）を共有しながら警察の包囲網へ立ち向かった。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "ぺいんと",
+            "エクス・アルビオ",
+            "魔界ノりりむ"
+          ],
+          "heat": 84,
+          "tags": [
+            "客船強盗",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/jokkY8Z8GBE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jokkY8Z8GBE&t=18113s"
+        },
+        {
+          "id": "peinto_d5_03",
+          "time_str": "07:53:36",
+          "seconds": 28416,
+          "heading": "初ユニオン強盗で連絡・状況報告を担当し単独ヘリ脱出へ",
+          "summary": "赤ギャング初のユニオン強盗で運営・味方との連絡や高速穴報告を担い、終盤の乱戦を単独ヘリで生還した。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "ぺいんと",
+            "エクス・アルビオ",
+            "葛葉"
+          ],
+          "heat": 93,
+          "tags": [
+            "ユニオン",
+            "単独ヘリ生還"
+          ],
+          "image": "https://i.ytimg.com/vi/jokkY8Z8GBE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jokkY8Z8GBE&t=28416s"
+        }
+      ]
+    },
+    {
+      "id": "yt_LyfDWisPPPk",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗DAY5 : ギャングの資金をためるぞっ！！！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-17T19:22:11+09:00",
+      "duration": "07:42:09",
+      "url": "https://www.youtube.com/watch?v=LyfDWisPPPk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d5_01",
+          "time_str": "00:55:38",
+          "seconds": 3338,
+          "heading": "フェンリル（赤）宝石店強盗で内部担当として出撃",
+          "summary": "赤ギャングの宝石店強盗に参戦し、中で宝石を奪う役目を担った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_jewel",
+          "involved": [
+            "魔界ノりりむ",
+            "エクス・アルビオ",
+            "藍沢エマ"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/LyfDWisPPPk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=LyfDWisPPPk&t=3338s"
+        },
+        {
+          "id": "ririmu_d5_02",
+          "time_str": "03:44:51",
+          "seconds": 13491,
+          "heading": "客船強盗でハシゴ側を鉄壁防衛し味方から大絶賛",
+          "summary": "客船強盗の防衛戦で見事なエイムと位置取りを見せ、「やったやったナイス」と沸きながら警察を抑え切った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "魔界ノりりむ",
+            "エクス・アルビオ",
+            "藍沢エマ"
+          ],
+          "heat": 93,
+          "tags": [
+            "客船強盗",
+            "防衛無双"
+          ],
+          "image": "https://i.ytimg.com/vi/LyfDWisPPPk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=LyfDWisPPPk&t=13491s"
+        },
+        {
+          "id": "ririmu_d5_03",
+          "time_str": "06:31:40",
+          "seconds": 23500,
+          "heading": "初ユニオン強盗に向けてヘリ申請クールタイムを確認",
+          "summary": "ユニオン大型強盗の直前、タブレットのヘリ申請状況を確認して出撃準備を整えた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "魔界ノりりむ",
+            "花芽なずな",
+            "エクス・アルビオ"
+          ],
+          "heat": 88,
+          "tags": [
+            "ユニオン",
+            "ヘリ戦"
+          ],
+          "image": "https://i.ytimg.com/vi/LyfDWisPPPk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=LyfDWisPPPk&t=23500s"
+        }
+      ]
+    },
+    {
+      "id": "yt_6csnLk_Ueyw",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "藍沢エマ / Aizawa Ema",
+      "title": "【VCR STORY】#5 成功祈願【ぶいすぽっ！/ 藍沢エマ】",
+      "start_iso": "2026-12-17T18:04:05+09:00",
+      "duration": "09:00:17",
+      "url": "https://www.youtube.com/watch?v=6csnLk_Ueyw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ema_d5_01",
+          "time_str": "02:14:32",
+          "seconds": 8072,
+          "heading": "宝石店強盗で「死んだら大声で無線」と確認して出撃",
+          "summary": "フェンリル（赤）の宝石店強盗に向けた連携ルールを確認し、屋上警戒ポジションへ入った。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_jewel",
+          "involved": [
+            "藍沢エマ",
+            "エクス・アルビオ",
+            "魔界ノりりむ"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/6csnLk_Ueyw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6csnLk_Ueyw&t=8072s"
+        },
+        {
+          "id": "ema_d5_02",
+          "time_str": "05:07:45",
+          "seconds": 18465,
+          "heading": "客船強盗で海からの侵入・離脱を警戒",
+          "summary": "客船強盗で「泳いでくるかな」と海戦を警戒し、終盤の離脱で海へ飛び込んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_ship",
+          "involved": [
+            "藍沢エマ",
+            "エクス・アルビオ",
+            "魔界ノりりむ"
+          ],
+          "heat": 83,
+          "tags": [
+            "客船強盗",
+            "海中手錠"
+          ],
+          "image": "https://i.ytimg.com/vi/6csnLk_Ueyw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6csnLk_Ueyw&t=18465s"
+        },
+        {
+          "id": "ema_d5_03",
+          "time_str": "07:54:51",
+          "seconds": 28491,
+          "heading": "初ユニオン強盗に向けてグレ威嚇作戦を確認",
+          "summary": "フェンリル初のユニオン強盗で「グレ投げて爆発して飛ばすよ」とハッタリ作戦に笑いながら備えた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "藍沢エマ",
+            "エクス・アルビオ",
+            "ぺいんと"
+          ],
+          "heat": 85,
+          "tags": [
+            "ユニオン",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/6csnLk_Ueyw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6csnLk_Ueyw&t=28491s"
+        }
+      ]
+    },
+    {
+      "id": "yt_QXu_0wA3_c8",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Capella（紫）",
+      "character_name": "",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
+      "start_iso": "2026-12-17T18:07:43+09:00",
+      "duration": "01:51:46",
+      "url": "https://www.youtube.com/watch?v=QXu_0wA3_c8",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "rou_d5_01",
+          "time_str": "01:41:19",
+          "seconds": 6079,
+          "heading": "Capella（紫）客船強盗でクルーザー出動・回収戦を指揮",
+          "summary": "Part 1にてCapellaの客船強盗に参加し、警察ヘリ・突入部隊を相手に連携して戦果を挙げた。",
+          "role_id": "gang",
+          "event_id": "evt_day5_capella_ship",
+          "involved": [
+            "小柳ロウ",
+            "花芽なずな",
+            "神成きゅぴ"
+          ],
+          "heat": 84,
+          "tags": [
+            "客船強盗",
+            "Capella"
+          ],
+          "image": "https://i.ytimg.com/vi/QXu_0wA3_c8/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QXu_0wA3_c8&t=6079s"
+        }
+      ]
+    },
+    {
+      "id": "yt_0Bq5LGTX9Bo",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "gang",
+      "faction": "Capella（紫）",
+      "character_name": "",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
+      "start_iso": "2026-12-18T00:32:01+09:00",
+      "duration": "02:29:08",
+      "url": "https://www.youtube.com/watch?v=0Bq5LGTX9Bo",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "rou_d5_02",
+          "time_str": "00:17:04",
+          "seconds": 1024,
+          "heading": "深夜のPart 2ログインで金持ち脱出カバー体制を確認",
+          "summary": "日付を跨いでPart 2を開始し、中の金持ちが逃げるためのカバー体制を確認した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "小柳ロウ"
+          ],
+          "heat": 72,
+          "tags": [
+            "Capella",
+            "ログイン"
+          ],
+          "image": "https://i.ytimg.com/vi/0Bq5LGTX9Bo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=0Bq5LGTX9Bo&t=1024s"
+        }
+      ]
+    },
+    {
+      "id": "yt_i6UJ5dmv7-E",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店長）",
+      "character_name": "",
+      "channel": "イブラヒム【にじさんじ】",
+      "title": "【VCR STORY│GTA】様子見していこう⑤【イブラヒム/にじさんじ】",
+      "start_iso": "2026-12-17T20:11:11+09:00",
+      "duration": "02:59:51",
+      "url": "https://www.youtube.com/watch?v=i6UJ5dmv7-E",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ibu_d5_01",
+          "time_str": "00:39:21",
+          "seconds": 2361,
+          "heading": "パチスロVCR8156店「7の付く日」イベント準備＆開店対応",
+          "summary": "店長として「参加確認ボタン忘れずに」と呼びかけながら、7の付く日イベントを仕切った。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "イブラヒム",
+            "千燈ゆうひ"
+          ],
+          "heat": 83,
+          "tags": [
+            "パチスロ",
+            "7の付く日"
+          ],
+          "image": "https://i.ytimg.com/vi/i6UJ5dmv7-E/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=i6UJ5dmv7-E&t=2361s"
+        }
+      ]
+    },
+    {
+      "id": "yt_QEEQ-emVPlc",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店長）",
+      "character_name": "",
+      "channel": "イブラヒム【にじさんじ】",
+      "title": "【VCR STORY│GTA】様子見していこう⑤改【イブラヒム/にじさんじ】",
+      "start_iso": "2026-12-17T23:16:29+09:00",
+      "duration": "03:42:53",
+      "url": "https://www.youtube.com/watch?v=QEEQ-emVPlc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ibu_d5_02",
+          "time_str": "00:39:21",
+          "seconds": 2361,
+          "heading": "深夜パチスロ営業（Part 2）：「ボーナスなし」冗談で来店客を沸かせる",
+          "summary": "深夜枠でも営業を続け、「このサーバーの終わりまでボーナスはなしだ」とユーモアを交えて接客した。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_midnight",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ",
+            "千燈ゆうひ"
+          ],
+          "heat": 82,
+          "tags": [
+            "パチスロ",
+            "深夜営業"
+          ],
+          "image": "https://i.ytimg.com/vi/QEEQ-emVPlc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QEEQ-emVPlc&t=2361s"
+        }
+      ]
+    },
+    {
+      "id": "yt_rUp8Ijo9Syw",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店",
+      "character_name": "",
+      "channel": "千燈ゆうひ",
+      "title": "【VCR STORY】7️⃣の付く日は⁉️🐅🌠💧🪶【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "start_iso": "2026-12-17T20:25:24+09:00",
+      "duration": "06:38:18",
+      "url": "https://www.youtube.com/watch?v=rUp8Ijo9Syw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yuuhi_d5_01",
+          "time_str": "00:26:37",
+          "seconds": 1597,
+          "heading": "「7の付く日」パチスロ店に出勤・設定作業の大変さを吐露",
+          "summary": "パチスロVCR8156店のスタッフとして開店準備に追われ、「あれ設定すんのめちゃめちゃめんどくさい」と笑いながら対応した。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム"
+          ],
+          "heat": 80,
+          "tags": [
+            "パチスロ",
+            "7の付く日"
+          ],
+          "image": "https://i.ytimg.com/vi/rUp8Ijo9Syw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=rUp8Ijo9Syw&t=1597s"
+        },
+        {
+          "id": "yuuhi_d5_02",
+          "time_str": "03:24:51",
+          "seconds": 12291,
+          "heading": "深夜パチスロ営業で「7000枚・7000万」級の出玉に大騒ぎ",
+          "summary": "深夜の常連客・大物客の勝負を見守りながら、店内トークを賑やかに回した。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_midnight",
+          "involved": [
+            "千燈ゆうひ",
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 79,
+          "tags": [
+            "パチスロ",
+            "深夜営業"
+          ],
+          "image": "https://i.ytimg.com/vi/rUp8Ijo9Syw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=rUp8Ijo9Syw&t=12291s"
+        }
+      ]
+    },
+    {
+      "id": "yt_H4d60p5BIXI",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（副店長）",
+      "character_name": "",
+      "channel": "メイカちゃんねる",
+      "title": "【VCR STORY】パチスロ副店長。店は今どうなってるんだ？！【歌衣メイカ】",
+      "start_iso": "2026-12-17T22:39:42+09:00",
+      "duration": "04:21:07",
+      "url": "https://www.youtube.com/watch?v=H4d60p5BIXI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "meika_d5_01",
+          "time_str": "00:05:02",
+          "seconds": 302,
+          "heading": "副店長ログインで「17日（7の付く日）」の営業状況を確認",
+          "summary": "パチスロVCR8156店へ出勤を果たし、来店客と盛り上がるホールの様子を確認した。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "歌衣メイカ",
+            "イブラヒム"
+          ],
+          "heat": 80,
+          "tags": [
+            "パチスロ",
+            "副店長"
+          ],
+          "image": "https://i.ytimg.com/vi/H4d60p5BIXI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=H4d60p5BIXI&t=302s"
+        },
+        {
+          "id": "meika_d5_02",
+          "time_str": "01:46:15",
+          "seconds": 6375,
+          "heading": "深夜パチスロ営業でプラス収支を見守り白熱トーク",
+          "summary": "深夜帯も副店長としてホールに立ち、勝負を繰り広げる客を見守って締めた。",
+          "role_id": "citizen",
+          "event_id": "evt_day5_pachi_midnight",
+          "involved": [
+            "歌衣メイカ",
+            "イブラヒム",
+            "神成きゅぴ"
+          ],
+          "heat": 81,
+          "tags": [
+            "パチスロ",
+            "深夜営業"
+          ],
+          "image": "https://i.ytimg.com/vi/H4d60p5BIXI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=H4d60p5BIXI&t=6375s"
+        }
+      ]
+    },
+    {
+      "id": "yt_FlR5K2mw0x0",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "other",
+      "faction": "フリー／犯罪",
+      "character_name": "",
+      "channel": "Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー",
+      "title": "【VCR STORY】5日目！ヘリコプターに乗る也。そして伝説へ【薬師寺メイ/ウラロジゲームカンパニー】",
+      "start_iso": "2026-12-17T20:00:03+09:00",
+      "duration": "07:03:59",
+      "url": "https://www.youtube.com/watch?v=FlR5K2mw0x0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mei_d5_01",
+          "time_str": "00:23:20",
+          "seconds": 1400,
+          "heading": "飛行場へ向かうヘリ故障ハプニング＆詫びマウス飲み干し",
+          "summary": "飛行場でヘリトラブルに直面して笑いながら対応し、序盤から濃いハプニング連発のスタートとなった。",
+          "role_id": "other",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 77,
+          "tags": [
+            "ヘリ故障",
+            "ハプニング"
+          ],
+          "image": "https://i.ytimg.com/vi/FlR5K2mw0x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=FlR5K2mw0x0&t=1400s"
+        },
+        {
+          "id": "mei_d5_02",
+          "time_str": "02:03:20",
+          "seconds": 7400,
+          "heading": "「クロネコ引っ越し屋」偽装空き巣で警官2キル＆1500万指名手配",
+          "summary": "引っ越し業者を装って空き巣に挑んだ末に警察と激しい銃撃戦となり、高額の指名手配を背負った。",
+          "role_id": "other",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 84,
+          "tags": [
+            "空き巣",
+            "指名手配"
+          ],
+          "image": "https://i.ytimg.com/vi/FlR5K2mw0x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=FlR5K2mw0x0&t=7400s"
+        },
+        {
+          "id": "mei_d5_03",
+          "time_str": "04:03:20",
+          "seconds": 14600,
+          "heading": "プール清掃車に誤乗「ほなええか」でゆるっと続行",
+          "summary": "VCR内の移動中にプール清掃車へ誤って乗り込んでしまうも、そのままマイペースに街を駆け抜けた。",
+          "role_id": "other",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 75,
+          "tags": [
+            "プール清掃車",
+            "マイペース"
+          ],
+          "image": "https://i.ytimg.com/vi/FlR5K2mw0x0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=FlR5K2mw0x0&t=14600s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Nx8GuZAGAuk",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】仕事もギャンブルもほどほどにね【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-17T18:00:42+09:00",
+      "duration": "09:04:12",
+      "url": "https://www.youtube.com/watch?v=Nx8GuZAGAuk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d5_01",
+          "time_str": "01:07:13",
+          "seconds": 4033,
+          "heading": "Capella客船強盗で警察出動・ヘリ確保を調整",
+          "summary": "Capellaの客船強盗に警察側として出動し、「みんなヘリもない」と状況を確認しながら対応した。",
+          "role_id": "police",
+          "event_id": "evt_day5_capella_ship",
+          "involved": [
+            "神成きゅぴ",
+            "小柳ロウ",
+            "花芽なずな"
+          ],
+          "heat": 80,
+          "tags": [
+            "客船強盗",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/Nx8GuZAGAuk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Nx8GuZAGAuk&t=4033s"
+        },
+        {
+          "id": "qpi_d5_02",
+          "time_str": "03:55:02",
+          "seconds": 14102,
+          "heading": "非番でパチスロ「7の付く日」店を覗き、設定トークに爆笑",
+          "summary": "警察勤務の合間にパチスロVCR8156店へ立ち寄り、「設定1とかいうレベルじゃない」と賑わう店内を楽しんだ。",
+          "role_id": "police",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム",
+            "Kamito"
+          ],
+          "heat": 78,
+          "tags": [
+            "パチスロ",
+            "非番"
+          ],
+          "image": "https://i.ytimg.com/vi/Nx8GuZAGAuk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Nx8GuZAGAuk&t=14102s"
+        },
+        {
+          "id": "qpi_d5_03",
+          "time_str": "06:06:40",
+          "seconds": 22000,
+          "heading": "深夜帯のパチスロ戦線にも顔を出して一喜一憂",
+          "summary": "深夜のパチスロ店でも「スロできる」と笑いながら台を見守った。",
+          "role_id": "police",
+          "event_id": "evt_day5_pachi_midnight",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム"
+          ],
+          "heat": 77,
+          "tags": [
+            "パチスロ",
+            "深夜営業"
+          ],
+          "image": "https://i.ytimg.com/vi/Nx8GuZAGAuk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Nx8GuZAGAuk&t=22000s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Bws_6BOXUzQ",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "花芽なずな / Nazuna Kaga",
+      "title": "【VCR STORY】サーマルを思い出せ！！【ぶいすぽ/花芽なずな】",
+      "start_iso": "2026-12-17T18:01:13+09:00",
+      "duration": "09:01:32",
+      "url": "https://www.youtube.com/watch?v=Bws_6BOXUzQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "nazuna_d5_01",
+          "time_str": "01:07:40",
+          "seconds": 4060,
+          "heading": "Capella客船強盗で警察ヘリ出動＆地上配置を確認",
+          "summary": "Capella客船強盗に警察側として出動し、「クルーザーの下に行く人いないすか」と連携を呼びかけた。",
+          "role_id": "police",
+          "event_id": "evt_day5_capella_ship",
+          "involved": [
+            "花芽なずな",
+            "小柳ロウ",
+            "神成きゅぴ"
+          ],
+          "heat": 82,
+          "tags": [
+            "客船強盗",
+            "サーマル",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/Bws_6BOXUzQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Bws_6BOXUzQ&t=4060s"
+        },
+        {
+          "id": "nazuna_d5_02",
+          "time_str": "07:55:36",
+          "seconds": 28536,
+          "heading": "フェンリル初ユニオン強盗で宝石店との同時発生を警戒",
+          "summary": "「本来はユニオンが起こるはずなんだけど宝石店が起きてんだ」と緊迫する無線下で上空索敵を続けた。",
+          "role_id": "police",
+          "event_id": "evt_day5_shenrir_union",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "魔界ノりりむ"
+          ],
+          "heat": 92,
+          "tags": [
+            "ユニオン",
+            "サーマル司令塔"
+          ],
+          "image": "https://i.ytimg.com/vi/Bws_6BOXUzQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Bws_6BOXUzQ&t=28536s"
+        }
+      ]
+    },
+    {
+      "id": "yt_HSCs_VprDQM",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "紫宮るな /shinomiya runa",
+      "title": "【 VCR STORY 】まったりさん【 ぶいすぽっ！/紫宮るな 】",
+      "start_iso": "2026-12-17T18:04:44+09:00",
+      "duration": "08:57:39",
+      "url": "https://www.youtube.com/watch?v=HSCs_VprDQM",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "runa_d5_01",
+          "time_str": "03:54:09",
+          "seconds": 14049,
+          "heading": "パチスロ店の賑わいに立ち寄りまったり雑談",
+          "summary": "メカニック勤務の合間にパチスロ周辺で「この煙台は勝手につけたんで」と穏やかに会話した。",
+          "role_id": "mechanic",
+          "event_id": "evt_day5_pachi_7day_riot",
+          "involved": [
+            "紫宮るな",
+            "Kamito"
+          ],
+          "heat": 76,
+          "tags": [
+            "パチスロ",
+            "メカニック"
+          ],
+          "image": "https://i.ytimg.com/vi/HSCs_VprDQM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=HSCs_VprDQM&t=14049s"
+        },
+        {
+          "id": "runa_d5_02",
+          "time_str": "06:10:20",
+          "seconds": 22220,
+          "heading": "Kamitoの「ボーラーLE」防弾貫通をメカニック視点で検証",
+          "summary": "爆発事件直後にボーラーLEを確認し、「一見防弾っぽいけど貫通してた」「もうガリオを使ってる気持ち」と冷静にコメントした。",
+          "role_id": "mechanic",
+          "event_id": "evt_day5_baller_boom",
+          "involved": [
+            "紫宮るな",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 87,
+          "tags": [
+            "ボーラーLE",
+            "防弾検証",
+            "メカニック"
+          ],
+          "image": "https://i.ytimg.com/vi/HSCs_VprDQM/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=HSCs_VprDQM&t=22220s"
+        }
+      ]
+    },
+    {
+      "id": "yt_NaKGTNjKRpE",
+      "platform": "youtube",
+      "day": 5,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 05】今日も全力メカニック‼️【ゆらぎゆら/ミリプロ】",
+      "start_iso": "2026-12-17T18:00:07+09:00",
+      "duration": "09:25:19",
+      "url": "https://www.youtube.com/watch?v=NaKGTNjKRpE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yura_d5_01",
+          "time_str": "08:37:36",
+          "seconds": 31056,
+          "heading": "深夜のメカニック客・渋谷ハルの「透明バグ」に驚愕",
+          "summary": "深夜の修理対応で「なんかバグってマジで透明になった」という渋谷ハルに遭遇し、大爆笑した。",
+          "role_id": "mechanic",
+          "event_id": "evt_day5_shibuharu_invisible_tree",
+          "involved": [
+            "ゆらぎゆら",
+            "渋谷ハル",
+            "英リサ"
+          ],
+          "heat": 84,
+          "tags": [
+            "透明バグ",
+            "メカニック"
+          ],
+          "image": "https://i.ytimg.com/vi/NaKGTNjKRpE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=NaKGTNjKRpE&t=31056s"
         }
       ]
     }

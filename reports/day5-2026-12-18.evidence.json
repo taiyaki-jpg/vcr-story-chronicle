@@ -1,0 +1,1140 @@
+{
+  "day": 5,
+  "window_jst": [
+    "2026-12-17T06:00:00+09:00",
+    "2026-12-18T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_01@00:03:46] かみと-KamitoChannel- Kamito本人の冒頭アプデ読み上げ字幕を確認 — 逐語抜粋: 226s「え、今日のアップデート内容を確認したいと思います。えー、中希望犯罪の追加、クルーザーゴートが追加されました。え」",
+      "note": "Kamito本人の冒頭アプデ読み上げ字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7650,
+        9450
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_02@02:09:17] かみと-KamitoChannel- Kamito本人の飛行場逮捕〜罰金共有字幕を確認 — 逐語抜粋: 7757s「飛行場飛行場飛行場プレイヤー殺人重頭法違反。」 / 9313s「え、1600万だよね。罰金」 / 9331s「あの、マジで、あの、そう、罰金券以外は払えません。今回」",
+      "note": "Kamito本人の飛行場逮捕〜罰金共有字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10200,
+        10520
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_03@02:52:16] かみと-KamitoChannel- Kamito本人のパチスロ台選び独白を確認 — 逐語抜粋: 10308s「あ、最終った台がログなんじゃねえかと思いながら打つが入ってないわけながら撃たなきゃいけない。この敗了。あ、じゃ」 / 10336s「ちょっと西がえぐくてこの台こちポちポち」",
+      "note": "Kamito本人のパチスロ台選び独白を確認"
+    },
+    {
+      "topic_id": "kamito_d5_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11000,
+        11300
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_04@03:05:00] かみと-KamitoChannel- Kamito本人のパチスロ実況を確認 — 逐語抜粋: 11100s「隣の人が台パしてますね。」 / 11173s「この台は開いてんのか?」 / 11195s「いい台だね。」",
+      "note": "Kamito本人のパチスロ実況を確認"
+    },
+    {
+      "topic_id": "kamito_d5_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16980,
+        17320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_05@04:44:58] かみと-KamitoChannel- Kamito本人の尋問取引〜30分収監リアクションを確認 — 逐語抜粋: 17098s「120万くらい。」 / 17246s「あれだけの情報渡して。」 / 17252s「30分かよ。」",
+      "note": "Kamito本人の尋問取引〜30分収監リアクションを確認"
+    },
+    {
+      "topic_id": "kamito_d5_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21880,
+        22180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_06@06:05:55] かみと-KamitoChannel- Kamito本人のボーラーLE爆発直後の会話を確認 — 逐語抜粋: 21955s「あれ乗った?防弾グラフ乗った?」 / 21968s「あの、あ、ごめん。あの、防弾ついてるみたいな話。」 / 21978s「なんか爆発が起きたよ。今」",
+      "note": "Kamito本人のボーラーLE爆発直後の会話を確認"
+    },
+    {
+      "topic_id": "kamito_d5_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26480,
+        27220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_07@07:23:40] かみと-KamitoChannel- Kamito本人の時計台連携無線を確認 — 逐語抜粋: 26490s「うんと基本的に俺がその時計台の方、あっち」 / 26620s「あのさんリモセハミちゃんの時計台がめっちゃ人来たってなったらちょっとラムの代わりにでももう」 / 27116s「時計灯の連絡はまたお願いします。さっきみたいに。」",
+      "note": "Kamito本人の時計台連携無線を確認"
+    },
+    {
+      "topic_id": "kamito_d5_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30420,
+        30980
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_08@08:28:02] かみと-KamitoChannel- Kamito本人のシヴァ詰問・プーラー談義を確認 — 逐語抜粋: 30482s「何サボってんすか?」 / 30485s「何が何がサボってるじゃね。仕事中っすよ。邪魔しで」 / 30908s「あの真のあのプーラーは」",
+      "note": "Kamito本人のシヴァ詰問・プーラー談義を確認"
+    },
+    {
+      "topic_id": "kamito_d5_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31500,
+        31760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ToDHjJT3yRI"
+      ],
+      "speaker_check": "[kamito_d5_09@08:46:45] かみと-KamitoChannel- Kamito本人の締め雑談を確認 — 逐語抜粋: 31605s「設定1だったのにさ、」 / 31611s「あんなに合算100行ってたのやばくない」",
+      "note": "Kamito本人の締め雑談を確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_01",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        240,
+        420
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_01@00:04:20] 柊ツルギ (Twitch) Twitch ASR 240..420sを直接確認 — 逐語抜粋: 408s「玉を300発持つ」",
+      "note": "Twitch ASR 240..420sを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_02",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        1200,
+        1380
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_02@00:21:00] 柊ツルギ (Twitch) Twitch ASR 1200..1380sを直接確認 — 逐語抜粋: 1240s「ラーク組みが持ったほうが強そうだと思ってるんですけど」 / 1247s「じゃあロレツルギ?」",
+      "note": "Twitch ASR 1200..1380sを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_03",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        3200,
+        3380
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_03@00:54:20] 柊ツルギ (Twitch) Twitch ASR 3200..3380sを直接確認 — 逐語抜粋: 3330s「ドリーム絶対成功できるからのやつじゃん」",
+      "note": "Twitch ASR 3200..3380sを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_04",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        4560,
+        4800
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_04@01:17:20] 柊ツルギ (Twitch) Twitch ASR 4560..4800sを直接確認 — 逐語抜粋: 4660s「運ぶだけの人生で終わっていんすか?」 / 4666s「戦いましょう。」",
+      "note": "Twitch ASR 4560..4800sを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_05",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        6080,
+        6260
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_05@01:42:35] 柊ツルギ (Twitch) Twitch ASR 6080..6260sを直接確認（葛葉視点とも-17201sで一致） — 逐語抜粋: 6143s「このジャギジャギやばいでしょ」 / 6158s「ノイズキャンセルで消えちゃったやん」 / 6229s「もうLTKの決勝の3キルからずっと3キルしてる今まで」",
+      "note": "Twitch ASR 6080..6260sを直接確認（葛葉視点とも-17201sで一致）"
+    },
+    {
+      "topic_id": "tsurugi_d5_06",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        6860,
+        7040
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_06@01:56:12] 柊ツルギ (Twitch) Twitch ASR 6860..7040sを直接確認 — 逐語抜粋: 6972s「理想はこの階段登っている時、ガチ無防備だからそこへっしょワンパン」 / 7005s「あえて流すのも大事ってことね」",
+      "note": "Twitch ASR 6860..7040sを直接確認"
+    },
+    {
+      "topic_id": "tsurugi_d5_07",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        8050,
+        8250
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_07@02:15:39] 柊ツルギ (Twitch) Twitch ASR 8050..8250sを直接確認（ローレン視点と-17135sで一致） — 逐語抜粋: 8057s「シーローになれるかどうかここで勝てるとキャラ便にまたなるかもしれませんか」 / 8063s「ペパー ペパー ペパー ペパー」 / 8141s「白頭目でちょっと言わせてもらうけど、」",
+      "note": "Twitch ASR 8050..8250sを直接確認（ローレン視点と-17135sで一致）"
+    },
+    {
+      "topic_id": "tsurugi_d5_08",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        10980,
+        11160
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2961232546"
+      ],
+      "speaker_check": "[tsurugi_d5_08@03:03:50] 柊ツルギ (Twitch) Twitch ASR 10980..11160sを直接確認（ローレン視点と-17134sで一致） — 逐語抜粋: 10994s「1キロ分ぐらいの重さのクレープが2個」 / 11002s「1キロのクレープ」 / 11088s「一旦V12目だ」",
+      "note": "Twitch ASR 10980..11160sを直接確認（ローレン視点と-17134sで一致）"
+    },
+    {
+      "topic_id": "lauren_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7600,
+        7820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_01@02:07:50] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の客船配置無線を確認 — 逐語抜粋: 7651s「俺さん屋上白君さ、ヘか」 / 7670s「じゃあや君ジャグジでロルさん屋上アルファさんボイラ」 / 7755s「これ屋上2人の方が安全。まるん。」",
+      "note": "ローレン本人の客船配置無線を確認"
+    },
+    {
+      "topic_id": "lauren_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10460,
+        10680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_02@02:56:05] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の客船結果無線を確認 — 逐語抜粋: 10644s「グレネードにやられた。」",
+      "note": "ローレン本人の客船結果無線を確認"
+    },
+    {
+      "topic_id": "lauren_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18020,
+        18540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_03@05:05:04] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の判断無線を確認 — 逐語抜粋: 18041s「ま、基本10分で解放なら速攻でハングレ」 / 18509s「もうこれハングレはやめて大型に備えるって感じ。」",
+      "note": "ローレン本人の判断無線を確認"
+    },
+    {
+      "topic_id": "lauren_d5_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20360,
+        20540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_04@05:40:20] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人のSF6雑談字幕を確認 — 逐語抜粋: 20414s「ジョティジティジティ」 / 20464s「え、で、だってね、ドリーム絶対成功できるからのやつじゃん。」",
+      "note": "ローレン本人のSF6雑談字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d5_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21720,
+        22290
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_05@06:03:15] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の飛行場回収連携を確認 — 逐語抜粋: 21795s「ファンキーさん降りたら俺拾えるけどそれヘリで迎え来てほしいって感じ。上だから。」 / 21851s「今回収しに行くわ。ファンキーさん。了解。了解。」",
+      "note": "ローレン本人の飛行場回収連携を確認"
+    },
+    {
+      "topic_id": "lauren_d5_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23940,
+        24140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_06@06:40:07] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の講義字幕を確認 — 逐語抜粋: 24007s「あの、ヘリポートからあの登ってくるやつ打ちまくるだけだから。」 / 24036s「いや、不利な打ち合いだと思う。エ、エン、こ、ここのこっから来んのよ。この左と右のこのうん。」 / 24057s「だからマジすると打ち合う回数は一番多いけどめっちゃ不利。」",
+      "note": "ローレン本人の講義字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d5_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24980,
+        25220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_07@06:57:07] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人のヘリ実況字幕を確認 — 逐語抜粋: 25005s「やばい。ペッパーさんのガチ」 / 25153s「が白マンタはカレにさばいていく。」",
+      "note": "ローレン本人のヘリ実況字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d5_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28080,
+        28280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_08@07:48:58] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人のクレープ談義・投資相談を確認 — 逐語抜粋: 28129s「1kg分ぐらいのなんか重さのクレープが」 / 28138s「1kgのクレープ。」 / 28219s「V12積むかヘリ買うか。」",
+      "note": "ローレン本人のクレープ談義・投資相談を確認"
+    },
+    {
+      "topic_id": "lauren_d5_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        29280,
+        29780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_09@08:08:47] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の深夜パチスロ会話を確認 — 逐語抜粋: 29327s「5000万か。あ、5000」",
+      "note": "ローレン本人の深夜パチスロ会話を確認"
+    },
+    {
+      "topic_id": "lauren_d5_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31160,
+        31450
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3AH2LgOxpkQ"
+      ],
+      "speaker_check": "[lauren_d5_10@08:39:57] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の終盤会話・独白を確認 — 逐語抜粋: 31197s「あ、オ、ひなノさんのUR」 / 31238s「え、剣に許可取ってからじゃないと白役にお金渡せない。」 / 31401s「だよね。マジで神運営だと思う俺。」",
+      "note": "ローレン本人の終盤会話・独白を確認"
+    },
+    {
+      "topic_id": "kanae_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11060,
+        11260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fO2U6nPab1Q"
+      ],
+      "speaker_check": "[kanae_d5_01@03:05:40] Kanae Channel 叶本人のボーラー爆発遭遇字幕を確認 — 逐語抜粋: 11139s「あれ?なんで僕死んだ?」 / 11145s「なんか爆発が」",
+      "note": "叶本人のボーラー爆発遭遇字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5140,
+        5360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fO2U6nPab1Q"
+      ],
+      "speaker_check": "[kanae_d5_02@01:27:05] Kanae Channel 叶本人の宝石店1回目回収字幕を確認 — 逐語抜粋: 5225s「回収した。さっきのところ。」",
+      "note": "叶本人の宝石店1回目回収字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15560,
+        15760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fO2U6nPab1Q"
+      ],
+      "speaker_check": "[kanae_d5_03@04:20:45] Kanae Channel 叶本人の宝石店2回目字幕を確認 — 逐語抜粋: 15645s「じゃあ今回こうやってやってて逃げれたらもう本命の方任せていこうかな。」",
+      "note": "叶本人の宝石店2回目字幕を確認"
+    },
+    {
+      "topic_id": "kuzuha_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18280,
+        18420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=da5mrjD3N78"
+      ],
+      "speaker_check": "[kuzuha_d5_01@05:05:42] Kuzuha Channel 葛葉本人の客船離脱ヘリ字幕を確認 — 逐語抜粋: 18342s「ヘリやばくね?待って。俺、俺ヘリ酔いすごくて。俺マジヘリ酔いすごくて。」 / 18357s「ちょ、陸か陸かな?ちょっと歩いてきたい。歩い」",
+      "note": "葛葉本人の客船離脱ヘリ字幕を確認"
+    },
+    {
+      "topic_id": "kuzuha_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23280,
+        23540
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=da5mrjD3N78"
+      ],
+      "speaker_check": "[kuzuha_d5_02@06:29:06] Kuzuha Channel 葛葉本人のツルギ邂逅字幕を確認 — 逐語抜粋: 23346s「このジャギジャギやばいでしょ。」 / 23359s「マジで。でもノイズキャンセルで消えちゃったよ。お前の声。今配信乗ってねえよ、マジで。」 / 23429s「3キル以上してるから。俺」",
+      "note": "葛葉本人のツルギ邂逅字幕を確認"
+    },
+    {
+      "topic_id": "kuzuha_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28720,
+        29180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=da5mrjD3N78"
+      ],
+      "speaker_check": "[kuzuha_d5_03@07:59:14] Kuzuha Channel 葛葉本人のユニオン終盤〜逮捕字幕を確認 — 逐語抜粋: 28755s「これ爆発で死んでます。違います。」 / 28799s「くそ。ごめん。」 / 29044s「これ縛りプレイでしょし葉さん、それ縛りプレイじゃないですか?もうその頭」",
+      "note": "葛葉本人のユニオン終盤〜逮捕字幕を確認"
+    },
+    {
+      "topic_id": "hinano_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10540,
+        10720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xj2rxvwYEIo"
+      ],
+      "speaker_check": "[hinano_d5_01@02:56:59] 橘ひなの / Hinano Tachibana 橘ひなの本人の客船1回目警察無線を確認 — 逐語抜粋: 10544s「これ最強ってまだいるん?ボイラーボイラーっている?ボイラいる?まだ敵」 / 10616s「よし。抜いた。」 / 10680s「今屋上だけできんの?」",
+      "note": "橘ひなの本人の客船1回目警察無線を確認"
+    },
+    {
+      "topic_id": "hinano_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18060,
+        18280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xj2rxvwYEIo"
+      ],
+      "speaker_check": "[hinano_d5_02@05:02:13] 橘ひなの / Hinano Tachibana 橘ひなの本人の客船配置報告を確認 — 逐語抜粋: 18133s「ヘリ私。」 / 18203s「いや、ジャグジ1かな?ワ、」 / 18223s「了解よね。ボイラー2、ジャグジ1、」",
+      "note": "橘ひなの本人の客船配置報告を確認"
+    },
+    {
+      "topic_id": "hinano_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28120,
+        28340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xj2rxvwYEIo"
+      ],
+      "speaker_check": "[hinano_d5_03@07:50:18] 橘ひなの / Hinano Tachibana 橘ひなの本人の宝石店2回目対応を確認 — 逐語抜粋: 28178s「うん。どうしよっかな。試役所の宝石点じゃない方来れる?」",
+      "note": "橘ひなの本人の宝石店2回目対応を確認"
+    },
+    {
+      "topic_id": "hinano_d5_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        29400,
+        29998
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xj2rxvwYEIo"
+      ],
+      "speaker_check": "[hinano_d5_04@08:11:07] 橘ひなの / Hinano Tachibana 橘ひなの本人のユニオン誘爆〜収束無線を確認 — 逐語抜粋: 29467s「待って。爆裂誘爆者。めっちゃめっちゃめっちゃる。やばい。やばい。やばい。これめっちゃやばい。めっちゃやばい。」 / 29692s「多分あのそこにあるの発電機で誘爆したな。」 / 29971s「大勝利です。てないよ。」",
+      "note": "橘ひなの本人のユニオン誘爆〜収束無線を確認"
+    },
+    {
+      "topic_id": "ebio_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8400,
+        9160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bWe-pC43_Iw"
+      ],
+      "speaker_check": "[ebio_d5_01@02:20:30] エクス・アルビオ -Ex Albio- エビオ本人の掛け声〜ベイト突撃を確認 — 逐語抜粋: 8430s「オ神をも」 / 8870s「台はガチ本命ベイト」 / 9066s「おお、バトリオット。」",
+      "note": "エビオ本人の掛け声〜ベイト突撃を確認"
+    },
+    {
+      "topic_id": "ebio_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18600,
+        19380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bWe-pC43_Iw"
+      ],
+      "speaker_check": "[ebio_d5_02@05:11:01] エクス・アルビオ -Ex Albio- エビオ本人の客船防衛賞賛を確認 — 逐語抜粋: 18640s「人もう全員ダウンしてるから警察。一旦大丈夫。」 / 18657s「はご側に行ってる警察も全員リムちゃんがやってくれてる。大丈夫?」 / 19363s「リニムが覚醒してたんだけど。[笑い]」",
+      "note": "エビオ本人の客船防衛賞賛を確認"
+    },
+    {
+      "topic_id": "ebio_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28620,
+        29920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bWe-pC43_Iw"
+      ],
+      "speaker_check": "[ebio_d5_03@07:57:40] エクス・アルビオ -Ex Albio- エビオ本人のユニオン指揮〜誘爆後会話を確認 — 逐語抜粋: 28660s「チェンリル初の大ゴート。アレディ。」 / 28689s「人、4人ぐらい言ってないよ。4」 / 29898s「台ぐらい止まってて誘爆して飛んだ。なんか全部。」",
+      "note": "エビオ本人のユニオン指揮〜誘爆後会話を確認"
+    },
+    {
+      "topic_id": "ebio_d5_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30640,
+        31320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bWe-pC43_Iw"
+      ],
+      "speaker_check": "[ebio_d5_04@08:31:41] エクス・アルビオ -Ex Albio- エビオ本人の反省会字幕を確認 — 逐語抜粋: 30699s「え。でもマジでブラックマネだけで7億」 / 30706s「そう金塊。ののべ棒370個とか」 / 30770s「あ、これ開始か。危ね。」",
+      "note": "エビオ本人の反省会字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8750,
+        8950
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Bka0pzlJoEE"
+      ],
+      "speaker_check": "[mimi_d5_01@02:27:17] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の飛行場襲撃字幕を確認 — 逐語抜粋: 8837s「なんか多分その飛行場に夜前よあの向かおうとしてたあのパトカーがヘリの報告受けて多分出たんだと思います。」",
+      "note": "兎咲ミミ本人の飛行場襲撃字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15980,
+        16180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Bka0pzlJoEE"
+      ],
+      "speaker_check": "[mimi_d5_02@04:27:53] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の宝石店1回目字幕を確認 — 逐語抜粋: 16073s「あ、そっちで回収してくれる?押しちゃった。」",
+      "note": "兎咲ミミ本人の宝石店1回目字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26920,
+        27140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Bka0pzlJoEE"
+      ],
+      "speaker_check": "[mimi_d5_03@07:30:08] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の宝石店2回目字幕を確認 — 逐語抜粋: 27008s「ワンラーカ目は鬼ごっこの逃げる側だから」",
+      "note": "兎咲ミミ本人の宝石店2回目字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7840,
+        8040
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=AkyUBIIzYUY"
+      ],
+      "speaker_check": "[uruha_d5_01@02:12:19] 一ノ瀬うるは 一ノ瀬うるは本人の飛行場字幕を確認 — 逐語抜粋: 7939s「仕掛けのフロガーが飛行場の」",
+      "note": "一ノ瀬うるは本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17120,
+        17320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=AkyUBIIzYUY"
+      ],
+      "speaker_check": "[uruha_d5_02@04:46:44] 一ノ瀬うるは 一ノ瀬うるは本人の宝石店1回目字幕を確認 — 逐語抜粋: 17204s「これ宝石点った。」",
+      "note": "一ノ瀬うるは本人の宝石店1回目字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26440,
+        26660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=AkyUBIIzYUY"
+      ],
+      "speaker_check": "[uruha_d5_03@07:22:24] 一ノ瀬うるは 一ノ瀬うるは本人の後半字幕を確認 — 逐語抜粋: 26544s「地下逃げとかするかもな」",
+      "note": "一ノ瀬うるは本人の後半字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8280,
+        8480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=XNvQ-M4c4zc"
+      ],
+      "speaker_check": "[shibu_d5_01@02:19:33] 渋谷ハル 渋谷ハルPart1の飛行場字幕を確認 — 逐語抜粋: 8373s「飛行場飛行場飛行場プレイヤー殺人重東法違反」",
+      "note": "渋谷ハルPart1の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3480,
+        3740
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G_kxx0SFqIw"
+      ],
+      "speaker_check": "[shibu_d5_02@00:59:40] 渋谷ハル 渋谷ハルPart2の爆発目撃字幕を確認 — 逐語抜粋: 3620s「僕の視点窓ってたら急に爆発したんだよな。え、誰か呼んでる?呼んでない?」",
+      "note": "渋谷ハルPart2の爆発目撃字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8440,
+        8680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G_kxx0SFqIw"
+      ],
+      "speaker_check": "[shibu_d5_03@02:22:22] 渋谷ハル 渋谷ハルPart2の宝石店字幕を確認 — 逐語抜粋: 8536s「オッケー。オッケー。これ屋上組に連絡なんですけど。」 / 8542s「キラムさんがいた。宝石点前の屋上。今誰も乗せてないんで。ここ下ろされるのだけ要注意で。とこね。」",
+      "note": "渋谷ハルPart2の宝石店字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d5_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11580,
+        11800
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G_kxx0SFqIw"
+      ],
+      "speaker_check": "[shibu_d5_04@03:14:42] 渋谷ハル 渋谷ハルPart2の透明バグ字幕を確認 — 逐語抜粋: 11682s「はるさんが透明人間になっちゃった。」",
+      "note": "渋谷ハルPart2の透明バグ字幕を確認"
+    },
+    {
+      "topic_id": "lisa_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8420,
+        8640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QuRNYo1Kfo0"
+      ],
+      "speaker_check": "[lisa_d5_01@02:21:56] 英リサ.Hanabusa Lisa 英リサ本人の宝石店2回目字幕を確認 — 逐語抜粋: 8516s「ラムさんがいた宝石点前の屋上。今誰も乗せてないんで。」 / 8550s「屋上組打ち込み入れたら結構すぐ壊れると思うから。」",
+      "note": "英リサ本人の宝石店2回目字幕を確認"
+    },
+    {
+      "topic_id": "lisa_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12680,
+        12880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QuRNYo1Kfo0"
+      ],
+      "speaker_check": "[lisa_d5_02@03:32:51] 英リサ.Hanabusa Lisa 英リサ本人の透明バグ遭遇字幕を確認 — 逐語抜粋: 12771s「草。草だけど。どっちかていうと」",
+      "note": "英リサ本人の透明バグ遭遇字幕を確認"
+    },
+    {
+      "topic_id": "inami_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2160,
+        2360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=laJWPaLWyfk"
+      ],
+      "speaker_check": "[inami_d5_01@00:37:29] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の飛行場字幕を確認 — 逐語抜粋: 2249s「逮捕逮捕。」",
+      "note": "伊波ライ本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "inami_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9960,
+        10160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=laJWPaLWyfk"
+      ],
+      "speaker_check": "[inami_d5_02@02:47:21] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の宝石店1回目字幕を確認 — 逐語抜粋: 10041s「オオオ出てなんか警察とか来たら邪魔しに行くみたいな。」",
+      "note": "伊波ライ本人の宝石店1回目字幕を確認"
+    },
+    {
+      "topic_id": "inami_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20520,
+        20740
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=laJWPaLWyfk"
+      ],
+      "speaker_check": "[inami_d5_03@05:43:26] 伊波ライ / Inami Rai【にじさんじ】 伊波ライ本人の宝石店2回目字幕を確認 — 逐語抜粋: 20606s「これってめっちゃ今更なんですけど闘走用のアジと逃げ込むのって」",
+      "note": "伊波ライ本人の宝石店2回目字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7560,
+        7780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Y513Z92WdGQ"
+      ],
+      "speaker_check": "[kagetsu_d5_01@02:07:37] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の飛行場字幕を確認 — 逐語抜粋: 7657s「飛行場方面まだ」",
+      "note": "叢雲カゲツ本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16020,
+        16220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Y513Z92WdGQ"
+      ],
+      "speaker_check": "[kagetsu_d5_02@04:28:27] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の宝石店1回目字幕を確認 — 逐語抜粋: 16107s「出て。なんか警察とか来たら邪魔しに行くみたいな。」",
+      "note": "叢雲カゲツ本人の宝石店1回目字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26480,
+        26680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Y513Z92WdGQ"
+      ],
+      "speaker_check": "[kagetsu_d5_03@07:22:49] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の宝石店2回目字幕を確認 — 逐語抜粋: 26569s「金持ち金持ち逃げたまなるも」",
+      "note": "叢雲カゲツ本人の宝石店2回目字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8780,
+        9000
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jokkY8Z8GBE"
+      ],
+      "speaker_check": "[peinto_d5_01@02:27:56] ぺいんと ぺいんと本人の宝石店字幕を確認 — 逐語抜粋: 8876s「もしくは宝石来てくれたら雑に打つよ。」",
+      "note": "ぺいんと本人の宝石店字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18020,
+        18240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jokkY8Z8GBE"
+      ],
+      "speaker_check": "[peinto_d5_02@05:01:53] ぺいんと ぺいんと本人の客船字幕を確認 — 逐語抜粋: 18113s「のリムさんなってボイラーにカルビさんとクザ君。」",
+      "note": "ぺいんと本人の客船字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28340,
+        28560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jokkY8Z8GBE"
+      ],
+      "speaker_check": "[peinto_d5_03@07:53:36] ぺいんと ぺいんと本人のユニオン連絡字幕を確認 — 逐語抜粋: 28416s「もしもし。あの、ユニオンなんだけど、」",
+      "note": "ぺいんと本人のユニオン連絡字幕を確認"
+    },
+    {
+      "topic_id": "ririmu_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3240,
+        3460
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=LyfDWisPPPk"
+      ],
+      "speaker_check": "[ririmu_d5_01@00:55:38] 魔界ノりりむ 魔界ノりりむ本人の宝石店字幕を確認 — 逐語抜粋: 3338s「レピは中で宝石を奪う人です。パたこれ」",
+      "note": "魔界ノりりむ本人の宝石店字幕を確認"
+    },
+    {
+      "topic_id": "ririmu_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13400,
+        13600
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=LyfDWisPPPk"
+      ],
+      "speaker_check": "[ririmu_d5_02@03:44:51] 魔界ノりりむ 魔界ノりりむ本人の客船防衛字幕を確認 — 逐語抜粋: 13491s「やった。やったやったやった。ナイスナイスナ。」 / 13596s「打ち込み。ナイス打ち込み。」",
+      "note": "魔界ノりりむ本人の客船防衛字幕を確認"
+    },
+    {
+      "topic_id": "ririmu_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23400,
+        23640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=LyfDWisPPPk"
+      ],
+      "speaker_check": "[ririmu_d5_03@06:31:40] 魔界ノりりむ 魔界ノりりむ本人のユニオン準備字幕を確認 — 逐語抜粋: 23500s「うん。なんかタブレット上がもうクールタイムなっててさ、あのヘリの数の申請とかができないんだよね。今一応ね、予約」",
+      "note": "魔界ノりりむ本人のユニオン準備字幕を確認"
+    },
+    {
+      "topic_id": "ema_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7980,
+        8180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6csnLk_Ueyw"
+      ],
+      "speaker_check": "[ema_d5_01@02:14:32] 藍沢エマ / Aizawa Ema 藍沢エマ本人の宝石店準備字幕を確認 — 逐語抜粋: 8072s「無線で頼む。今日は死んだら大声で話してみて。スーパーシャトで」",
+      "note": "藍沢エマ本人の宝石店準備字幕を確認"
+    },
+    {
+      "topic_id": "ema_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18380,
+        18580
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6csnLk_Ueyw"
+      ],
+      "speaker_check": "[ema_d5_02@05:07:45] 藍沢エマ / Aizawa Ema 藍沢エマ本人の客船字幕を確認 — 逐語抜粋: 18465s「あ、泳いでくるかな。可能性全然ある。」",
+      "note": "藍沢エマ本人の客船字幕を確認"
+    },
+    {
+      "topic_id": "ema_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28400,
+        28600
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6csnLk_Ueyw"
+      ],
+      "speaker_check": "[ema_d5_03@07:54:51] 藍沢エマ / Aizawa Ema 藍沢エマ本人のユニオン字幕を確認 — 逐語抜粋: 28491s「めっちゃいい。それいっぱい集まってきたらグレ投げて爆発して飛ばすよとか言っていいよ。」",
+      "note": "藍沢エマ本人のユニオン字幕を確認"
+    },
+    {
+      "topic_id": "rou_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5980,
+        6180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QXu_0wA3_c8"
+      ],
+      "speaker_check": "[rou_d5_01@01:41:19] 小柳ロウ / Koyanagi Rou【にじさんじ】 小柳ロウPart1の客船字幕を確認 — 逐語抜粋: 6079s「あれ、あのクルーザーはね、出るね。」",
+      "note": "小柳ロウPart1の客船字幕を確認"
+    },
+    {
+      "topic_id": "rou_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        940,
+        1140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=0Bq5LGTX9Bo"
+      ],
+      "speaker_check": "[rou_d5_02@00:17:04] 小柳ロウ / Koyanagi Rou【にじさんじ】 小柳ロウPart2の序盤字幕を確認 — 逐語抜粋: 1024s「一応ね、今やることは中の金持ちが逃げるからそれをカバーできる体制になれたらいいなっていう感じだから。ボスたちも」",
+      "note": "小柳ロウPart2の序盤字幕を確認"
+    },
+    {
+      "topic_id": "ibu_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2260,
+        2480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=i6UJ5dmv7-E"
+      ],
+      "speaker_check": "[ibu_d5_01@00:39:21] イブラヒム【にじさんじ】 イブラヒムPart1のパチスロ対応字幕を確認 — 逐語抜粋: 2361s「参加確認ボタン忘れずに押してくださいね。へんでる台が設定生だ。」",
+      "note": "イブラヒムPart1のパチスロ対応字幕を確認"
+    },
+    {
+      "topic_id": "ibu_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2260,
+        2480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QEEQ-emVPlc"
+      ],
+      "speaker_check": "[ibu_d5_02@00:39:21] イブラヒム【にじさんじ】 イブラヒムPart2の深夜接客字幕を確認 — 逐語抜粋: 2361s「君たちはこのサーバーの終わりまで君たちのボーナスはなしだ。」",
+      "note": "イブラヒムPart2の深夜接客字幕を確認"
+    },
+    {
+      "topic_id": "yuuhi_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1500,
+        1700
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=rUp8Ijo9Syw"
+      ],
+      "speaker_check": "[yuuhi_d5_01@00:26:37] 千燈ゆうひ 千燈ゆうひ本人の開店接客字幕を確認 — 逐語抜粋: 1597s「あれ設定すんのめちゃめちゃめんどくさい。」",
+      "note": "千燈ゆうひ本人の開店接客字幕を確認"
+    },
+    {
+      "topic_id": "yuuhi_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12200,
+        12400
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=rUp8Ijo9Syw"
+      ],
+      "speaker_check": "[yuuhi_d5_02@03:24:51] 千燈ゆうひ 千燈ゆうひ本人の深夜接客字幕を確認 — 逐語抜粋: 12291s「7000枚、7000万」",
+      "note": "千燈ゆうひ本人の深夜接客字幕を確認"
+    },
+    {
+      "topic_id": "meika_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        200,
+        420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4d60p5BIXI"
+      ],
+      "speaker_check": "[meika_d5_01@00:05:02] メイカちゃんねる 歌衣メイカ本人の出勤確認字幕を確認 — 逐語抜粋: 302s「17日。」",
+      "note": "歌衣メイカ本人の出勤確認字幕を確認"
+    },
+    {
+      "topic_id": "meika_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6280,
+        6480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=H4d60p5BIXI"
+      ],
+      "speaker_check": "[meika_d5_02@01:46:15] メイカちゃんねる 歌衣メイカ本人の深夜ホール字幕を確認 — 逐語抜粋: 6375s「万ぐらいプラスなんじゃないかな。これ」",
+      "note": "歌衣メイカ本人の深夜ホール字幕を確認"
+    },
+    {
+      "topic_id": "mei_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1220,
+        1590
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FlR5K2mw0x0"
+      ],
+      "speaker_check": "[mei_d5_01@00:23:20] Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー 薬師寺メイ本人の飛行場ハプニング字幕を確認 — 逐語抜粋: 1259s「今ね、引き取ったヘリが動かなくて、ちょっとメカニックの人を呼ぼうかなと思ってるところです。」 / 1416s「あ、間違って飲んじゃった。自分で。ちょっと待って。ちょ、」 / 1483s「ありがとう。ごめんね。よいしょ。」",
+      "note": "薬師寺メイ本人の飛行場ハプニング字幕を確認"
+    },
+    {
+      "topic_id": "mei_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7200,
+        7650
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FlR5K2mw0x0"
+      ],
+      "speaker_check": "[mei_d5_02@02:03:20] Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー 薬師寺メイ本人の空き巣〜手配字幕を確認 — 逐語抜粋: 7278s「これど入れない?あ、お引っ越しか。」 / 7619s「万だぞ。今からお前ら指名手配されるぞ。」",
+      "note": "薬師寺メイ本人の空き巣〜手配字幕を確認"
+    },
+    {
+      "topic_id": "mei_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14440,
+        14840
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=FlR5K2mw0x0"
+      ],
+      "speaker_check": "[mei_d5_03@04:03:20] Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー 薬師寺メイ本人のVCR移動字幕を確認 — 逐語抜粋: 14500s「いや、プール清掃せが出ますね。」 / 14580s「ここだ。次の最初橋はあれ。これもしかして車間違えたるね。戻って。電話番号交換しておけばよかった。」 / 14794s「ほな。ええか。」",
+      "note": "薬師寺メイ本人のVCR移動字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3940,
+        4140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Nx8GuZAGAuk"
+      ],
+      "speaker_check": "[qpi_d5_01@01:07:13] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の客船対応字幕を確認 — 逐語抜粋: 4033s「ええ。ヘリとかじゃないの?みんなヘまだヘリもない。」",
+      "note": "神成きゅぴ本人の客船対応字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14000,
+        14220
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Nx8GuZAGAuk"
+      ],
+      "speaker_check": "[qpi_d5_02@03:55:02] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人のパチスロ立ち寄り字幕を確認 — 逐語抜粋: 14102s「設定1とかいうレベルじゃないもんな。」",
+      "note": "神成きゅぴ本人のパチスロ立ち寄り字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d5_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21900,
+        22120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Nx8GuZAGAuk"
+      ],
+      "speaker_check": "[qpi_d5_03@06:06:40] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の深夜パチスロ字幕を確認 — 逐語抜粋: 21998s「1スロできる。1スロ」",
+      "note": "神成きゅぴ本人の深夜パチスロ字幕を確認"
+    },
+    {
+      "topic_id": "nazuna_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3960,
+        4180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Bws_6BOXUzQ"
+      ],
+      "speaker_check": "[nazuna_d5_01@01:07:40] 花芽なずな / Nazuna Kaga 花芽なずな本人の客船ヘリ字幕を確認 — 逐語抜粋: 4060s「あれ?クルーザーの下に行く人いないすか?」",
+      "note": "花芽なずな本人の客船ヘリ字幕を確認"
+    },
+    {
+      "topic_id": "nazuna_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        28440,
+        28660
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Bws_6BOXUzQ"
+      ],
+      "speaker_check": "[nazuna_d5_02@07:55:36] 花芽なずな / Nazuna Kaga 花芽なずな本人のユニオン索敵字幕を確認 — 逐語抜粋: 28536s「本来はユニオンが起こるはずなんだけど宝石点が起きてんだなんか敵いるとこ」",
+      "note": "花芽なずな本人のユニオン索敵字幕を確認"
+    },
+    {
+      "topic_id": "runa_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13960,
+        14160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=HSCs_VprDQM"
+      ],
+      "speaker_check": "[runa_d5_01@03:54:09] 紫宮るな /shinomiya runa 紫宮るな本人の雑談字幕を確認 — 逐語抜粋: 14049s「わーい。ありがとう。ルーナちゃん。はい。もうあのこの煙台は勝手につけたんでもうあの曲げときますんでまたよろしく」",
+      "note": "紫宮るな本人の雑談字幕を確認"
+    },
+    {
+      "topic_id": "runa_d5_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22120,
+        22360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=HSCs_VprDQM"
+      ],
+      "speaker_check": "[runa_d5_02@06:10:20] 紫宮るな /shinomiya runa 紫宮るな本人のボーラー検証字幕を確認 — 逐語抜粋: 22184s「これしかもさ、防弾じゃなかったわ。なんかぼ、一防弾ぽい。うん。一見防弾っぽいんだけど。」 / 22194s「結、あの、貫通してたわ。」 / 22235s「もうガリオ、」",
+      "note": "紫宮るな本人のボーラー検証字幕を確認"
+    },
+    {
+      "topic_id": "yura_d5_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        30960,
+        31180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=NaKGTNjKRpE"
+      ],
+      "speaker_check": "[yura_d5_01@08:37:36] ゆらぎゆら / YuragiYura🌙🫧 ゆらぎゆら本人の透明バグ遭遇字幕を確認 — 逐語抜粋: 31056s「わかんない。なんかバグってマジで透明になった。なんでかマジで。わか。」",
+      "note": "ゆらぎゆら本人の透明バグ遭遇字幕を確認"
+    }
+  ]
+}
