@@ -1,0 +1,412 @@
+{
+  "day": 8,
+  "window_jst": [
+    "2026-12-20T06:00:00+09:00",
+    "2026-12-21T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1120,
+        1340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_01@00:20:11] かみと-KamitoChannel- Kamito本人のプール清掃トークを確認 — 逐語抜粋: 1211s「1回作業した時レベル1に戻ってたら経験」",
+      "note": "Kamito本人のプール清掃トークを確認"
+    },
+    {
+      "topic_id": "kamito_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5920,
+        6140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_02@01:40:08] かみと-KamitoChannel- Kamito本人の脱獄〜署長の椅子独白を確認 — 逐語抜粋: 6008s「ま、まさか脱獄したやつが、ま、この署長」 / 6014s「な。これ多分署長の椅子だよな。」",
+      "note": "Kamito本人の脱獄〜署長の椅子独白を確認"
+    },
+    {
+      "topic_id": "kamito_d8_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13120,
+        13340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_03@03:40:06] かみと-KamitoChannel- Kamito本人の宝石店連携字幕を確認 — 逐語抜粋: 13206s「ひみさんいつでも始めちゃっていいよ。」 / 13208s「あ、今ちょっとギミックのやつ見てる。」",
+      "note": "Kamito本人の宝石店連携字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d8_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15740,
+        15940
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_04@04:23:47] かみと-KamitoChannel- Kamito本人のオイルリグ予約字幕を確認（他5視点と秒単位一致） — 逐語抜粋: 15827s「あの、ちょ、犯罪がさ、あの、大型やっぱできなさそうだからオイルリグ行くのは」",
+      "note": "Kamito本人のオイルリグ予約字幕を確認（他5視点と秒単位一致）"
+    },
+    {
+      "topic_id": "kamito_d8_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16720,
+        16920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_05@04:40:02] かみと-KamitoChannel- Kamito本人の分析字幕を確認 — 逐語抜粋: 16802s「なんかパトカーで宝石点の正面入りに来たりだとかって」",
+      "note": "Kamito本人の分析字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d8_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17900,
+        18120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_06@05:00:02] かみと-KamitoChannel- Kamito本人のボイス販売トークを確認 — 逐語抜粋: 18000s「上に結構人あのね、今日からボイス販売してんだけどさんのボイス引いたんだけどいる。はいはいはい。」",
+      "note": "Kamito本人のボイス販売トークを確認"
+    },
+    {
+      "topic_id": "kamito_d8_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22160,
+        22380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_07@06:10:48] かみと-KamitoChannel- Kamito本人の飛行場言及を確認 — 逐語抜粋: 22248s「13です。あの飛行場です。」",
+      "note": "Kamito本人の飛行場言及を確認"
+    },
+    {
+      "topic_id": "kamito_d8_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27500,
+        27720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_08@07:40:03] かみと-KamitoChannel- Kamito本人の名言字幕を確認 — 逐語抜粋: 27603s「なくていいから、もう明日明後日ってプール清掃だけ開けてくんないかな。」",
+      "note": "Kamito本人の名言字幕を確認"
+    },
+    {
+      "topic_id": "kamito_d8_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        31100,
+        31320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=DIsBufATxEg"
+      ],
+      "speaker_check": "[kamito_d8_09@08:40:05] かみと-KamitoChannel- Kamito本人の終盤雑談を確認 — 逐語抜粋: 31186s「入っちゃうかな。おもろかったらタイミーが」",
+      "note": "Kamito本人の終盤雑談を確認"
+    },
+    {
+      "topic_id": "mimi_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11920,
+        12120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZL0V_F3SR-A"
+      ],
+      "speaker_check": "[mimi_d8_01@03:20:11] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人の宝石店準備字幕を確認 — 逐語抜粋: 12011s「宝石ってさ、全員アサルト」",
+      "note": "兎咲ミミ本人の宝石店準備字幕を確認"
+    },
+    {
+      "topic_id": "mimi_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16520,
+        16720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ZL0V_F3SR-A"
+      ],
+      "speaker_check": "[mimi_d8_02@04:36:51] 兎咲ミミ / Tosaki Mimi 兎咲ミミ本人のオイルリグ決定字幕を確認 — 逐語抜粋: 16611s「いや、レジオイルリグ行こう。予約できるよ。」",
+      "note": "兎咲ミミ本人のオイルリグ決定字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12620,
+        12820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3hrM_MoS6VA"
+      ],
+      "speaker_check": "[uruha_d8_01@03:31:49] 一ノ瀬うるは 一ノ瀬うるは本人の宝石店判断字幕を確認 — 逐語抜粋: 12709s「あ、宝石点はもうヘリいらない判断。」",
+      "note": "一ノ瀬うるは本人の宝石店判断字幕を確認"
+    },
+    {
+      "topic_id": "uruha_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15800,
+        16000
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3hrM_MoS6VA"
+      ],
+      "speaker_check": "[uruha_d8_02@04:24:43] 一ノ瀬うるは 一ノ瀬うるは本人のオイルリグ反応を確認 — 逐語抜粋: 15883s「オイルリグとかマジ経験ないな。肩に乗ってる小さい。」",
+      "note": "一ノ瀬うるは本人のオイルリグ反応を確認"
+    },
+    {
+      "topic_id": "shibu_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12420,
+        12620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=k70SUomVxJE"
+      ],
+      "speaker_check": "[shibu_d8_01@03:28:27] 渋谷ハル 渋谷ハル本人の宝石店字幕を確認 — 逐語抜粋: 12443s「したいよね。で、今度はあの絵にさ、あの宝石点強盗の金持ちしよ。今回はちょっともう決まっちゃってるから。」",
+      "note": "渋谷ハル本人の宝石店字幕を確認"
+    },
+    {
+      "topic_id": "shibu_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16560,
+        16760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=k70SUomVxJE"
+      ],
+      "speaker_check": "[shibu_d8_02@04:37:21] 渋谷ハル 渋谷ハル本人のオイルリグ了解字幕を確認 — 逐語抜粋: 16641s「オッケ。レイジオイルリグ。了解。」",
+      "note": "渋谷ハル本人のオイルリグ了解字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12500,
+        12700
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3LhPf_00tBE"
+      ],
+      "speaker_check": "[kagetsu_d8_01@03:29:44] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人の役割整理字幕を確認 — 逐語抜粋: 12584s「えっと、実際にその宝石点側にアクションかける人と配置につく人」",
+      "note": "叢雲カゲツ本人の役割整理字幕を確認"
+    },
+    {
+      "topic_id": "kagetsu_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16120,
+        16320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3LhPf_00tBE"
+      ],
+      "speaker_check": "[kagetsu_d8_02@04:30:17] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 叢雲カゲツ本人のオイルリグ字幕を確認 — 逐語抜粋: 16217s「ちょっと犯罪がさ、あの大型やっぱできなさそうだからオイルリグ行くのは」",
+      "note": "叢雲カゲツ本人のオイルリグ字幕を確認"
+    },
+    {
+      "topic_id": "kanae_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        120,
+        320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QFRhZEIaosw"
+      ],
+      "speaker_check": "[kanae_d8_01@00:03:25] Kanae Channel 叶本人の冒頭トークを確認 — 逐語抜粋: 205s「車とか塗んねえからってなっちゃってて。」",
+      "note": "叶本人の冒頭トークを確認"
+    },
+    {
+      "topic_id": "kanae_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2820,
+        3020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=QFRhZEIaosw"
+      ],
+      "speaker_check": "[kanae_d8_02@00:48:29] Kanae Channel 叶本人のオイルリグ決定字幕を確認 — 逐語抜粋: 2909s「犯罪がさ、あの大型やっぱできなさそうだからオイルリグ行くのはい。レジオイルリグ行こうぜ。予約できるよ。」",
+      "note": "叶本人のオイルリグ決定字幕を確認"
+    },
+    {
+      "topic_id": "runa_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1400,
+        1600
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nQKm1wxI9kQ"
+      ],
+      "speaker_check": "[runa_d8_01@00:24:44] 紫宮るな /shinomiya runa 紫宮るな本人のカスタム対応字幕を確認 — 逐語抜粋: 1484s「あ、これか。カスタム車両ホーム。」",
+      "note": "紫宮るな本人のカスタム対応字幕を確認"
+    },
+    {
+      "topic_id": "runa_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18380,
+        18580
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nQKm1wxI9kQ"
+      ],
+      "speaker_check": "[runa_d8_02@05:07:45] 紫宮るな /shinomiya runa 紫宮るな本人の修理対応字幕を確認 — 逐語抜粋: 18465s「ちょっとやってから行くね。修理。了解。」",
+      "note": "紫宮るな本人の修理対応字幕を確認"
+    },
+    {
+      "topic_id": "nazuna_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5280,
+        5480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=30YBrr3oUWs"
+      ],
+      "speaker_check": "[nazuna_d8_01@01:29:23] 花芽なずな / Nazuna Kaga 花芽なずな本人のメイズバンク字幕を確認 — 逐語抜粋: 5363s「うん。引っ越し業者や。何来るかな?やば。メイズバンクの下きたい。」",
+      "note": "花芽なずな本人のメイズバンク字幕を確認"
+    },
+    {
+      "topic_id": "nazuna_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7920,
+        8120
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=30YBrr3oUWs"
+      ],
+      "speaker_check": "[nazuna_d8_02@02:13:29] 花芽なずな / Nazuna Kaga 花芽なずな本人の宝石店索敵無線を確認 — 逐語抜粋: 8009s「宝石点の周りの屋根に2」",
+      "note": "花芽なずな本人の宝石店索敵無線を確認"
+    },
+    {
+      "topic_id": "qpi_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        60,
+        260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PGluJkeytGc"
+      ],
+      "speaker_check": "[qpi_d8_01@00:02:34] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の冒頭字幕を確認 — 逐語抜粋: 154s「昨日負けたからな。」",
+      "note": "神成きゅぴ本人の冒頭字幕を確認"
+    },
+    {
+      "topic_id": "qpi_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10380,
+        10580
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=PGluJkeytGc"
+      ],
+      "speaker_check": "[qpi_d8_02@02:54:28] 神成きゅぴ / Kaminari Qpi 神成きゅぴ本人の勤務字幕を確認 — 逐語抜粋: 10468s「あたり警察がいっぱい来るかも。病院。」",
+      "note": "神成きゅぴ本人の勤務字幕を確認"
+    },
+    {
+      "topic_id": "hinano_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        740,
+        940
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-uACOYdaUdI"
+      ],
+      "speaker_check": "[hinano_d8_01@00:13:50] 橘ひなの / Hinano Tachibana 橘ひなの本人のメイズ言及を確認 — 逐語抜粋: 830s「知らない人メイズ観光忙しい時間。」",
+      "note": "橘ひなの本人のメイズ言及を確認"
+    },
+    {
+      "topic_id": "hinano_d8_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9980,
+        10180
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-uACOYdaUdI"
+      ],
+      "speaker_check": "[hinano_d8_02@02:47:54] 橘ひなの / Hinano Tachibana 橘ひなの本人の宝石店無線を確認 — 逐語抜粋: 10074s「これね。ヘリポートいない。ヘリポートいないよ。」",
+      "note": "橘ひなの本人の宝石店無線を確認"
+    },
+    {
+      "topic_id": "kuzuha_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        80,
+        280
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=piv7fJnkmI0"
+      ],
+      "speaker_check": "[kuzuha_d8_01@00:02:54] Kuzuha Channel 葛葉本人の飛行場出撃字幕を確認 — 逐語抜粋: 174s「行きますか。飛行場3人で」",
+      "note": "葛葉本人の飛行場出撃字幕を確認"
+    },
+    {
+      "topic_id": "peinto_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        360,
+        560
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-kSgItN3gHk"
+      ],
+      "speaker_check": "[peinto_d8_01@00:07:39] ぺいんと ぺいんと本人の飛行場字幕を確認 — 逐語抜粋: 459s「おはよう。飛行場。」",
+      "note": "ぺいんと本人の飛行場字幕を確認"
+    },
+    {
+      "topic_id": "ririmu_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        40,
+        240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=ftlJkzBJDGc"
+      ],
+      "speaker_check": "[ririmu_d8_01@00:02:01] 魔界ノりりむ 魔界ノりりむ本人の無線チェック字幕を確認 — 逐語抜粋: 121s「飛行場の時の無線なんすけど、なんか切れてる最初のところが切れてる人が何人かいたんで、ちょっと」",
+      "note": "魔界ノりりむ本人の無線チェック字幕を確認"
+    },
+    {
+      "topic_id": "lauren_d8_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2520,
+        2720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=UQlCoxBEom0"
+      ],
+      "speaker_check": "[lauren_d8_01@00:43:29] ローレン・イロアス / Lauren Iroas【にじさんじ】 ローレン本人の作戦判断字幕を確認 — 逐語抜粋: 2609s「ね。ま、でも今ヘいないからヘリなくてできる飛行場が理想かな。」",
+      "note": "ローレン本人の作戦判断字幕を確認"
+    }
+  ]
+}

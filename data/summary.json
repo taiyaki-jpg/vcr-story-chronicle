@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T08:54:31+09:00",
+  "generated_at": "2026-12-22T09:01:48+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -988,6 +988,53 @@
       "heat": 88,
       "tags": [
         "飛行場襲撃",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day8_shenrir_airfield",
+      "day": 8,
+      "time_range": "18:05〜19:30",
+      "title": "フェンリル（赤）飛行場襲撃（序盤出撃＆無線連携チェック）",
+      "summary": "葛葉・ぺいんと・魔界ノりりむが序盤から飛行場襲撃に取り組み、無線チェックでチームの連携課題を確認した。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 84,
+      "tags": [
+        "飛行場襲撃",
+        "フェンリル"
+      ]
+    },
+    {
+      "id": "evt_day8_sr_jewel",
+      "day": 8,
+      "time_range": "21:15〜22:15",
+      "title": "Snow Rabbit 宝石店強盗（全員アサルト＆警察ヘリ索敵）",
+      "summary": "Kamito・兎咲ミミ・一ノ瀬うるは・渋谷ハル・叢雲カゲツが宝石店強盗に挑み、花芽なずな・橘ひなのら警察ヘリの索敵と交錯した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 87,
+      "tags": [
+        "宝石店強盗",
+        "SnowRabbit",
+        "警察ヘリ"
+      ]
+    },
+    {
+      "id": "evt_day8_sr_oilrig_reserve",
+      "day": 8,
+      "time_range": "22:30〜22:50",
+      "title": "Snow Rabbit オイルリグ予約（6視点・秒単位完全同期！）",
+      "summary": "22:37:05〜42 JSTにかけてKamito・叢雲カゲツ・兎咲ミミ・叶・一ノ瀬うるは・渋谷ハル全員がオイルリグ予約を同時確認した。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 91,
+      "tags": [
+        "オイルリグ",
         "SnowRabbit"
       ]
     }
@@ -17156,6 +17203,858 @@
           ],
           "image": "https://i.ytimg.com/vi/xFHaGtyYedw/maxresdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=xFHaGtyYedw&t=560s"
+        }
+      ]
+    },
+    {
+      "id": "yt_DIsBufATxEg",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（プール清掃員）",
+      "character_name": "",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】プール清掃員がアップをはじめたようです【Kamito】",
+      "start_iso": "2026-12-20T18:13:18+09:00",
+      "duration": "08:56:25",
+      "url": "https://www.youtube.com/watch?v=DIsBufATxEg",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d8_01",
+          "time_str": "00:20:11",
+          "seconds": 1211,
+          "heading": "プール清掃経験値・レベル1戻り警戒トーク",
+          "summary": "冒頭からプール清掃の進捗を確認しつつ「レベル1に戻ってたら…」と愛着全開で作業に打ち込んだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 76,
+          "tags": [
+            "プール清掃",
+            "経験値"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=1211s"
+        },
+        {
+          "id": "kamito_d8_02",
+          "time_str": "01:40:08",
+          "seconds": 6008,
+          "heading": "脱獄成功後に「署長の椅子」に座る大胆ムーブ",
+          "summary": "警察署の脱獄局面で「まさか脱獄したやつがこの署長みたいな椅子に座ってると思わないだろう」と笑いの神が降りた名場面。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 93,
+          "tags": [
+            "脱獄",
+            "署長の椅子"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=6008s"
+        },
+        {
+          "id": "kamito_d8_03",
+          "time_str": "03:40:06",
+          "seconds": 13206,
+          "heading": "Snow Rabbit 宝石店強盗：ギミック開始を連携",
+          "summary": "宝石店強盗の現場で「いつでも始めちゃっていいよ」と仲間と呼吸を合わせ、防衛戦へ突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "渋谷ハル",
+            "叢雲カゲツ"
+          ],
+          "heat": 86,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=13206s"
+        },
+        {
+          "id": "kamito_d8_04",
+          "time_str": "04:23:47",
+          "seconds": 15827,
+          "heading": "オイルリグ予約をSnow Rabbit全員で同時確認",
+          "summary": "「大型やっぱできなさそうだからオイルリグ行くのは」と提案し、全員の「予約できるよ」反応で即決した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "渋谷ハル",
+            "叢雲カゲツ",
+            "叶"
+          ],
+          "heat": 89,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=15827s"
+        },
+        {
+          "id": "kamito_d8_05",
+          "time_str": "04:40:02",
+          "seconds": 16802,
+          "heading": "宝石店正面のパトカー動向を分析",
+          "summary": "警察の動きを振り返り「パトカーで宝石店の正面入りに来たりは1回もない」と冷静に戦況を分析した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 78,
+          "tags": [
+            "宝石店強盗",
+            "戦況分析"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=16802s"
+        },
+        {
+          "id": "kamito_d8_06",
+          "time_str": "05:00:02",
+          "seconds": 18002,
+          "heading": "「今日からボイス販売」話題で盛り上がる",
+          "summary": "待機中に本日開始のボイス販売＆ガチャ引きの話題で周囲と盛り上がった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 80,
+          "tags": [
+            "ボイス販売",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=18002s"
+        },
+        {
+          "id": "kamito_d8_07",
+          "time_str": "06:10:48",
+          "seconds": 22248,
+          "heading": "終盤の飛行場襲撃へ参戦",
+          "summary": "13番枠の飛行場襲撃に向けて準備を整え、Snow Rabbitで最後まで駆け抜けた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 81,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=22248s"
+        },
+        {
+          "id": "kamito_d8_08",
+          "time_str": "07:40:03",
+          "seconds": 27603,
+          "heading": "「明日明後日ってプール清掃だけ開けてくんないかな」名言",
+          "summary": "犯罪そっちのけで「もう明日明後日ってプール清掃だけ開けてくんないかな」と溢れ出るプール清掃愛を叫んだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 91,
+          "tags": [
+            "プール清掃",
+            "名言"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=27603s"
+        },
+        {
+          "id": "kamito_d8_09",
+          "time_str": "08:40:05",
+          "seconds": 31205,
+          "heading": "終盤の締め「大丈夫だよ、タイミーだから」",
+          "summary": "約9時間に及ぶDay 8の終盤まで軽快なノリ（「タイミーだから」）を貫いて配信を締めくくった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 79,
+          "tags": [
+            "締め雑談",
+            "タイミー"
+          ],
+          "image": "https://i.ytimg.com/vi/DIsBufATxEg/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=DIsBufATxEg&t=31205s"
+        }
+      ]
+    },
+    {
+      "id": "yt_ZL0V_F3SR-A",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（ボス）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#08 いい感じ【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-20T18:00:28+09:00",
+      "duration": "08:59:30",
+      "url": "https://www.youtube.com/watch?v=ZL0V_F3SR-A",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d8_01",
+          "time_str": "03:20:11",
+          "seconds": 12011,
+          "heading": "宝石店強盗「全員アサルト」装備確認",
+          "summary": "Snow Rabbitボスとして宝石店強盗の装備水準を確認して作戦を進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "アサルト"
+          ],
+          "image": "https://i.ytimg.com/vi/ZL0V_F3SR-A/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ZL0V_F3SR-A&t=12011s"
+        },
+        {
+          "id": "mimi_d8_02",
+          "time_str": "04:36:51",
+          "seconds": 16611,
+          "heading": "「オイルリグ行こう、予約できるよ」22:37同時決定",
+          "summary": "Kamito・叶・カゲツらと同時刻（22:37:19 JST）にオイルリグ予約を後押しして決定した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "叶",
+            "叢雲カゲツ"
+          ],
+          "heat": 86,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/ZL0V_F3SR-A/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ZL0V_F3SR-A&t=16611s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3hrM_MoS6VA",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】ハンドルを離すな【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-20T18:12:59+09:00",
+      "duration": "08:14:22",
+      "url": "https://www.youtube.com/watch?v=3hrM_MoS6VA",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d8_01",
+          "time_str": "03:31:49",
+          "seconds": 12709,
+          "heading": "宝石店強盗「ヘリいらない判断」共有",
+          "summary": "地上の戦力配分を踏まえ「宝石店はもうヘリいらない判断」とチーム方針を整理した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito",
+            "渋谷ハル"
+          ],
+          "heat": 80,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/3hrM_MoS6VA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3hrM_MoS6VA&t=12709s"
+        },
+        {
+          "id": "uruha_d8_02",
+          "time_str": "04:24:43",
+          "seconds": 15883,
+          "heading": "「オイルリグとかマジ経験ないな」22:37反応",
+          "summary": "Snow Rabbitのオイルリグ決定の瞬間に「マジ経験ないな」と新鮮な緊張感を語った。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "一ノ瀬うるは",
+            "Kamito",
+            "渋谷ハル"
+          ],
+          "heat": 84,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/3hrM_MoS6VA/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3hrM_MoS6VA&t=15883s"
+        }
+      ]
+    },
+    {
+      "id": "yt_k70SUomVxJE",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】失敗の次は成功を地で行く VCR STORY Day8【GTA Ⅴ】",
+      "start_iso": "2026-12-20T18:00:19+09:00",
+      "duration": "09:03:48",
+      "url": "https://www.youtube.com/watch?v=k70SUomVxJE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibu_d8_01",
+          "time_str": "03:28:27",
+          "seconds": 12507,
+          "heading": "宝石店強盗の配置・作戦確認",
+          "summary": "「失敗の次は成功を地で行く」の意気込みで宝石店強盗の打ち合わせを進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 80,
+          "tags": [
+            "宝石店強盗",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/k70SUomVxJE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=k70SUomVxJE&t=12507s"
+        },
+        {
+          "id": "shibu_d8_02",
+          "time_str": "04:37:21",
+          "seconds": 16641,
+          "heading": "「オッケ、オイルリグ了解」22:37即応",
+          "summary": "全員のオイルリグ決定に合わせて22:37:40 JSTに即座に出撃準備へ入った。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "一ノ瀬うるは"
+          ],
+          "heat": 83,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/k70SUomVxJE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=k70SUomVxJE&t=16641s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3LhPf_00tBE",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】オイルリグユニオン day8【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-20T18:06:59+09:00",
+      "duration": "08:59:40",
+      "url": "https://www.youtube.com/watch?v=3LhPf_00tBE",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d8_01",
+          "time_str": "03:29:44",
+          "seconds": 12584,
+          "heading": "宝石店強盗：アクション役と配置役を整理",
+          "summary": "「実際にアクションかける人と配置につく人」と役割を分けて宝石店強盗へ挑んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "叢雲カゲツ",
+            "Kamito",
+            "兎咲ミミ"
+          ],
+          "heat": 81,
+          "tags": [
+            "宝石店強盗",
+            "配置"
+          ],
+          "image": "https://i.ytimg.com/vi/3LhPf_00tBE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3LhPf_00tBE&t=12584s"
+        },
+        {
+          "id": "kagetsu_d8_02",
+          "time_str": "04:30:17",
+          "seconds": 16217,
+          "heading": "オイルリグ予約をKamitoと秒単位同期",
+          "summary": "タイトル「オイルリグユニオン day8」の通り、22:37:16 JSTにKamitoらとオイルリグ予約を確認した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "叢雲カゲツ",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 85,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/3LhPf_00tBE/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3LhPf_00tBE&t=16217s"
+        }
+      ]
+    },
+    {
+      "id": "yt_QFRhZEIaosw",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃8 イグナスとかなえ | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-20T21:48:47+09:00",
+      "duration": "05:13:16",
+      "url": "https://www.youtube.com/watch?v=QFRhZEIaosw",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d8_01",
+          "time_str": "00:03:25",
+          "seconds": 205,
+          "heading": "「イグナスとかなえ」愛車・移動トークでスタート",
+          "summary": "21:48ログイン後、車談義を交えつつSnow Rabbitの夜戦線へ合流した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叶"
+          ],
+          "heat": 77,
+          "tags": [
+            "イグナス",
+            "ログイン"
+          ],
+          "image": "https://i.ytimg.com/vi/QFRhZEIaosw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QFRhZEIaosw&t=205s"
+        },
+        {
+          "id": "kanae_d8_02",
+          "time_str": "00:48:29",
+          "seconds": 2909,
+          "heading": "「オイルリグ行こうぜ、予約できるよ」22:37同期",
+          "summary": "Kamito・カゲツ・ミミと同時刻（22:37:16 JST）にオイルリグ行きを決定した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_sr_oilrig_reserve",
+          "involved": [
+            "叶",
+            "Kamito",
+            "兎咲ミミ",
+            "叢雲カゲツ"
+          ],
+          "heat": 86,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/QFRhZEIaosw/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=QFRhZEIaosw&t=2909s"
+        }
+      ]
+    },
+    {
+      "id": "yt_nQKm1wxI9kQ",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "紫宮るな /shinomiya runa",
+      "title": "【 VCR STORY 】のど飴おいしすぎてはまりそう【 ぶいすぽっ！/紫宮るな 】",
+      "start_iso": "2026-12-20T18:07:01+09:00",
+      "duration": "08:54:52",
+      "url": "https://www.youtube.com/watch?v=nQKm1wxI9kQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "runa_d8_01",
+          "time_str": "00:24:44",
+          "seconds": 1484,
+          "heading": "カスタム車両オーダー確認＆のど飴雑談",
+          "summary": "Day 8もメカニックとして出勤し、カスタム車両の対応と穏やかな雑談で街を支えた。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 75,
+          "tags": [
+            "メカニック",
+            "カスタム"
+          ],
+          "image": "https://i.ytimg.com/vi/nQKm1wxI9kQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nQKm1wxI9kQ&t=1484s"
+        },
+        {
+          "id": "runa_d8_02",
+          "time_str": "05:07:45",
+          "seconds": 18465,
+          "heading": "夜の忙しい修理リクエスト対応",
+          "summary": "「ちょっとやってから行くね、修理」と次々入る修理依頼を丁寧にさばいた。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 77,
+          "tags": [
+            "メカニック",
+            "修理"
+          ],
+          "image": "https://i.ytimg.com/vi/nQKm1wxI9kQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nQKm1wxI9kQ&t=18465s"
+        }
+      ]
+    },
+    {
+      "id": "yt_30YBrr3oUWs",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "花芽なずな / Nazuna Kaga",
+      "title": "【VCR STORY】メイズバンクかぁ～。【ぶいすぽ/花芽なずな】",
+      "start_iso": "2026-12-20T19:43:11+09:00",
+      "duration": "07:19:27",
+      "url": "https://www.youtube.com/watch?v=30YBrr3oUWs",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "nazuna_d8_01",
+          "time_str": "01:29:23",
+          "seconds": 5363,
+          "heading": "「メイズバンクの下行きたい」警戒出動",
+          "summary": "タイトル「メイズバンクかぁ～。」の通り大型強盗メイズバンクの動きを警戒した。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "花芽なずな"
+          ],
+          "heat": 82,
+          "tags": [
+            "メイズバンク",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/30YBrr3oUWs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=30YBrr3oUWs&t=5363s"
+        },
+        {
+          "id": "nazuna_d8_02",
+          "time_str": "02:13:29",
+          "seconds": 8009,
+          "heading": "宝石店強盗で周囲の屋根2人を索敵報告",
+          "summary": "「宝石点の周りの屋根に2」と的確に上空から位置を報告して地上部隊と連携した。",
+          "role_id": "police",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "宝石店強盗",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/30YBrr3oUWs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=30YBrr3oUWs&t=8009s"
+        }
+      ]
+    },
+    {
+      "id": "yt_PGluJkeytGc",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】ついに友達からずっとパチスロしてない？って言われた💰【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-20T20:15:55+09:00",
+      "duration": "06:47:41",
+      "url": "https://www.youtube.com/watch?v=PGluJkeytGc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d8_01",
+          "time_str": "00:02:34",
+          "seconds": 154,
+          "heading": "「昨日負けたからな」友達ツッコミ＆パチスロ反省",
+          "summary": "「ついに友達からずっとパチスロしてない？って言われた」のタイトル通り笑いながらスタートした。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "神成きゅぴ"
+          ],
+          "heat": 78,
+          "tags": [
+            "パチスロ",
+            "オープニング"
+          ],
+          "image": "https://i.ytimg.com/vi/PGluJkeytGc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=PGluJkeytGc&t=154s"
+        },
+        {
+          "id": "qpi_d8_02",
+          "time_str": "02:54:28",
+          "seconds": 10468,
+          "heading": "病院周辺の警察集結を確認しながら勤務継続",
+          "summary": "激しい事件対応の中、警察部隊の動きを確認して連携を続けた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "神成きゅぴ"
+          ],
+          "heat": 77,
+          "tags": [
+            "警察",
+            "勤務"
+          ],
+          "image": "https://i.ytimg.com/vi/PGluJkeytGc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=PGluJkeytGc&t=10468s"
+        }
+      ]
+    },
+    {
+      "id": "yt_-uACOYdaUdI",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】今日もがんばる【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-20T18:48:00+09:00",
+      "duration": "08:15:19",
+      "url": "https://www.youtube.com/watch?v=-uACOYdaUdI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d8_01",
+          "time_str": "00:13:50",
+          "seconds": 830,
+          "heading": "メイズバンク観光＆大型警戒スタート",
+          "summary": "「メイズ観光忙しい時間」と冗談交じりに大型強盗へ備えつつ勤務を開始した。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "橘ひなの"
+          ],
+          "heat": 79,
+          "tags": [
+            "メイズバンク",
+            "警察"
+          ],
+          "image": "https://i.ytimg.com/vi/-uACOYdaUdI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-uACOYdaUdI&t=830s"
+        },
+        {
+          "id": "hinano_d8_02",
+          "time_str": "02:47:54",
+          "seconds": 10074,
+          "heading": "宝石店強盗でヘリポート確認報告",
+          "summary": "「ヘリポートいないよ」と上空索敵情報を無線へ共有してSnow Rabbitの宝石店強盗に対応した。",
+          "role_id": "police",
+          "event_id": "evt_day8_sr_jewel",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "Kamito"
+          ],
+          "heat": 83,
+          "tags": [
+            "宝石店強盗",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/-uACOYdaUdI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-uACOYdaUdI&t=10074s"
+        }
+      ]
+    },
+    {
+      "id": "yt_piv7fJnkmI0",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "Kuzuha Channel",
+      "title": "【VCR STORY】非行場【GTA】#6",
+      "start_iso": "2026-12-20T18:14:58+09:00",
+      "duration": "08:48:22",
+      "url": "https://www.youtube.com/watch?v=piv7fJnkmI0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kuzuha_d8_01",
+          "time_str": "00:02:54",
+          "seconds": 174,
+          "heading": "「行きますか、飛行場3人で」序盤出撃",
+          "summary": "タイトル「非行場」の通り、序盤から飛行場襲撃へ仲間と飛び出した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_shenrir_airfield",
+          "involved": [
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ"
+          ],
+          "heat": 84,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/piv7fJnkmI0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=piv7fJnkmI0&t=174s"
+        }
+      ]
+    },
+    {
+      "id": "yt_-kSgItN3gHk",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】強くなりてえよ…な? DAY.8【ぺいんと】",
+      "start_iso": "2026-12-20T18:02:22+09:00",
+      "duration": "05:25:15",
+      "url": "https://www.youtube.com/watch?v=-kSgItN3gHk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d8_01",
+          "time_str": "00:07:39",
+          "seconds": 459,
+          "heading": "ログイン直後に「おはよう、飛行場」で参戦",
+          "summary": "配信開始直後からフェンリルの飛行場襲撃へ即参戦した。",
+          "role_id": "gang",
+          "event_id": "evt_day8_shenrir_airfield",
+          "involved": [
+            "ぺいんと",
+            "葛葉",
+            "魔界ノりりむ"
+          ],
+          "heat": 82,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/-kSgItN3gHk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-kSgItN3gHk&t=459s"
+        }
+      ]
+    },
+    {
+      "id": "yt_ftlJkzBJDGc",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗DAY8 : 挑戦して強くなるッ！！！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-20T19:12:03+09:00",
+      "duration": "07:51:38",
+      "url": "https://www.youtube.com/watch?v=ftlJkzBJDGc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d8_01",
+          "time_str": "00:02:01",
+          "seconds": 121,
+          "heading": "飛行場襲撃の無線チェックで連携確認",
+          "summary": "ログイン直後に「飛行場の時の無線、切れてる人がいた」と課題を確認し、チームの連携力を高めた。",
+          "role_id": "gang",
+          "event_id": "evt_day8_shenrir_airfield",
+          "involved": [
+            "魔界ノりりむ",
+            "葛葉",
+            "ぺいんと"
+          ],
+          "heat": 81,
+          "tags": [
+            "飛行場襲撃",
+            "無線チェック"
+          ],
+          "image": "https://i.ytimg.com/vi/ftlJkzBJDGc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=ftlJkzBJDGc&t=121s"
+        }
+      ]
+    },
+    {
+      "id": "yt_UQlCoxBEom0",
+      "platform": "youtube",
+      "day": 8,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】Paulownia Crane レツゲリ【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-20T18:47:40+09:00",
+      "duration": "08:20:14",
+      "url": "https://www.youtube.com/watch?v=UQlCoxBEom0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d8_01",
+          "time_str": "00:43:29",
+          "seconds": 2609,
+          "heading": "ヘリなし状況で飛行場を狙う作戦判断",
+          "summary": "「ヘリなくてできる飛行場が理想」と現実的な作戦を組んでPaulownia Craneの1日をスタートさせた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 81,
+          "tags": [
+            "飛行場襲撃",
+            "PaulowniaCrane"
+          ],
+          "image": "https://i.ytimg.com/vi/UQlCoxBEom0/hqdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=UQlCoxBEom0&t=2609s"
         }
       ]
     }
