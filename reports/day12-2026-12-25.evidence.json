@@ -1,0 +1,10 @@
+{
+  "day": 12,
+  "window_jst": [
+    "2026-12-24T06:00:00+09:00",
+    "2026-12-25T06:00:00+09:00"
+  ],
+  "status": "blocked_network_dns",
+  "reason": "Execution VM shell could not resolve YouTube or Twitch domains (www.youtube.com, www.twitch.tv, i.ytimg.com returned DNS failure: Errno -3 / curl exit 6). Only github.com resolved (192.168.0.6). No source metadata, captions, live chat replay, or Twitch ASR could be collected; data/summary.json and data/summary_data.js were left unchanged at Day 11.",
+  "topics": []
+}
