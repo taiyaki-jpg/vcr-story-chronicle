@@ -1,7 +1,7 @@
 // Auto-generated from data/summary.json — do not edit by hand.
 window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
   "schema_version": 3,
-  "generated_at": "2026-12-22T09:01:48+09:00",
+  "generated_at": "2026-12-25T03:08:35+09:00",
   "server_start_date": "2026-12-13",
   "roles": [
     {
@@ -1037,6 +1037,192 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
       "tags": [
         "オイルリグ",
         "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day11_sr_airfield1",
+      "day": 11,
+      "time_range": "21:10〜21:25",
+      "title": "Snow Rabbit 飛行場襲撃1回目＆警察ヘリ追尾",
+      "summary": "21:15 JST前後にSnow Rabbitが飛行場襲撃1回目へ出撃。渋谷ハルへの7円ネタ金持ち渡しから警察引き込み作戦・3番ゲート突破を図り、橘ひなのらの警察ヘリがピンク車を追尾した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 88,
+      "tags": [
+        "飛行場襲撃",
+        "SnowRabbit",
+        "警察ヘリ"
+      ]
+    },
+    {
+      "id": "evt_day11_kamito_qpi_break",
+      "day": 11,
+      "time_range": "21:30〜22:25",
+      "title": "Kamito 警察署AR持ち出し脱獄＆神成きゅぴ5,963万円送金",
+      "summary": "逮捕されたKamitoが警察署地下から神成きゅぴ（きちゃん）を呼び出しAR保管を相談。その後3〜4階で一度見つかり降参のフリから本気脱走しARを守り抜いて帰還。直後に神成きゅぴから5,963万円（ご苦労さん）のサプライズ送金が届いた。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 95,
+      "tags": [
+        "脱獄",
+        "AR死守",
+        "神成きゅぴ",
+        "5963万"
+      ]
+    },
+    {
+      "id": "evt_day11_pachislot_new",
+      "day": 11,
+      "time_range": "21:45〜22:05",
+      "title": "パチスロVCR店 新台「ゴロ超（ヤイゴロー）」導入＆開店抽選",
+      "summary": "病み上がり復帰のイブラヒム店長と歌衣メイカ副店長が新台「ゴロ超（ヤイゴロー）」を導入。21:53 JSTの開店アナウンスに神成きゅぴら常連客が詰めかけた。",
+      "role_ids": [
+        "citizen",
+        "police"
+      ],
+      "heat": 85,
+      "tags": [
+        "パチスロVCR",
+        "新台導入",
+        "抽選"
+      ]
+    },
+    {
+      "id": "evt_day11_sr_airfield2_bday",
+      "day": 11,
+      "time_range": "22:45〜23:00",
+      "title": "一ノ瀬うるは誕生日祝福＆Snow Rabbit 飛行場襲撃2回目",
+      "summary": "22:51 JST、出撃直前に一ノ瀬うるはの12月23日誕生日をメンバー全員で祝福。「スノラビぴょんぴょん」の掛け声で飛行場襲撃2回目へ突入した。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 89,
+      "tags": [
+        "誕生日",
+        "一ノ瀬うるは",
+        "飛行場襲撃",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day11_shenrir_mazebank",
+      "day": 11,
+      "time_range": "23:55〜00:15",
+      "title": "フェンリル（赤）メイズバンク大型強盗＆脱出戦",
+      "summary": "00:03〜00:05 JST、フェンリル（赤ギャング）がメイズバンク大型強盗で警察と激突。葛葉・ぺいんと・魔界ノりりむがトラック配置やヘリ警戒で脱出ルートを模索し、先行逮捕されたエクス・アルビオは牢屋から無線の戦況を見守った。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 90,
+      "tags": [
+        "メイズバンク",
+        "フェンリル",
+        "大型犯罪"
+      ]
+    },
+    {
+      "id": "evt_day11_music_story",
+      "day": 11,
+      "time_range": "00:00〜00:50",
+      "title": "クリスマス音楽セッションライブ「MUSIC STORY」",
+      "summary": "00:05〜00:46 JST、街のクリスマス音楽ライブ「MUSIC STORY」が開催。ゆらぎゆらはSYNCROOM起動不能の直前トラブルを乗り越えて「カワキヲアメク」を熱唱し、歌衣メイカは無音トラブルやり直し＆パチスロ全力宣伝で会場を沸かせ、ハセシンが客席から声援を送った。",
+      "role_ids": [
+        "citizen",
+        "mechanic"
+      ],
+      "heat": 93,
+      "tags": [
+        "MUSICSTORY",
+        "音楽ライブ",
+        "クリスマス"
+      ]
+    },
+    {
+      "id": "evt_day11_sr_oilrig_complete",
+      "day": 11,
+      "time_range": "00:00〜01:05",
+      "title": "Snow Rabbit オイルリグ攻略＆中型強盗全制覇（＆大型予約全滅）",
+      "summary": "0時枠オイルリグを橘ひなのら警察ヘリの追尾を振り切って攻略し、00:51 JSTにSnow Rabbitは中型強盗全制覇を達成。直後に「今日の大型予約スロット全埋まり」が判明し、渋谷ハルのクラッシュ落ちも重なって笑いに包まれた。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 96,
+      "tags": [
+        "オイルリグ",
+        "中型全制覇",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day11_shenrir_airfield",
+      "day": 11,
+      "time_range": "01:00〜01:20",
+      "title": "フェンリル（赤）飛行場襲撃（本日ラスト犯罪＆藍沢エマ金持ち）",
+      "summary": "01:07〜01:11 JST、フェンリル（赤）が本日ラスト犯罪として飛行場襲撃へ出撃。葛葉・赤見かるび（Twitch ASR直接確認）・ぺいんと・魔界ノりりむの連携で回収とBゲート突破を進め、藍沢エマが金持ちとして脱出を図った。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 91,
+      "tags": [
+        "飛行場襲撃",
+        "フェンリル",
+        "ラスト犯罪"
+      ]
+    },
+    {
+      "id": "evt_day11_sr_santa_heist",
+      "day": 11,
+      "time_range": "01:05〜01:35",
+      "title": "Snow Rabbit 血染めサンタ＆変態メリーさんクリスマス大暴走",
+      "summary": "大型予約全滅を受けたSnow Rabbitが服屋（7233番地）でサンタ衣装に着替え、Kamitoの変態メリーさんムーブ＆「わしの赤は人の血じゃ」血染めサンタ軍団でクリスマス小型犯罪へ繰り出した。",
+      "role_ids": [
+        "gang"
+      ],
+      "heat": 92,
+      "tags": [
+        "クリスマス",
+        "サンタ",
+        "SnowRabbit"
+      ]
+    },
+    {
+      "id": "evt_day11_pc_serverroom",
+      "day": 11,
+      "time_range": "01:15〜01:45",
+      "title": "Paulownia Crane 新大型「サーバールーム」初挑戦 vs 警察",
+      "summary": "01:20〜01:38 JST、ローレン・イロアス率いるPaulownia Craneが新大型「サーバールーム」に挑戦。屋上バイク配置・地下駐車場防衛を敷くギャング側に対し、花芽なずな・橘ひなのら警察勢がはしご突入で応戦した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 90,
+      "tags": [
+        "サーバールーム",
+        "PaulowniaCrane",
+        "新大型"
+      ]
+    },
+    {
+      "id": "evt_day11_capella_pacific_mea",
+      "day": 11,
+      "time_range": "01:45〜02:00",
+      "title": "Capella 新大型「パシフィック銀行」＆現場前でKamitoが神楽めあ拉致",
+      "summary": "01:48〜01:54 JST、小柳ロウらCapellaが新大型「パシフィック銀行」に挑み、花芽なずなら警察ヘリと激戦を展開。その現場前でダウンしていた神楽めあをKamitoが不破湊の目の前で車両へ押し込み拉致する珍事が発生した。",
+      "role_ids": [
+        "gang",
+        "police"
+      ],
+      "heat": 94,
+      "tags": [
+        "パシフィック銀行",
+        "Capella",
+        "神楽めあ拉致",
+        "新大型"
       ]
     }
   ],
@@ -18056,6 +18242,2138 @@ window.SUMMARY_DATA = window.__VCR_SUMMARY_DATA__ = {
           ],
           "image": "https://i.ytimg.com/vi/UQlCoxBEom0/hqdefault.jpg",
           "jump_url": "https://www.youtube.com/watch?v=UQlCoxBEom0&t=2609s"
+        }
+      ]
+    },
+    {
+      "id": "yt_gRph62YQoa4",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（プール清掃員）",
+      "character_name": "",
+      "channel": "かみと-KamitoChannel-",
+      "title": "【VCR STORY】今日こそカンスト狙い【Kamito】",
+      "start_iso": "2026-12-23T20:05:49+09:00",
+      "duration": "07:02:43",
+      "url": "https://www.youtube.com/watch?v=gRph62YQoa4",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kamito_d11_01",
+          "time_str": "00:00:22",
+          "seconds": 22,
+          "heading": "「プール清掃系ストリーマー、Kamitoです」冒頭挨拶＆ランキング焦り",
+          "summary": "メンテナンス明けの後半戦初日、自ら「プール清掃系ストリーマー、Kamitoです」と挨拶。プール清掃のカンストを目指して開始早々から意気込んだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "プール清掃",
+            "挨拶"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=22s"
+        },
+        {
+          "id": "kamito_d11_02",
+          "time_str": "00:09:22",
+          "seconds": 562,
+          "heading": "「一応ギャングなんですけど本業はプールっすね」宣言＆清掃ファンに照れ",
+          "summary": "ピンクギャングかと尋ねられ「一応ギャングなんですけど本業はプールっすね」と即答。「俺大ファンなんで」と応援され「プール清掃のファンっていないだろ」とツッコミつつ喜んだ。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 88,
+          "tags": [
+            "プール清掃",
+            "名言"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=562s"
+        },
+        {
+          "id": "kamito_d11_03",
+          "time_str": "00:12:45",
+          "seconds": 765,
+          "heading": "買ってないのにねじ込まれたボイステープに困惑",
+          "summary": "サーバー終了の3時までの予定を単独で計算していたところ、インベントリに購入していないボイステープが入っているのを発見し再生して困惑した。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 79,
+          "tags": [
+            "ボイステープ",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=765s"
+        },
+        {
+          "id": "kamito_d11_04",
+          "time_str": "01:08:54",
+          "seconds": 4134,
+          "heading": "Snow Rabbit 飛行場襲撃1回目：渋谷ハルへ金持ち受け渡し＆突入",
+          "summary": "飛行場襲撃1回目で金持ち役が渋谷ハルへ移ったことを確認しつつ準備を進行。その後10秒カウントで開始するも激しい銃撃戦・混戦の末に逮捕された。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield1",
+          "involved": [
+            "Kamito",
+            "渋谷ハル",
+            "伊波ライ"
+          ],
+          "heat": 88,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=4134s"
+        },
+        {
+          "id": "kamito_d11_05",
+          "time_str": "01:18:56",
+          "seconds": 4736,
+          "heading": "警察署で刑期ダイスポーカー＆サーバールーム発生で警察一斉出動",
+          "summary": "逮捕後の警察署内で刑期を巡るやり取りをしていた最中、サーバールーム対応で警察が一斉出動する隙が生まれ、取り残された署内からの脱出を画策し始めた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 86,
+          "tags": [
+            "警察署",
+            "逮捕",
+            "脱獄準備"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=4736s"
+        },
+        {
+          "id": "kamito_d11_06",
+          "time_str": "01:28:51",
+          "seconds": 5331,
+          "heading": "警察署地下から神成きゅぴ（きちゃん）を呼び出しAR一時預かり相談",
+          "summary": "ARを押収されたくないKamitoは「キュッピーがいいかも」「きちゃん」と神成きゅぴへ連絡。署内地下へ呼び出し、ARの一時保管と押収回避を相談した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "Kamito",
+            "神成きゅぴ"
+          ],
+          "heat": 91,
+          "tags": [
+            "脱獄",
+            "神成きゅぴ",
+            "AR"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=5331s"
+        },
+        {
+          "id": "kamito_d11_07",
+          "time_str": "01:42:02",
+          "seconds": 6122,
+          "heading": "警察署で降参のフリから本気脱走！AR無傷でアジト生還",
+          "summary": "3〜4階で見つかり「すいませんでした。反省します」と降参した素振りから一転、隙を突いて全力ダッシュで警察署から脱獄成功。直後に神成きゅぴへ電話し「もう逃げましたよ」「押収はね、されてない」と報告した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "Kamito",
+            "神成きゅぴ"
+          ],
+          "heat": 95,
+          "tags": [
+            "脱獄",
+            "神回",
+            "AR死守"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=6122s"
+        },
+        {
+          "id": "kamito_d11_08",
+          "time_str": "01:46:10",
+          "seconds": 6370,
+          "heading": "アジト生還後にSnow Rabbitで飛行場襲撃1回目の配置反省会",
+          "summary": "脱獄帰還後、Snow Rabbitメンバーと1回目飛行場襲撃の反省会を実施。「一旦今の状況を」と整理し、次回に向けた立ち回りを話し合った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 80,
+          "tags": [
+            "反省会",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=6370s"
+        },
+        {
+          "id": "kamito_d11_09",
+          "time_str": "02:10:25",
+          "seconds": 7825,
+          "heading": "借金のはずが5,963万円（ご苦労さん）着金！送り主は神成きゅぴ",
+          "summary": "さっきまで借金状態だったはずなのに大金が増えていることに気づき、「ご苦労3じゃない?」と5,963万円の振込を確認。電話で神成きゅぴからの送金と判明し大喜びした。",
+          "role_id": "gang",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "Kamito",
+            "神成きゅぴ"
+          ],
+          "heat": 94,
+          "tags": [
+            "5963万",
+            "神成きゅぴ",
+            "爆笑"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=7825s"
+        },
+        {
+          "id": "kamito_d11_10",
+          "time_str": "02:45:12",
+          "seconds": 9912,
+          "heading": "一ノ瀬うるは誕生日を祝福しSnow Rabbit飛行場襲撃2回目へ出撃",
+          "summary": "飛行場襲撃2回目の直前、合図のカウント確認とあわせて一ノ瀬うるはの12月23日誕生日を祝福。「スノラビぴょんぴょん」で突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield2_bday",
+          "involved": [
+            "Kamito",
+            "一ノ瀬うるは",
+            "兎咲ミミ"
+          ],
+          "heat": 88,
+          "tags": [
+            "誕生日",
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=9912s"
+        },
+        {
+          "id": "kamito_d11_11",
+          "time_str": "03:26:52",
+          "seconds": 12412,
+          "heading": "プール清掃スキル計算中に「0時オイルリグ予約」速報！即決参戦",
+          "summary": "プールのスキル3取得に必要なポイント数を独白で計算していた最中、「速報、0時からオイルリグ予約できる」の無線が入り「行こ行こ行こ」と即決で準備に入った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 87,
+          "tags": [
+            "プール清掃",
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=12412s"
+        },
+        {
+          "id": "kamito_d11_12",
+          "time_str": "03:58:16",
+          "seconds": 14296,
+          "heading": "オイルリグ本番前の防衛ポジション確認＆登りルート検証",
+          "summary": "オイルリグ現地で「上から見ても見れないポジションから登れる」と死角ルートと防衛ラインを入念に確認し、迎撃準備を整えた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 85,
+          "tags": [
+            "オイルリグ",
+            "作戦確認"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=14296s"
+        },
+        {
+          "id": "kamito_d11_13",
+          "time_str": "04:35:27",
+          "seconds": 16527,
+          "heading": "警察Cptに罰金＆プリズン戻りを巡る攻防で即ダウン降参",
+          "summary": "警察署前でCptと鉢合わせし「もう罰金取られたよ、CPT」「プリズン行ってきて帰ってきたんだよ」と必死に訴えるも容赦なく追い詰められた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 89,
+          "tags": [
+            "警察署",
+            "Cpt",
+            "爆笑"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=16527s"
+        },
+        {
+          "id": "kamito_d11_14",
+          "time_str": "04:45:24",
+          "seconds": 17124,
+          "heading": "オイルリグ成功で中型強盗全制覇！直後に「大型予約全滅」の悲報",
+          "summary": "オイルリグ攻略の帰還後、「嬉しい知らせと悲しい知らせがある」と発表され、Snow Rabbitの中型強盗全制覇を達成。しかし直後に当日の大型予約スロットがすべて埋まっていることが判明した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "Kamito",
+            "兎咲ミミ",
+            "渋谷ハル",
+            "英リサ",
+            "叶",
+            "叢雲カゲツ"
+          ],
+          "heat": 94,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=17124s"
+        },
+        {
+          "id": "kamito_d11_15",
+          "time_str": "05:02:13",
+          "seconds": 18133,
+          "heading": "サンタ企画へ「俺忙しくて」ツンデレから服屋へ接近する変態メリーさん",
+          "summary": "大型予約全滅後のサンタ襲撃企画に対し一度は「俺ごめん、忙しくて」と断るも、「クリスマスイブぐらい休めよ」とツッコまれつつ服屋（7233番地）へ接近していった。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_santa_heist",
+          "involved": [
+            "Kamito",
+            "一ノ瀬うるは",
+            "英リサ"
+          ],
+          "heat": 91,
+          "tags": [
+            "クリスマス",
+            "サンタ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=18133s"
+        },
+        {
+          "id": "kamito_d11_16",
+          "time_str": "05:22:02",
+          "seconds": 19322,
+          "heading": "「わしの赤は人の血じゃからな」血染めサンタ軍団でクリスマス暴走",
+          "summary": "サンタ衣装に身を包み「わしの赤は人の血じゃからな」「血で染まっとるんじゃ」と物騒なサンタRP全開でクリスマス小型犯罪へ繰り出した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_santa_heist",
+          "involved": [
+            "Kamito",
+            "一ノ瀬うるは",
+            "英リサ"
+          ],
+          "heat": 93,
+          "tags": [
+            "サンタ",
+            "クリスマス",
+            "爆笑"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=19322s"
+        },
+        {
+          "id": "kamito_d11_17",
+          "time_str": "05:46:57",
+          "seconds": 20817,
+          "heading": "パシフィック銀行前で不破湊の目の前から神楽めあを車両拉致",
+          "summary": "Capellaが戦うパシフィック銀行強盗の現場前でダウン中の神楽めあを発見。新人警察・不破湊の目の前で「市民インタラクション、車両に入れる」と強行拉致し大騒ぎになった。",
+          "role_id": "gang",
+          "event_id": "evt_day11_capella_pacific_mea",
+          "involved": [
+            "Kamito",
+            "不破湊",
+            "神楽めあ"
+          ],
+          "heat": 94,
+          "tags": [
+            "パシフィック銀行",
+            "拉致",
+            "不破湊",
+            "神楽めあ"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=20817s"
+        },
+        {
+          "id": "kamito_d11_18",
+          "time_str": "06:51:28",
+          "seconds": 24688,
+          "heading": "プール清掃「はしご回数を選択」スキルついに解放！大歓喜の締め",
+          "summary": "配信終盤、念願のプール清掃新スキルがついに解放。「項目が追加されてる」「はしご回数を選択」と連続清掃機能の画面を確認し、大満足でDay 11を締めくくった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "Kamito"
+          ],
+          "heat": 92,
+          "tags": [
+            "プール清掃",
+            "はしご清掃",
+            "スキル解放"
+          ],
+          "image": "https://i.ytimg.com/vi/gRph62YQoa4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=gRph62YQoa4&t=24688s"
+        }
+      ]
+    },
+    {
+      "id": "yt_5DxUk6OASbY",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（ボス）",
+      "character_name": "",
+      "channel": "兎咲ミミ / Tosaki Mimi",
+      "title": "【VCR STORY】#09 休み明けなのでいっぱいお仕事したいね【ぶいすぽ/兎咲ミミ】",
+      "start_iso": "2026-12-23T18:06:25+09:00",
+      "duration": "08:51:48",
+      "url": "https://www.youtube.com/watch?v=5DxUk6OASbY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mimi_d11_01",
+          "time_str": "04:45:16",
+          "seconds": 17116,
+          "heading": "一ノ瀬うるは誕生日祝福＆「スノラビぴょんぴょん」飛行場2回目出撃",
+          "summary": "ボスとしてタレット配置と合図を整理した直後、「一応今日一ノ瀬さん誕生日です」と全員で祝福。掛け声「スノラビぴょんぴょん」で飛行場襲撃2回目へ出撃した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield2_bday",
+          "involved": [
+            "兎咲ミミ",
+            "一ノ瀬うるは",
+            "Kamito"
+          ],
+          "heat": 87,
+          "tags": [
+            "誕生日",
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/5DxUk6OASbY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=5DxUk6OASbY&t=17116s"
+        },
+        {
+          "id": "mimi_d11_02",
+          "time_str": "06:48:24",
+          "seconds": 24504,
+          "heading": "オイルリグ帰還＆中型強盗全制覇「普通に犯罪しようぜ」",
+          "summary": "オイルリグ攻略後に修理を済ませて合流し、報酬分配を確認。中型強盗全制覇の勢いのまま「犯罪しようぜ、普通に」と次の一手（クリスマス企画）へ舵を切った。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "兎咲ミミ",
+            "Kamito",
+            "渋谷ハル",
+            "英リサ"
+          ],
+          "heat": 88,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/5DxUk6OASbY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=5DxUk6OASbY&t=24504s"
+        }
+      ]
+    },
+    {
+      "id": "yt_RUbTABRoIW4",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "一ノ瀬うるは",
+      "title": "【VCR STORY】休み明けのセカイ【ぶいすぽ/一ノ瀬うるは】",
+      "start_iso": "2026-12-23T21:43:31+09:00",
+      "duration": "05:18:52",
+      "url": "https://www.youtube.com/watch?v=RUbTABRoIW4",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "uruha_d11_01",
+          "time_str": "01:07:47",
+          "seconds": 4067,
+          "heading": "誕生日当日の出撃！メンバーに祝われ飛行場襲撃2回目へ",
+          "summary": "12月23日の誕生日当日、Snow Rabbitメンバーから祝福を受けながら「じゃあ皆さん準備よろしいですか?」の号令で飛行場襲撃2回目へ突入した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield2_bday",
+          "involved": [
+            "一ノ瀬うるは",
+            "兎咲ミミ",
+            "Kamito"
+          ],
+          "heat": 89,
+          "tags": [
+            "誕生日",
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/RUbTABRoIW4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RUbTABRoIW4&t=4067s"
+        },
+        {
+          "id": "uruha_d11_02",
+          "time_str": "03:25:50",
+          "seconds": 12350,
+          "heading": "「うちも7233行こう」サンタ衣装準備で服屋へ合流",
+          "summary": "大型予約全滅後のサンタ襲撃企画に向けて「うちも7233行こう」と高級住宅街から服屋へ南下し、Snow Rabbitメンバーと合流した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_santa_heist",
+          "involved": [
+            "一ノ瀬うるは",
+            "英リサ",
+            "Kamito"
+          ],
+          "heat": 85,
+          "tags": [
+            "クリスマス",
+            "サンタ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/RUbTABRoIW4/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=RUbTABRoIW4&t=12350s"
+        }
+      ]
+    },
+    {
+      "id": "yt_bIfUxM-wuXQ",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "渋谷ハル",
+      "title": "【VCR STORY】街の！！！休みが！！！明けたぞ！！！ VCR STORY Day9【GTA Ⅴ】",
+      "start_iso": "2026-12-23T18:01:23+09:00",
+      "duration": "09:00:59",
+      "url": "https://www.youtube.com/watch?v=bIfUxM-wuXQ",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "shibuhal_d11_01",
+          "time_str": "03:13:46",
+          "seconds": 11626,
+          "heading": "飛行場襲撃1回目：金持ち役として全体作戦を主導",
+          "summary": "Snow Rabbitの飛行場襲撃1回目で金持ち役を担当。「全体的な作戦的には」と警察を引き込んでから脱出するルートを組み立て、3番ゲート突破に挑んだ。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield1",
+          "involved": [
+            "渋谷ハル",
+            "Kamito",
+            "伊波ライ"
+          ],
+          "heat": 86,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/bIfUxM-wuXQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bIfUxM-wuXQ&t=11626s"
+        },
+        {
+          "id": "shibuhal_d11_02",
+          "time_str": "06:49:38",
+          "seconds": 24578,
+          "heading": "オイルリグ成功で中型強盗全制覇＆大型予約全滅の瞬間にクラッシュ落ち",
+          "summary": "オイルリグ成功で中型強盗全制覇を喜んだ直後、今日の大型予約スロット3枠がすべて埋まっている悲報を聞き、直後に「クラッシュした。なんでここでクラッシュ」とクライアントが落ちた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "渋谷ハル",
+            "英リサ",
+            "Kamito",
+            "叶",
+            "叢雲カゲツ"
+          ],
+          "heat": 91,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "クラッシュ"
+          ],
+          "image": "https://i.ytimg.com/vi/bIfUxM-wuXQ/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=bIfUxM-wuXQ&t=24578s"
+        }
+      ]
+    },
+    {
+      "id": "yt_etJfHqbJ7qI",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+      "title": "【VCR STORY】大型中型成功祈願 day9【叢雲カゲツ/にじさんじ】",
+      "start_iso": "2026-12-23T18:14:13+09:00",
+      "duration": "08:47:44",
+      "url": "https://www.youtube.com/watch?v=etJfHqbJ7qI",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kagetsu_d11_01",
+          "time_str": "06:37:01",
+          "seconds": 23821,
+          "heading": "オイルリグ攻略でSnow Rabbit中型強盗全制覇＆大型予約全滅を確認",
+          "summary": "0時枠オイルリグを制覇し、直前の2回目飛行場失敗の悔しさを晴らす中型強盗全制覇を達成。直後の「嬉しい知らせと悲しい知らせ」で大型予約全埋まりをメンバー全員で共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "叢雲カゲツ",
+            "Kamito",
+            "渋谷ハル",
+            "叶",
+            "英リサ"
+          ],
+          "heat": 85,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/etJfHqbJ7qI/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=etJfHqbJ7qI&t=23821s"
+        }
+      ]
+    },
+    {
+      "id": "yt_CgOx3dVV2_Y",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "伊波ライ / Inami Rai【にじさんじ】",
+      "title": "【 VCR STORY 】#8 後半戦レツゴースノラビ【 伊波ライ / にじさんじ 】",
+      "start_iso": "2026-12-23T19:02:32+09:00",
+      "duration": "07:58:42",
+      "url": "https://www.youtube.com/watch?v=CgOx3dVV2_Y",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "inami_d11_01",
+          "time_str": "02:12:40",
+          "seconds": 7960,
+          "heading": "飛行場襲撃1回目：警察引き込み作戦＆3番ゲート状況報告",
+          "summary": "Snow Rabbit飛行場襲撃1回目で「1回多分警察これ引き込んだ方がいいと思う」と作戦を共有し、開始後は「3番ゲート1台」「インパウンド上付近でタレット」と的確に連携した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_airfield1",
+          "involved": [
+            "伊波ライ",
+            "渋谷ハル",
+            "Kamito"
+          ],
+          "heat": 86,
+          "tags": [
+            "飛行場襲撃",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/CgOx3dVV2_Y/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CgOx3dVV2_Y&t=7960s"
+        },
+        {
+          "id": "inami_d11_02",
+          "time_str": "05:54:27",
+          "seconds": 21267,
+          "heading": "オイルリグ帰還後の位置確認＆メンバーとの勝利談義",
+          "summary": "オイルリグ攻略・中型強盗全制覇の余韻のなか、アジトでメンバーの位置を確認しながら勝利を振り返った。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "伊波ライ",
+            "兎咲ミミ",
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "オイルリグ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/CgOx3dVV2_Y/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=CgOx3dVV2_Y&t=21267s"
+        }
+      ]
+    },
+    {
+      "id": "yt_qT9Zc0EK5rk",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit",
+      "character_name": "",
+      "channel": "Kanae Channel",
+      "title": "＃9 折り返しの９日目！ | #VCRSTORY【にじさんじ/叶】",
+      "start_iso": "2026-12-23T23:07:46+09:00",
+      "duration": "03:52:54",
+      "url": "https://www.youtube.com/watch?v=qT9Zc0EK5rk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kanae_d11_01",
+          "time_str": "00:02:18",
+          "seconds": 138,
+          "heading": "ログイン直後にリボルターで5071番地回収＆カゲツ観戦「撃て殺せ」講評",
+          "summary": "折り返し9日目ログイン直後、足を失った仲間をリボルターで5071番地へ迎えに行きつつ、配信前に見ていた叢雲カゲツの飛行場タレット視点について「撃て殺せって競馬のおじさんみたいに見てた」「車の運転マジうまい」と愛ある講評を語った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "叶",
+            "叢雲カゲツ"
+          ],
+          "heat": 87,
+          "tags": [
+            "SnowRabbit",
+            "講評",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/qT9Zc0EK5rk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qT9Zc0EK5rk&t=138s"
+        },
+        {
+          "id": "kanae_d11_02",
+          "time_str": "01:43:25",
+          "seconds": 6205,
+          "heading": "オイルリグ成功で中型強盗全制覇＆大型予約全滅の知らせを共有",
+          "summary": "0時枠オイルリグ攻略後、「嬉しい知らせと悲しい知らせ」でSnow Rabbitの中型強盗全制覇達成と大型予約枠全埋まりをメンバーと共有した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "叶",
+            "Kamito",
+            "渋谷ハル",
+            "英リサ",
+            "叢雲カゲツ"
+          ],
+          "heat": 86,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/qT9Zc0EK5rk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qT9Zc0EK5rk&t=6205s"
+        }
+      ]
+    },
+    {
+      "id": "yt_nzIRWHFgFAs",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Snow Rabbit（副ボス）",
+      "character_name": "",
+      "channel": "英リサ.Hanabusa Lisa",
+      "title": "【VCR STORY】目標　犯罪でなるべく死なない　# ８【ぶいすぽっ！/英リサ】",
+      "start_iso": "2026-12-23T18:51:25+09:00",
+      "duration": "08:15:48",
+      "url": "https://www.youtube.com/watch?v=nzIRWHFgFAs",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lisa_d11_01",
+          "time_str": "05:59:40",
+          "seconds": 21580,
+          "heading": "オイルリグ制覇＆大型予約全滅の瞬間に消えた渋谷ハルへ「萎え落ちしちゃった」",
+          "summary": "オイルリグ成功で中型強盗全制覇を喜んだ直後、大型3枠が全埋まりと判明。ちょうどその瞬間に渋谷ハルがクライアント落ちして消え「萎え落ちしちゃった」「もう泣いて落ちた」と笑いに変えた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "英リサ",
+            "渋谷ハル",
+            "Kamito",
+            "叶"
+          ],
+          "heat": 89,
+          "tags": [
+            "オイルリグ",
+            "中型全制覇",
+            "爆笑"
+          ],
+          "image": "https://i.ytimg.com/vi/nzIRWHFgFAs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nzIRWHFgFAs&t=21580s"
+        },
+        {
+          "id": "lisa_d11_02",
+          "time_str": "06:18:17",
+          "seconds": 22697,
+          "heading": "服屋でサンタ衣装へ着替え＆ダウン装備の脱ぎ方相談",
+          "summary": "大型予約全滅を受けてクリスマスサンタ襲撃企画へ切り替え。服屋で「これダウンどこで脱ぐの?」「ベストじゃない?」と衣装コーディネートを整えた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_sr_santa_heist",
+          "involved": [
+            "英リサ",
+            "一ノ瀬うるは",
+            "Kamito"
+          ],
+          "heat": 84,
+          "tags": [
+            "クリスマス",
+            "サンタ",
+            "SnowRabbit"
+          ],
+          "image": "https://i.ytimg.com/vi/nzIRWHFgFAs/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=nzIRWHFgFAs&t=22697s"
+        }
+      ]
+    },
+    {
+      "id": "yt_jmXmOajkXVU",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "神成きゅぴ / Kaminari Qpi",
+      "title": "【VCR STORY】ちょびっと出勤しちゃお～！！！！【ぶいすぽっ！/神成きゅぴ】",
+      "start_iso": "2026-12-23T18:03:45+09:00",
+      "duration": "06:27:20",
+      "url": "https://www.youtube.com/watch?v=jmXmOajkXVU",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "qpi_d11_01",
+          "time_str": "03:33:59",
+          "seconds": 12839,
+          "heading": "警察署地下でKamitoから「ARを一時的に持っといてほしい」と密談",
+          "summary": "逮捕中のKamitoから呼び出されて警察署地下へ赴き、「ARを一時的に持っといて欲しくてさ」というとんでもない相談を受けることになった。",
+          "role_id": "police",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "神成きゅぴ",
+            "Kamito"
+          ],
+          "heat": 90,
+          "tags": [
+            "警察",
+            "Kamito",
+            "AR"
+          ],
+          "image": "https://i.ytimg.com/vi/jmXmOajkXVU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jmXmOajkXVU&t=12839s"
+        },
+        {
+          "id": "qpi_d11_02",
+          "time_str": "03:46:09",
+          "seconds": 13569,
+          "heading": "脱獄成功したKamitoと通話＆金欠ギャング事情を聞き5,963万円送金へ",
+          "summary": "ARを無傷で持ち出し脱獄したKamitoからの電話で「なんでそんなお金ないの?ギャング大変か?」と気遣い、直後に「ご苦労さん（5,963万円）」の粋な送金を実行した。",
+          "role_id": "police",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "神成きゅぴ",
+            "Kamito"
+          ],
+          "heat": 92,
+          "tags": [
+            "脱獄",
+            "5963万",
+            "Kamito"
+          ],
+          "image": "https://i.ytimg.com/vi/jmXmOajkXVU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jmXmOajkXVU&t=13569s"
+        },
+        {
+          "id": "qpi_d11_03",
+          "time_str": "03:48:54",
+          "seconds": 13734,
+          "heading": "パチスロVCR店の新台導入アナウンスに反応して来店",
+          "summary": "警察勤務の合間に「本日より、なんとパチスロ…」の新台導入アナウンスを聞き、パチスロVCR店の開店抽選・遊技へ向かった。",
+          "role_id": "police",
+          "event_id": "evt_day11_pachislot_new",
+          "involved": [
+            "神成きゅぴ",
+            "イブラヒム",
+            "歌衣メイカ"
+          ],
+          "heat": 83,
+          "tags": [
+            "パチスロVCR",
+            "新台導入"
+          ],
+          "image": "https://i.ytimg.com/vi/jmXmOajkXVU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jmXmOajkXVU&t=13734s"
+        },
+        {
+          "id": "qpi_d11_04",
+          "time_str": "04:13:15",
+          "seconds": 15195,
+          "heading": "パチスロ実践中にKamitoから5,963万円のお礼電話を受信",
+          "summary": "「警察ばっかや」とツッコみつつパチスロ実践を楽しんでいたところ、5,963万円の着金に気づいたKamitoから電話がかかり「もしもしどうした?」と応対した。",
+          "role_id": "police",
+          "event_id": "evt_day11_kamito_qpi_break",
+          "involved": [
+            "神成きゅぴ",
+            "Kamito"
+          ],
+          "heat": 90,
+          "tags": [
+            "パチスロVCR",
+            "5963万",
+            "Kamito"
+          ],
+          "image": "https://i.ytimg.com/vi/jmXmOajkXVU/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=jmXmOajkXVU&t=15195s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Sb07c6wa6Q0",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "橘ひなの / Hinano Tachibana",
+      "title": "【 VCR STORY 】 二日ぶりの出勤❕【ぶいすぽっ！/橘ひなの】",
+      "start_iso": "2026-12-23T18:11:40+09:00",
+      "duration": "08:52:03",
+      "url": "https://www.youtube.com/watch?v=Sb07c6wa6Q0",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "hinano_d11_01",
+          "time_str": "03:03:23",
+          "seconds": 11003,
+          "heading": "Snow Rabbit飛行場襲撃1回目：警察ヘリでピンク車両を追尾",
+          "summary": "2日ぶりの警察出勤で、Snow Rabbitの飛行場襲撃1回目へ警察ヘリで急行。「ピンク2台ですよね」「相手のヘリ落とさないでもいいし」と上空から的確に連携した。",
+          "role_id": "police",
+          "event_id": "evt_day11_sr_airfield1",
+          "involved": [
+            "橘ひなの",
+            "Kamito",
+            "渋谷ハル"
+          ],
+          "heat": 85,
+          "tags": [
+            "警察ヘリ",
+            "飛行場襲撃"
+          ],
+          "image": "https://i.ytimg.com/vi/Sb07c6wa6Q0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Sb07c6wa6Q0&t=11003s"
+        },
+        {
+          "id": "hinano_d11_02",
+          "time_str": "06:16:42",
+          "seconds": 22602,
+          "heading": "オイルリグ対応：ピンクギャング逃走先501・509番＆ボート確認",
+          "summary": "0時枠オイルリグの迎撃・追尾で「ピンクの逃げ先501番と509番ね」「現地組ボートない人いない?」と警察無線を飛び交わせ追撃戦を展開した。",
+          "role_id": "police",
+          "event_id": "evt_day11_sr_oilrig_complete",
+          "involved": [
+            "橘ひなの",
+            "Kamito"
+          ],
+          "heat": 86,
+          "tags": [
+            "警察",
+            "オイルリグ",
+            "チェイス"
+          ],
+          "image": "https://i.ytimg.com/vi/Sb07c6wa6Q0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Sb07c6wa6Q0&t=22602s"
+        },
+        {
+          "id": "hinano_d11_03",
+          "time_str": "07:25:52",
+          "seconds": 26752,
+          "heading": "新大型「サーバールーム」迎撃戦：はしご登りで屋上へ突入",
+          "summary": "Paulownia Craneのサーバールーム強盗に対し、「ピンに2人ね」「ここで1回はしごで登ろう」と高所攻略へ切り替えて交戦した。",
+          "role_id": "police",
+          "event_id": "evt_day11_pc_serverroom",
+          "involved": [
+            "橘ひなの",
+            "花芽なずな",
+            "ローレン・イロアス"
+          ],
+          "heat": 87,
+          "tags": [
+            "警察",
+            "サーバールーム",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/Sb07c6wa6Q0/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Sb07c6wa6Q0&t=26752s"
+        }
+      ]
+    },
+    {
+      "id": "yt_hwomJez-bIc",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "police",
+      "faction": "警察",
+      "character_name": "",
+      "channel": "花芽なずな / Nazuna Kaga",
+      "title": "【VCR STORY】サーマル強化してきた【ぶいすぽ/花芽なずな】",
+      "start_iso": "2026-12-23T18:19:13+09:00",
+      "duration": "08:43:41",
+      "url": "https://www.youtube.com/watch?v=hwomJez-bIc",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "nazuna_d11_01",
+          "time_str": "00:02:56",
+          "seconds": 176,
+          "heading": "アプデ新アイテム「ポリスチップ」発見＆アーマー・出血全回復に驚愕",
+          "summary": "出勤直後に見慣れないアイテム「ポリスチップ」を発見して試し使い。「アーマー全回復、怪我出血を回復、やばい」と新装備の性能に驚いた。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "花芽なずな"
+          ],
+          "heat": 84,
+          "tags": [
+            "警察",
+            "ポリスチップ",
+            "アプデ"
+          ],
+          "image": "https://i.ytimg.com/vi/hwomJez-bIc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=hwomJez-bIc&t=176s"
+        },
+        {
+          "id": "nazuna_d11_02",
+          "time_str": "07:15:34",
+          "seconds": 26134,
+          "heading": "「サーバールームは休めない」本署帰還直後に即出動",
+          "summary": "本署へ戻る途中だったにもかかわらず、新大型「サーバールーム」発生の報を受け「サーバールームは休めない」と即座に現場へ急行した。",
+          "role_id": "police",
+          "event_id": "evt_day11_pc_serverroom",
+          "involved": [
+            "花芽なずな",
+            "橘ひなの",
+            "ローレン・イロアス"
+          ],
+          "heat": 86,
+          "tags": [
+            "警察",
+            "サーバールーム",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/hwomJez-bIc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=hwomJez-bIc&t=26134s"
+        },
+        {
+          "id": "nazuna_d11_03",
+          "time_str": "07:33:01",
+          "seconds": 27181,
+          "heading": "パシフィック銀行強盗：地上ダウン続出の中、南側・正面の敵位置を指揮",
+          "summary": "Capellaの新大型「パシフィック銀行」強盗に対し、地上隊のダウン報告を受けつつ「まだいる、正面側」「南側ね」と現場の敵位置を逐次共有した。",
+          "role_id": "police",
+          "event_id": "evt_day11_capella_pacific_mea",
+          "involved": [
+            "花芽なずな",
+            "小柳ロウ",
+            "不破湊"
+          ],
+          "heat": 89,
+          "tags": [
+            "警察",
+            "パシフィック銀行",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/hwomJez-bIc/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=hwomJez-bIc&t=27181s"
+        }
+      ]
+    },
+    {
+      "id": "yt_qatQmvoPO1c",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "police",
+      "faction": "警察（新人警察）",
+      "character_name": "ストロベリー岡田",
+      "channel": "不破 湊 / Fuwa Minato【にじさんじ】",
+      "title": "【VCR STORY】第二章！新人警察よろしくお願いします【不破湊/にじさんじ】",
+      "start_iso": "2026-12-23T19:01:01+09:00",
+      "duration": "08:04:10",
+      "url": "https://www.youtube.com/watch?v=qatQmvoPO1c",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "fuwa_d11_01",
+          "time_str": "00:04:49",
+          "seconds": 289,
+          "heading": "飲食店卒業！「今日から新人警察」第二章スタート宣言",
+          "summary": "これまで続けていた飲食店を卒業し、「まあ、飲食店をやめ、今日から新人警察として」と第二章の幕開けを宣言した。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "不破湊"
+          ],
+          "heat": 88,
+          "tags": [
+            "新人警察",
+            "転職",
+            "第二章"
+          ],
+          "image": "https://i.ytimg.com/vi/qatQmvoPO1c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qatQmvoPO1c&t=289s"
+        },
+        {
+          "id": "fuwa_d11_02",
+          "time_str": "04:48:43",
+          "seconds": 17323,
+          "heading": "コンビニ強盗チェイスで警察の楽しさを実感「コンビニ強盗とめるのがいっちゃん楽しい」",
+          "summary": "先輩警察とタッグを組んでコンビニ強盗の赤マークを追跡。「コンビニ強盗とかとめるのがいっちゃん楽しいんだから」と新人警察としてのやりがいを語った。",
+          "role_id": "police",
+          "event_id": "",
+          "involved": [
+            "不破湊"
+          ],
+          "heat": 85,
+          "tags": [
+            "新人警察",
+            "コンビニ強盗",
+            "チェイス"
+          ],
+          "image": "https://i.ytimg.com/vi/qatQmvoPO1c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qatQmvoPO1c&t=17323s"
+        },
+        {
+          "id": "fuwa_d11_03",
+          "time_str": "06:52:23",
+          "seconds": 24743,
+          "heading": "パシフィック銀行前でKamitoに神楽めあを拉致され「おい、俺も連れてけ！やめろ！」",
+          "summary": "Capellaのパシフィック銀行強盗対応中、現場前でKamitoが神楽めあを車両へ押し込んで拉致するのを目撃。「おい、俺も連れてけ」「やめろやめろ」と絶叫した。",
+          "role_id": "police",
+          "event_id": "evt_day11_capella_pacific_mea",
+          "involved": [
+            "不破湊",
+            "Kamito",
+            "神楽めあ"
+          ],
+          "heat": 93,
+          "tags": [
+            "パシフィック銀行",
+            "拉致",
+            "Kamito",
+            "爆笑"
+          ],
+          "image": "https://i.ytimg.com/vi/qatQmvoPO1c/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=qatQmvoPO1c&t=24743s"
+        }
+      ]
+    },
+    {
+      "id": "yt_A0t0Gb7gaR8",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "mechanic",
+      "faction": "メカニック",
+      "character_name": "",
+      "channel": "紫宮るな /shinomiya runa",
+      "title": "【 VCR STORY 】アッカーマンです＾＾ｂ【 ぶいすぽっ！/紫宮るな 】",
+      "start_iso": "2026-12-23T18:04:39+09:00",
+      "duration": "09:01:39",
+      "url": "https://www.youtube.com/watch?v=A0t0Gb7gaR8",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "runa_d11_01",
+          "time_str": "05:38:48",
+          "seconds": 20328,
+          "heading": "オレンジギャングから大型貨物列車の傭兵スカウトを受け快諾",
+          "summary": "メカニック業務中にオレンジギャングから傭兵の誘いを受け、「やりたい」「ガチ何も持ってないですけど大丈夫ですか?」と確認のうえ、銃支給＆オレンジ衣装指定で参戦を快諾した。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 85,
+          "tags": [
+            "メカニック",
+            "傭兵",
+            "スカウト"
+          ],
+          "image": "https://i.ytimg.com/vi/A0t0Gb7gaR8/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=A0t0Gb7gaR8&t=20328s"
+        },
+        {
+          "id": "runa_d11_02",
+          "time_str": "06:16:55",
+          "seconds": 22615,
+          "heading": "オレンジギャング大型強盗へ傭兵参戦！「ブラック飲むぜ」1092番地カバー配置",
+          "summary": "オレンジギャングの大型強盗に傭兵として出撃。「わ、すごい。オレンジのギャングしっかりしてる」と感心しつつ、回復薬（ブラック）や防弾チョッキの仕様を教わりながら1092番地のカバー担当についた。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "紫宮るな"
+          ],
+          "heat": 87,
+          "tags": [
+            "傭兵",
+            "大型犯罪",
+            "オレンジギャング"
+          ],
+          "image": "https://i.ytimg.com/vi/A0t0Gb7gaR8/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=A0t0Gb7gaR8&t=22615s"
+        }
+      ]
+    },
+    {
+      "id": "yt_G-eiOzIyD2M",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "藍沢エマ / Aizawa Ema",
+      "title": "【VCR STORY】#9 一日遅れちゃったおめでとう🍛🥚【ぶいすぽっ！/ 藍沢エマ】",
+      "start_iso": "2026-12-23T18:08:38+09:00",
+      "duration": "08:55:17",
+      "url": "https://www.youtube.com/watch?v=G-eiOzIyD2M",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ema_d11_01",
+          "time_str": "00:35:07",
+          "seconds": 2107,
+          "heading": "ボスの男気発覚！ぺいんとの借金1.5億円を4〜5日間黙って肩代わり",
+          "summary": "ぺいんとが借金1.5億円を返済しようとしたところ、実はボスが既に当日に全額肩代わりして4〜5日間黙っていた事実が判明。「イケメンすぎじゃない?」「かっこよ」と一同大盛り上がりになった。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "藍沢エマ",
+            "ぺいんと"
+          ],
+          "heat": 90,
+          "tags": [
+            "フェンリル",
+            "借金",
+            "男気"
+          ],
+          "image": "https://i.ytimg.com/vi/G-eiOzIyD2M/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G-eiOzIyD2M&t=2107s"
+        },
+        {
+          "id": "ema_d11_02",
+          "time_str": "07:02:03",
+          "seconds": 25323,
+          "heading": "フェンリル飛行場襲撃：金持ち担当としてBゲート・飛行機回り突破連携",
+          "summary": "本日ラスト犯罪の飛行場襲撃で金持ち役を担当。「Bからエマさん出す」「金持ちも出てるよ」「エマさんどこ?」「飛行機回り」と仲間と密に無線連携して脱出を図った。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_airfield",
+          "involved": [
+            "藍沢エマ",
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ",
+            "赤見かるび"
+          ],
+          "heat": 89,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル",
+            "金持ち"
+          ],
+          "image": "https://i.ytimg.com/vi/G-eiOzIyD2M/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=G-eiOzIyD2M&t=25323s"
+        }
+      ]
+    },
+    {
+      "id": "yt_6EjHU3tA-Po",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Paulownia Crane",
+      "character_name": "",
+      "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+      "title": "【VCR STORY】パシもサーバールームも来たらしい【ローレン・イロアス/にじさんじ】",
+      "start_iso": "2026-12-23T18:17:18+09:00",
+      "duration": "08:47:18",
+      "url": "https://www.youtube.com/watch?v=6EjHU3tA-Po",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "lauren_d11_01",
+          "time_str": "00:01:19",
+          "seconds": 79,
+          "heading": "新大型「パシフィック銀行＆サーバールーム」実装確認＆過去4人全滅回想",
+          "summary": "配信冒頭で新大型のパシフィック銀行とサーバールーム実装を確認。「サーバールーム警察でしかやってない」「犯罪者側やったことないわ、正面喧嘩で4人ぐらい死んだ」と振り返った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 85,
+          "tags": [
+            "新大型",
+            "サーバールーム",
+            "パシフィック銀行"
+          ],
+          "image": "https://i.ytimg.com/vi/6EjHU3tA-Po/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6EjHU3tA-Po&t=79s"
+        },
+        {
+          "id": "lauren_d11_02",
+          "time_str": "05:09:23",
+          "seconds": 18563,
+          "heading": "レギオン周辺で赤2台＆本命入り乱れる多勢力乱戦コール",
+          "summary": "レギオン南の現場周辺で「これ本命」「赤2台で本命は死んだ」「レギオンいるの確定」と複数勢力が入り乱れる乱戦の索敵・指示を次々飛ばした。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 87,
+          "tags": [
+            "乱戦",
+            "PaulowniaCrane",
+            "レギオン"
+          ],
+          "image": "https://i.ytimg.com/vi/6EjHU3tA-Po/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6EjHU3tA-Po&t=18563s"
+        },
+        {
+          "id": "lauren_d11_03",
+          "time_str": "07:03:14",
+          "seconds": 25394,
+          "heading": "Paulownia Crane 新大型「サーバールーム」初挑戦：地下駐・屋上バイク布陣",
+          "summary": "新大型「サーバールーム」へ挑み、屋上バイク配置・地下駐車場の担当割り当てを指揮。「ヘリ今回いらない、地上で」と判断して迎撃態勢を固めた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_pc_serverroom",
+          "involved": [
+            "ローレン・イロアス",
+            "花芽なずな",
+            "橘ひなの"
+          ],
+          "heat": 90,
+          "tags": [
+            "サーバールーム",
+            "PaulowniaCrane",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/6EjHU3tA-Po/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6EjHU3tA-Po&t=25394s"
+        },
+        {
+          "id": "lauren_d11_04",
+          "time_str": "08:05:55",
+          "seconds": 29155,
+          "heading": "後半戦初日を総括「ユニオン成功してサーバールーム失敗、悔しさ残る最高の初日」",
+          "summary": "激戦を終えた終盤、「今日ユニオン成功して、サーバールームはいい感じで失敗して熱量高く保ったままの後半戦」「悔しいって残る後半戦の初日めっちゃいいね」と振り返った。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "ローレン・イロアス"
+          ],
+          "heat": 86,
+          "tags": [
+            "振り返り",
+            "PaulowniaCrane"
+          ],
+          "image": "https://i.ytimg.com/vi/6EjHU3tA-Po/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=6EjHU3tA-Po&t=29155s"
+        }
+      ]
+    },
+    {
+      "id": "yt_-zkF-bLn19A",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "Kuzuha Channel",
+      "title": "【VCR STORY】ジッポマン【GTA】#7",
+      "start_iso": "2026-12-23T23:04:26+09:00",
+      "duration": "07:20:51",
+      "url": "https://www.youtube.com/watch?v=-zkF-bLn19A",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "kuzuha_d11_01",
+          "time_str": "00:59:17",
+          "seconds": 3557,
+          "heading": "フェンリル メイズバンク大型強盗：16番封鎖警戒＆4台目金持ち脱出案",
+          "summary": "メイズバンク強盗で警察ヘリ・パトカーの張り付きを監視しながら「16取られたらマジでもう終わりかも」「4台目ぐらいを金持ちにすればワンチャン」と脱出順を冷静に分析した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_mazebank",
+          "involved": [
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ",
+            "エクス・アルビオ"
+          ],
+          "heat": 90,
+          "tags": [
+            "メイズバンク",
+            "フェンリル",
+            "大型犯罪"
+          ],
+          "image": "https://i.ytimg.com/vi/-zkF-bLn19A/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-zkF-bLn19A&t=3557s"
+        },
+        {
+          "id": "kuzuha_d11_02",
+          "time_str": "02:02:36",
+          "seconds": 7356,
+          "heading": "フェンリル飛行場襲撃：「本日ラスト犯罪」気合入れ＆かるび回収連携",
+          "summary": "赤見かるびとの回収連携を確認し「本日ラスト犯罪って締めくくりましょうか」と気合を入れて出撃。直後にパトカー追尾・ヘリ組のメイン倉庫上監視を指示した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_airfield",
+          "involved": [
+            "葛葉",
+            "赤見かるび",
+            "ぺいんと",
+            "藍沢エマ",
+            "魔界ノりりむ"
+          ],
+          "heat": 91,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル",
+            "ラスト犯罪"
+          ],
+          "image": "https://i.ytimg.com/vi/-zkF-bLn19A/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=-zkF-bLn19A&t=7356s"
+        }
+      ]
+    },
+    {
+      "id": "yt_d-ic6LxqI5E",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "エクス・アルビオ -Ex Albio-",
+      "title": "新大型「パシフィック銀行」が来たぞ～！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+      "start_iso": "2026-12-23T18:13:54+09:00",
+      "duration": "08:48:49",
+      "url": "https://www.youtube.com/watch?v=d-ic6LxqI5E",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ebio_d11_01",
+          "time_str": "00:01:18",
+          "seconds": 78,
+          "heading": "メンテ明け挨拶＆ID52確認から後半戦スタート",
+          "summary": "2日間の休止明けにログインし、自分のID52番を確認しながら仲間へ挨拶して後半戦初日をスタートさせた。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "エクス・アルビオ"
+          ],
+          "heat": 78,
+          "tags": [
+            "挨拶",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/d-ic6LxqI5E/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=d-ic6LxqI5E&t=78s"
+        },
+        {
+          "id": "ebio_d11_02",
+          "time_str": "05:47:57",
+          "seconds": 20877,
+          "heading": "メイズバンク戦：先行ダウン後の牢屋対応＆手錠バグ解除中に「メイズ完全に取られてる」",
+          "summary": "メイズバンク大型強盗の途中で先行確保され、警察署の牢屋対応中に「俺のこと手錠して外せる?治ったわ」とバグを直しつつ、無線で「メイズ取られたのか、完全に取られてる」と屋上制圧の戦況を見守った。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_mazebank",
+          "involved": [
+            "エクス・アルビオ",
+            "葛葉",
+            "ぺいんと",
+            "魔界ノりりむ"
+          ],
+          "heat": 85,
+          "tags": [
+            "メイズバンク",
+            "フェンリル",
+            "牢屋"
+          ],
+          "image": "https://i.ytimg.com/vi/d-ic6LxqI5E/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=d-ic6LxqI5E&t=20877s"
+        }
+      ]
+    },
+    {
+      "id": "yt_3-e8bVVou3M",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "ぺいんと",
+      "title": "【VCR STORY/GTA5】新たな挑戦じゃん? DAY.9【ぺいんと】",
+      "start_iso": "2026-12-23T18:02:10+09:00",
+      "duration": "09:00:27",
+      "url": "https://www.youtube.com/watch?v=3-e8bVVou3M",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "peinto_d11_01",
+          "time_str": "06:02:35",
+          "seconds": 21755,
+          "heading": "フェンリル メイズバンク大型強盗：正面トラック配置確認",
+          "summary": "メイズバンク大型強盗の脱出局面で「トラック1台だよね」「俺ら見えてる、トラック正面止めてな」と車両配置を仲間と確認し合った。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_mazebank",
+          "involved": [
+            "ぺいんと",
+            "葛葉",
+            "魔界ノりりむ",
+            "エクス・アルビオ"
+          ],
+          "heat": 86,
+          "tags": [
+            "メイズバンク",
+            "フェンリル",
+            "大型犯罪"
+          ],
+          "image": "https://i.ytimg.com/vi/3-e8bVVou3M/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3-e8bVVou3M&t=21755s"
+        },
+        {
+          "id": "peinto_d11_02",
+          "time_str": "07:07:21",
+          "seconds": 25641,
+          "heading": "フェンリル飛行場襲撃：Bゲート突入＆金持ち脱出サポート",
+          "summary": "本日ラスト犯罪の飛行場襲撃で「このままBから入るね」と切り込み、「A危険だから近寄らないで」「飛行機戻ろう」「金持ちも出てるよ」と終始現場を連携した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_airfield",
+          "involved": [
+            "ぺいんと",
+            "藍沢エマ",
+            "葛葉",
+            "魔界ノりりむ",
+            "赤見かるび"
+          ],
+          "heat": 89,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/3-e8bVVou3M/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=3-e8bVVou3M&t=25641s"
+        }
+      ]
+    },
+    {
+      "id": "yt_Db5Xxf9ygkY",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "魔界ノりりむ",
+      "title": "〖 VCR STORY 〗DAY9 : 今日もヘリでとびまわるぞッ！！〖にじさんじ￤魔界ノりりむ〗",
+      "start_iso": "2026-12-23T19:44:22+09:00",
+      "duration": "07:18:57",
+      "url": "https://www.youtube.com/watch?v=Db5Xxf9ygkY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ririmu_d11_01",
+          "time_str": "04:20:30",
+          "seconds": 15630,
+          "heading": "フェンリル メイズバンク大型強盗：16番警察ヘリ接近を即座に警戒コール",
+          "summary": "メイズバンク強盗のトラック配置確認直後、「16ヘリ近い」「ヘリ来た、ヘリ来た」と迫る警察ヘリの動きを素早く味方へ伝達した。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_mazebank",
+          "involved": [
+            "魔界ノりりむ",
+            "ぺいんと",
+            "葛葉",
+            "エクス・アルビオ"
+          ],
+          "heat": 86,
+          "tags": [
+            "メイズバンク",
+            "フェンリル",
+            "警察ヘリ"
+          ],
+          "image": "https://i.ytimg.com/vi/Db5Xxf9ygkY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Db5Xxf9ygkY&t=15630s"
+        },
+        {
+          "id": "ririmu_d11_02",
+          "time_str": "05:25:55",
+          "seconds": 19555,
+          "heading": "フェンリル飛行場襲撃：車両修理＆ブラックマネー回収連携",
+          "summary": "飛行場襲撃で警察車両1台に煙を吹かせつつ、味方車両の煙吹き修理とブラックマネー回収を仲間と声掛けし合って進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_airfield",
+          "involved": [
+            "魔界ノりりむ",
+            "藍沢エマ",
+            "ぺいんと",
+            "葛葉",
+            "赤見かるび"
+          ],
+          "heat": 87,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル"
+          ],
+          "image": "https://i.ytimg.com/vi/Db5Xxf9ygkY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=Db5Xxf9ygkY&t=19555s"
+        }
+      ]
+    },
+    {
+      "id": "yt_n1_QY9QKzSk",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "Capella（紫）",
+      "character_name": "",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "title": "【VCR STORY】銀雪【小柳ロウ/にじさんじ】",
+      "start_iso": "2026-12-23T18:18:38+09:00",
+      "duration": "10:54:46",
+      "url": "https://www.youtube.com/watch?v=n1_QY9QKzSk",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "rou_d11_01",
+          "time_str": "03:07:53",
+          "seconds": 11273,
+          "heading": "Capella 新大型「サーバールーム」突入判断：全滅させないと逃げられない激戦",
+          "summary": "21:26 JST、Capellaが新大型「サーバールーム」へ挑戦。「やるしかない」「カチカチだな」「全滅させないと逃げれないかも、金持ちが」と高難度の防衛戦に挑んだ（この事件への警察出動がKamitoの署内脱獄の遠因にもなった）。",
+          "role_id": "gang",
+          "event_id": "",
+          "involved": [
+            "小柳ロウ"
+          ],
+          "heat": 88,
+          "tags": [
+            "サーバールーム",
+            "Capella",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/n1_QY9QKzSk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=n1_QY9QKzSk&t=11273s"
+        },
+        {
+          "id": "rou_d11_02",
+          "time_str": "07:30:11",
+          "seconds": 27011,
+          "heading": "Capella 新大型「パシフィック銀行」：警察ヘリ3台集結の大乱戦",
+          "summary": "01:48 JST、新大型「パシフィック銀行」強盗で警察勢と激突。「黄色いヘリもパトか」「爆発しちゃうね」「ヘリ2台、今3台」と上空からの大包囲網をかいくぐる緊迫の脱出戦を繰り広げた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_capella_pacific_mea",
+          "involved": [
+            "小柳ロウ",
+            "花芽なずな",
+            "不破湊"
+          ],
+          "heat": 91,
+          "tags": [
+            "パシフィック銀行",
+            "Capella",
+            "新大型"
+          ],
+          "image": "https://i.ytimg.com/vi/n1_QY9QKzSk/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=n1_QY9QKzSk&t=27011s"
+        }
+      ]
+    },
+    {
+      "id": "yt_xUCF3xGi_uo",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "citizen",
+      "faction": "飲食店5・お寿司ケーキ屋",
+      "character_name": "グッドサイエンティスト",
+      "channel": "Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー",
+      "title": "【VCR STORY】9日目！クリスマス商戦に勝つってワケ！【薬師寺メイ/ウラロジゲームカンパニー】",
+      "start_iso": "2026-12-23T19:30:36+09:00",
+      "duration": "08:59:15",
+      "url": "https://www.youtube.com/watch?v=xUCF3xGi_uo",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "mei_d11_01",
+          "time_str": "00:02:18",
+          "seconds": 138,
+          "heading": "登録者急増の感謝報告からクリスマス商戦Day 11スタート",
+          "summary": "配信冒頭「ハローハロー、皆様今日も来ていただいてありがとうございます」と挨拶。一昨日の3万人・4万人記念配信からの怒涛の登録者伸びに感謝しつつ、クリスマス商戦へ向けた営業を始めた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 83,
+          "tags": [
+            "挨拶",
+            "クリスマス商戦",
+            "飲食店"
+          ],
+          "image": "https://i.ytimg.com/vi/xUCF3xGi_uo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xUCF3xGi_uo&t=138s"
+        },
+        {
+          "id": "mei_d11_02",
+          "time_str": "07:03:53",
+          "seconds": 25433,
+          "heading": "「お客様、いい商品がありまして」雪合戦中の現場へ突撃セールス",
+          "summary": "飲食店オーナーとして「お客様、お客様」「あのいい商品がありまして」と持ち前の押し売りセールストークでクリスマス向け商品の販促に奔走した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "薬師寺メイ"
+          ],
+          "heat": 85,
+          "tags": [
+            "飲食店",
+            "押し売り",
+            "クリスマス商戦"
+          ],
+          "image": "https://i.ytimg.com/vi/xUCF3xGi_uo/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=xUCF3xGi_uo&t=25433s"
+        }
+      ]
+    },
+    {
+      "id": "yt_yzpiKU-_qH8",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店長）",
+      "character_name": "アブラハム",
+      "channel": "イブラヒム【にじさんじ】",
+      "title": "【VCR STORY│GTA】様子見していこう⑦【イブラヒム/にじさんじ】",
+      "start_iso": "2026-12-23T21:06:50+09:00",
+      "duration": "03:20:14",
+      "url": "https://www.youtube.com/watch?v=yzpiKU-_qH8",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "ibrahim_d11_01",
+          "time_str": "00:02:54",
+          "seconds": 174,
+          "heading": "病み上がり復帰報告＆パチスロ新台「ヤイゴロー」MOD導入作業",
+          "summary": "咳喘息・インフルの病み上がりでルイボスティー＋マヌカハニーを飲みながら復帰。「なんと今日から新台です」「パーラスロットやいゴロというMODが今ダウンロードされている」と開店1時間前から入替作業を進めた。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "イブラヒム"
+          ],
+          "heat": 85,
+          "tags": [
+            "パチスロVCR",
+            "新台導入",
+            "復帰"
+          ],
+          "image": "https://i.ytimg.com/vi/yzpiKU-_qH8/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=yzpiKU-_qH8&t=174s"
+        },
+        {
+          "id": "ibrahim_d11_02",
+          "time_str": "00:46:44",
+          "seconds": 2804,
+          "heading": "新台「ゴロ超」お披露目＆パチスロVCR店グランドオープン",
+          "summary": "21:53 JST、満を持してパチスロVCR店をオープン。「台の名前、新台ゴロ超です」「熱いじゃん」と新台スペックをアピールし、大勢の客を迎え入れた。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_pachislot_new",
+          "involved": [
+            "イブラヒム",
+            "歌衣メイカ",
+            "神成きゅぴ"
+          ],
+          "heat": 87,
+          "tags": [
+            "パチスロVCR",
+            "新台導入",
+            "ゴロ超"
+          ],
+          "image": "https://i.ytimg.com/vi/yzpiKU-_qH8/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=yzpiKU-_qH8&t=2804s"
+        }
+      ]
+    },
+    {
+      "id": "yt_5ChseTtPX0Q",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（店員）",
+      "character_name": "",
+      "channel": "千燈ゆうひ",
+      "title": "【VCR STORY】ラジ体しにきました　新台導入！？【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "start_iso": "2026-12-24T01:40:01+09:00",
+      "duration": "01:22:49",
+      "url": "https://www.youtube.com/watch?v=5ChseTtPX0Q",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yuuhi_d11_01",
+          "time_str": "00:06:13",
+          "seconds": 373,
+          "heading": "深夜パチスロ出勤で新台稼働チェック＆爆出し結果に驚愕",
+          "summary": "01:40 JST過ぎの深夜ログインでパチスロVCR店へ駆けつけ、「おはよう」と挨拶しつつ「これ以上行くと負けになる」「すごいじゃんね、やっぱり」と新台稼働の盛り上がりを確認した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "千燈ゆうひ"
+          ],
+          "heat": 81,
+          "tags": [
+            "パチスロVCR",
+            "新台導入",
+            "深夜出勤"
+          ],
+          "image": "https://i.ytimg.com/vi/5ChseTtPX0Q/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=5ChseTtPX0Q&t=373s"
+        }
+      ]
+    },
+    {
+      "id": "yt__KCCYGS5v3o",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "citizen",
+      "faction": "パチスロVCR8156店（副店長）",
+      "character_name": "",
+      "channel": "メイカちゃんねる",
+      "title": "【VCR STORY】パチスロ副店長。セッションライブ出演で宣伝してまいります。【歌衣メイカ】",
+      "start_iso": "2026-12-23T21:40:14+09:00",
+      "duration": "05:28:44",
+      "url": "https://www.youtube.com/watch?v=_KCCYGS5v3o",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "meika_d11_01",
+          "time_str": "00:01:16",
+          "seconds": 76,
+          "heading": "新台筐体に大興奮＆38台分のフロアマップ・台番号整理に奮闘",
+          "summary": "パチスロVCR店の新台追加に「出た、超新台来た」「これマジ筐体可愛いよね」とテンション爆上がり。開店直前まで1〜38番のフロアマップと台番号の並びを必死に整理した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "歌衣メイカ"
+          ],
+          "heat": 84,
+          "tags": [
+            "パチスロVCR",
+            "新台導入",
+            "副店長"
+          ],
+          "image": "https://i.ytimg.com/vi/_KCCYGS5v3o/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_KCCYGS5v3o&t=76s"
+        },
+        {
+          "id": "meika_d11_02",
+          "time_str": "00:16:13",
+          "seconds": 973,
+          "heading": "「店長復帰と新台追加のタイミングが作れてよかったね」開店盛況に安堵",
+          "summary": "イブラヒム店長の復帰と新台導入が噛み合って大盛況となった開店を喜び、「まだ盛り上がり持ってこれんのすごいよな」「めちゃくちゃ調整してたよ」と舞台裏の努力を労った。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_pachislot_new",
+          "involved": [
+            "歌衣メイカ",
+            "イブラヒム",
+            "神成きゅぴ"
+          ],
+          "heat": 86,
+          "tags": [
+            "パチスロVCR",
+            "新台導入"
+          ],
+          "image": "https://i.ytimg.com/vi/_KCCYGS5v3o/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_KCCYGS5v3o&t=973s"
+        },
+        {
+          "id": "meika_d11_03",
+          "time_str": "02:24:53",
+          "seconds": 8693,
+          "heading": "「MUSIC STORY」会場入り＆開演直前の客席やり取り",
+          "summary": "パチスロVCR店宣伝も兼ねてクリスマス音楽ライブ「MUSIC STORY」の会場へ。出番を待ちつつ周囲と席位置や歌の話題で盛り上がった。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "歌衣メイカ",
+            "ゆらぎゆら",
+            "ハセシン"
+          ],
+          "heat": 85,
+          "tags": [
+            "MUSICSTORY",
+            "音楽ライブ"
+          ],
+          "image": "https://i.ytimg.com/vi/_KCCYGS5v3o/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_KCCYGS5v3o&t=8693s"
+        },
+        {
+          "id": "meika_d11_04",
+          "time_str": "02:48:53",
+          "seconds": 10133,
+          "heading": "MUSIC STORY本番で音声トラブル説明→仕切り直し熱唱＆パチスロ宣伝",
+          "summary": "自身の出番で音声トラブルが発生するも、マイクを入れ直して「ちょっと皆さんピンとこなかったと思うんですけども、ちょっとトラブルがあって」と潔く説明し仕切り直しに成功した。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "歌衣メイカ",
+            "ハセシン"
+          ],
+          "heat": 92,
+          "tags": [
+            "MUSICSTORY",
+            "トラブル復旧",
+            "音楽ライブ"
+          ],
+          "image": "https://i.ytimg.com/vi/_KCCYGS5v3o/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_KCCYGS5v3o&t=10133s"
+        },
+        {
+          "id": "meika_d11_05",
+          "time_str": "03:05:20",
+          "seconds": 11120,
+          "heading": "MUSIC STORYフィナーレ「会場の声嬉しい、頭が上がりまへん」",
+          "summary": "ライブ終盤の締めくくりに「すげえありがとう、会場の声嬉しい」「頭が上がりまへん」と客席の熱気へ感謝し、企画担当への敬意を込めてフィナーレを迎えた。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "歌衣メイカ"
+          ],
+          "heat": 89,
+          "tags": [
+            "MUSICSTORY",
+            "フィナーレ",
+            "音楽ライブ"
+          ],
+          "image": "https://i.ytimg.com/vi/_KCCYGS5v3o/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=_KCCYGS5v3o&t=11120s"
+        }
+      ]
+    },
+    {
+      "id": "yt_BEHKb022Z9I",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "citizen",
+      "faction": "人力車（エッサホイ車）",
+      "character_name": "",
+      "channel": "ハセシン / HASESHIN",
+      "title": "【VCR STORY】ただいま到着！行くか！最速ダッシュで観光はいかがでしょうか！レッツゴー!!!!【ハセシン】5日目",
+      "start_iso": "2026-12-23T20:23:48+09:00",
+      "duration": "06:41:17",
+      "url": "https://www.youtube.com/watch?v=BEHKb022Z9I",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "haseshin_d11_01",
+          "time_str": "00:04:21",
+          "seconds": 261,
+          "heading": "4日ぶり復帰！相棒の人力車を取り出しボディ修理＆最速観光へ出発",
+          "summary": "久々の街復帰で愛車（人力車）を取り出し、「ボディがちょっとメーター削れてますね、これは修理に行かなければならぬ」と整備して最速ダッシュ観光を再開した。",
+          "role_id": "citizen",
+          "event_id": "",
+          "involved": [
+            "ハセシン"
+          ],
+          "heat": 83,
+          "tags": [
+            "人力車",
+            "復帰"
+          ],
+          "image": "https://i.ytimg.com/vi/BEHKb022Z9I/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=BEHKb022Z9I&t=261s"
+        },
+        {
+          "id": "haseshin_d11_02",
+          "time_str": "03:46:11",
+          "seconds": 13571,
+          "heading": "MUSIC STORY客席で1番手・水樹ゆい弾き語り「シャイニングスター」を大絶賛",
+          "summary": "ドーム会場の客席からクリスマス音楽ライブ「MUSIC STORY」を観覧。1番手・水樹ゆいの弾き語り「シャイニングスター」に「これ弾き語りらしいぞ」「うますぎ」「最高」と大興奮し、着信にも「今ライブ見ちゃってて俺ドームで」と返答した。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "ハセシン",
+            "水樹ゆい"
+          ],
+          "heat": 88,
+          "tags": [
+            "MUSICSTORY",
+            "音楽ライブ",
+            "弾き語り"
+          ],
+          "image": "https://i.ytimg.com/vi/BEHKb022Z9I/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=BEHKb022Z9I&t=13571s"
+        },
+        {
+          "id": "haseshin_d11_03",
+          "time_str": "04:05:24",
+          "seconds": 14724,
+          "heading": "MUSIC STORY客席から歌衣メイカのトラブル仕切り直しステージを応援",
+          "summary": "客席で歌衣メイカの音声トラブル説明「ちょっと皆さんピンとこなかったと思うんですけども」を聞きながら、やり直しステージへ温かい声援を送った。",
+          "role_id": "citizen",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "ハセシン",
+            "歌衣メイカ"
+          ],
+          "heat": 86,
+          "tags": [
+            "MUSICSTORY",
+            "音楽ライブ",
+            "歌衣メイカ"
+          ],
+          "image": "https://i.ytimg.com/vi/BEHKb022Z9I/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=BEHKb022Z9I&t=14724s"
+        }
+      ]
+    },
+    {
+      "id": "yt_h5lNmJ39jaY",
+      "platform": "youtube",
+      "day": 11,
+      "role_id": "mechanic",
+      "faction": "メカニック（やすらぎメカニック）",
+      "character_name": "",
+      "channel": "ゆらぎゆら / YuragiYura🌙🫧",
+      "title": "【VCR STORY┆DAY 09】素敵な出会いに感謝。MUSIC STORY...【ゆらぎゆら/ミリプロ】",
+      "start_iso": "2026-12-23T20:16:28+09:00",
+      "duration": "07:10:42",
+      "url": "https://www.youtube.com/watch?v=h5lNmJ39jaY",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "yura_d11_01",
+          "time_str": "00:03:25",
+          "seconds": 205,
+          "heading": "冒頭挨拶＆MUSIC STORYリハーサル確認・ジム通いの筋肉痛トーク",
+          "summary": "「あなたに安らぎを届けたいミリプロ所属水クラゲのVTuberゆらぎゆら」と挨拶。20時からのMUSIC STORYリハーサル予定を確認しつつ、最近始めたジム通いの筋肉痛エピソードを語った。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら"
+          ],
+          "heat": 82,
+          "tags": [
+            "挨拶",
+            "MUSICSTORY",
+            "雑談"
+          ],
+          "image": "https://i.ytimg.com/vi/h5lNmJ39jaY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h5lNmJ39jaY&t=205s"
+        },
+        {
+          "id": "yura_d11_02",
+          "time_str": "02:41:12",
+          "seconds": 9672,
+          "heading": "メカニック号で出張修理＆薬師寺メイの13色メンカラケーキ告知トーク",
+          "summary": "メカニック号で出張修理に駆けつけ2台を整備。「最近メカニックでめっちゃ稼がせてもらってます、V12がでかい」と近況を語りつつ、薬師寺メイから翌日販売の13色メンカラケーキとサンタ接客の告知を受け、塗装見積り（1箇所60万・サブ込み120万）も丁寧に案内した。",
+          "role_id": "mechanic",
+          "event_id": "",
+          "involved": [
+            "ゆらぎゆら",
+            "薬師寺メイ"
+          ],
+          "heat": 86,
+          "tags": [
+            "メカニック",
+            "出張修理",
+            "薬師寺メイ"
+          ],
+          "image": "https://i.ytimg.com/vi/h5lNmJ39jaY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h5lNmJ39jaY&t=9672s"
+        },
+        {
+          "id": "yura_d11_03",
+          "time_str": "03:50:41",
+          "seconds": 13841,
+          "heading": "MUSIC STORY開演直前にSYNCROOM起動不能トラブル！GTA再起動でギリ復旧",
+          "summary": "ライブ本番直前に「なんかシンクルーム開かなくなっちゃった」と緊急事態が発生。「なんで直前になってこういうことが起こるんだ?」「焦るぜ」と一度ゲーム自体を落としてタスク終了・再起動を敢行し、危機一髪で復旧させた。",
+          "role_id": "mechanic",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "ゆらぎゆら"
+          ],
+          "heat": 91,
+          "tags": [
+            "MUSICSTORY",
+            "トラブル復旧",
+            "SYNCROOM"
+          ],
+          "image": "https://i.ytimg.com/vi/h5lNmJ39jaY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h5lNmJ39jaY&t=13841s"
+        },
+        {
+          "id": "yura_d11_04",
+          "time_str": "04:04:13",
+          "seconds": 14653,
+          "heading": "MUSIC STORY登壇！「普段は車を直していますが今日はマイクを」『カワキヲアメク』熱唱",
+          "summary": "「普段は車を直していますが、今日はマイクを握らせていただきたいと思います」と挨拶し、ガサガサ声のコンディションを感じさせない圧巻の『カワキヲアメク』を熱唱。会場からの絶賛とID365への大量投げ銭に「なんかめっちゃ金溜まった、ありがてえ」と喜んだ。",
+          "role_id": "mechanic",
+          "event_id": "evt_day11_music_story",
+          "involved": [
+            "ゆらぎゆら"
+          ],
+          "heat": 95,
+          "tags": [
+            "MUSICSTORY",
+            "音楽ライブ",
+            "カワキヲアメク",
+            "神回"
+          ],
+          "image": "https://i.ytimg.com/vi/h5lNmJ39jaY/maxresdefault.jpg",
+          "jump_url": "https://www.youtube.com/watch?v=h5lNmJ39jaY&t=14653s"
+        }
+      ]
+    },
+    {
+      "id": "tw_2966739704",
+      "platform": "twitch",
+      "day": 11,
+      "role_id": "gang",
+      "faction": "フェンリル（あっとギャング・赤）",
+      "character_name": "",
+      "channel": "赤見かるび (Twitch)",
+      "title": "VCR STORY ８日目！今日も安全運転でがんばろう🔰",
+      "start_iso": "2026-12-23T22:29:28+09:00",
+      "duration": "05:26:28",
+      "url": "https://www.twitch.tv/videos/2966739704",
+      "is_oshi": false,
+      "topics": [
+        {
+          "id": "karubi_d11_01",
+          "time_str": "02:38:15",
+          "seconds": 9495,
+          "heading": "フェンリル飛行場襲撃：ゲート配置調整〜回収「右ですね」連携（Twitch本人ASR）",
+          "summary": "本日ラスト犯罪の飛行場襲撃に参加。A/B/Cゲート配置確認から開始後、パトカー出動とヘリ接近の無線を受け「回収回収」「じゃあカルビ右ですね」「はい、はいはいはい」と息を合わせて回収を進めた。",
+          "role_id": "gang",
+          "event_id": "evt_day11_shenrir_airfield",
+          "involved": [
+            "赤見かるび",
+            "葛葉",
+            "ぺいんと",
+            "藍沢エマ",
+            "魔界ノりりむ"
+          ],
+          "heat": 89,
+          "tags": [
+            "飛行場襲撃",
+            "フェンリル",
+            "TwitchASR"
+          ],
+          "image": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/dcff6673dd8e4ddb6834_akamikarubi_316960892275_1798032563/thumb/thumb0-1280x720.jpg",
+          "jump_url": "https://www.twitch.tv/videos/2966739704?t=2h38m15s"
         }
       ]
     }

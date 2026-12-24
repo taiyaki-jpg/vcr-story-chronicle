@@ -1,0 +1,1049 @@
+{
+  "day": 11,
+  "window_jst": [
+    "2026-12-23T06:00:00+09:00",
+    "2026-12-24T06:00:00+09:00"
+  ],
+  "topics": [
+    {
+      "topic_id": "kamito_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        340
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_01@00:00:22] かみと-KamitoChannel- 配信冒頭の単独独白を確認 — 逐語抜粋: 22s「プール系プール清掃」 / 27s「プール清掃系ソリーマー」 / 31s「カメトです。」",
+      "note": "Kamito本人冒頭独白で挨拶とカンスト目標を確認"
+    },
+    {
+      "topic_id": "kamito_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        510,
+        770
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_02@00:09:22] かみと-KamitoChannel- 市民との1対1応答往復で本人発言を確認 — 逐語抜粋: 562s「一応一応ギャングなんですけど」 / 566s「本業はプールっすね。」 / 583s「プール清掃のファンっていないだろ。」",
+      "note": "本人字幕で本業プール発言とファンやり取りを確認"
+    },
+    {
+      "topic_id": "kamito_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        720,
+        880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_03@00:12:45] かみと-KamitoChannel- 単独操作中の独白を確認 — 逐語抜粋: 765s「ま、一旦ていうかなんかボイステープさ、」 / 768s「入れられたんだけど」 / 773s「ボイス買ってないのにさ、」",
+      "note": "本人字幕でボイステープ発見・確認シーンを照合"
+    },
+    {
+      "topic_id": "kamito_d11_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4080,
+        4445
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_04@01:08:54] かみと-KamitoChannel- Snow Rabbit無線と渋谷ハル・伊波ライ視点突合で確認 — 逐語抜粋: 4119s「いや、渋春さんになったかな。」 / 4123s「シブか。でもちょっとじゃ、裏め僕に渡しに来れる。」 / 4134s「金持ちの人をここに」",
+      "note": "本人字幕および渋谷ハル・伊波ライ視点で1回目飛行場突入を照合"
+    },
+    {
+      "topic_id": "kamito_d11_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        4660,
+        4990
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_05@01:18:56] かみと-KamitoChannel- 署内拘束中のやり取りと後続の地下移動で確認 — 逐語抜粋: 4722s「今ね警察を」 / 4730s「分、1分で、1分で」 / 4736s前後で署内対応から脱出画策へ移行",
+      "note": "本人字幕で逮捕後の署内対応と脱出への流れを確認"
+    },
+    {
+      "topic_id": "kamito_d11_06",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5265,
+        5690
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_06@01:28:51] かみと-KamitoChannel- 神成きゅぴ視点12839sと内容完全一致を確認 — 逐語抜粋: 5324s「オッケー。なんかちょっと良さそうな人当たってみるわ。」 / 5331s「キュッピーがいいかも。キュピ。」 / 5334s「キちゃん。きちゃん。」",
+      "note": "本人字幕と神成きゅぴ視点の双方でAR相談を照合"
+    },
+    {
+      "topic_id": "kamito_d11_07",
+      "verification": "own_captions",
+      "checked_seconds": [
+        5880,
+        6355
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_07@01:42:02] かみと-KamitoChannel- 逃走独白と神成きゅぴとの電話往復で確認 — 逐語抜粋: 6122s「すいませんでした。」 / 6124s「反省します。」 / 6175s「アに帰ろう。」 / 6215s「あ、もう逃げましたよ、もう。」 / 6218s「報酬はね、されてない。」",
+      "note": "本人字幕と神成きゅぴ視点13569sで脱獄成功と通話内容を確認"
+    },
+    {
+      "topic_id": "kamito_d11_08",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6340,
+        6600
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_08@01:46:10] かみと-KamitoChannel- 帰還後のアジト会話で本人進行発言を確認 — 逐語抜粋: 6360s「私的になんかそのライさんが見れてなかったっていうのはね」 / 6370s「ちょでもじゃ、一旦さ、今のさ、状況を」",
+      "note": "本人字幕で飛行場1回目の振り返り会話を確認"
+    },
+    {
+      "topic_id": "kamito_d11_09",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7770,
+        7970
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_09@02:10:25] かみと-KamitoChannel- 単独確認独白と神成きゅぴ視点15195sの応答で確認 — 逐語抜粋: 7825s「確かになん、なんで俺さ、こんなお金持っ」 / 7827s「てんの?さっきまで借金してたのに。」 / 7842s「ご苦労3じゃない?これ」",
+      "note": "本人字幕および神成きゅぴ視点の送金・電話双方を照合"
+    },
+    {
+      "topic_id": "kamito_d11_10",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9860,
+        10150
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_10@02:45:12] かみと-KamitoChannel- 兎咲ミミ17116s・一ノ瀬うるは4067sと秒単位同期を確認 — 逐語抜粋: 9903s「あの、俺がピックする時に」 / 9905s「54321って言うからそれ目印して。」",
+      "note": "3視点同期で一ノ瀬うるは誕生日祝福と2回目飛行場出撃を確認"
+    },
+    {
+      "topic_id": "kamito_d11_11",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12320,
+        12640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_11@03:26:52] かみと-KamitoChannel- 単独独白から無線受信・応答への切替を確認 — 逐語抜粋: 12399s「プールのスキル」 / 12401s「3を取るのに2」 / 12412s「速報レジからオイルリグ予約できるけどしていいですか?」 / 12417s「行こ行こ行こ行こ行こ行こ行ここ行こ行こ。」",
+      "note": "本人字幕でプール清掃からオイルリグ出撃決定への流れを確認"
+    },
+    {
+      "topic_id": "kamito_d11_12",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14240,
+        14550
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_12@03:58:16] かみと-KamitoChannel- 現地での配置確認発言を確認 — 逐語抜粋: 14277s「あの一応多分あの上から見ても見れないポジションから登れるから」 / 14283s「こっから登れるから多分上からここ見えないから」",
+      "note": "本人字幕でオイルリグ防衛配置の現地確認を照合"
+    },
+    {
+      "topic_id": "kamito_d11_13",
+      "verification": "own_captions",
+      "checked_seconds": [
+        16470,
+        16850
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_13@04:35:27] かみと-KamitoChannel- Cptとの直接掛け合いで本人発言を確認 — 逐語抜粋: 16527s「もう罰金取られたよ。CPT」 / 16533s「プリプリズン行ってきて帰ってきたんだよ。また」 / 16539s「嘘じゃないよ。」",
+      "note": "本人字幕で警察署前のCptとの攻防を確認"
+    },
+    {
+      "topic_id": "kamito_d11_14",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17060,
+        17350
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_14@04:45:24] かみと-KamitoChannel- Snow Rabbit 7視点同時刻一致を確認 — 逐語抜粋: 17111s「失敗した。さっきの飛行場」 / 17115s「じゃ、みんなに嬉しい知らせと悲しい知らせを」",
+      "note": "本人字幕およびSnow Rabbit他6視点と秒単位一致で照合"
+    },
+    {
+      "topic_id": "kamito_d11_15",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18080,
+        18480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_15@05:02:13] かみと-KamitoChannel- メンバーとの応答往復で本人発言を確認 — 逐語抜粋: 18133s「あ、俺あのごめん。風忙しくて。」 / 18138s「お前クリスマスイーブぐらい休めよ。」 / 18141s「いや、ごめん。む、無理だわ。ちょっと今ね、ちょっとそれどころじゃない。」",
+      "note": "本人字幕および一ノ瀬うるは・英リサ視点でサンタ企画合流を確認"
+    },
+    {
+      "topic_id": "kamito_d11_16",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19270,
+        19640
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_16@05:22:02] かみと-KamitoChannel- 老人サンタ口調の掛け合いで本人RPを確認 — 逐語抜粋: 19322s「わしの赤はも人の血じゃからな。これ」 / 19327s「カで染まっとるんじゃ。」 / 19330s「この赤は血じゃったか。」",
+      "note": "本人字幕で血染めサンタRPの掛け合いを確認"
+    },
+    {
+      "topic_id": "kamito_d11_17",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20780,
+        21160
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_17@05:46:57] かみと-KamitoChannel- 不破湊視点24743sと秒単位同期・車両操作発言を確認 — 逐語抜粋: 20817s「んでふわ君守ってくれ?ええ?いや、俺が体を手すればよかった。」 / 20831s「民インタラクションエト車両に入れる。」 / 20835s「お待れてかれるわ。」",
+      "note": "本人字幕および不破湊視点の双方で神楽めあ拉致シーンを照合"
+    },
+    {
+      "topic_id": "kamito_d11_18",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24580,
+        24960
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=gRph62YQoa4"
+      ],
+      "speaker_check": "[kamito_d11_18@06:51:28] かみと-KamitoChannel- 終盤の完全単独独白でUI確認発言を照合 — 逐語抜粋: 24688s「項目が追加されてる。」 / 24693s「プール[息をのむ音]清掃員追加車両選択」 / 24695s「。はしご回数を選択。」",
+      "note": "本人単独独白ではしご清掃スキル解放を確認"
+    },
+    {
+      "topic_id": "mimi_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17020,
+        17200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5DxUk6OASbY"
+      ],
+      "speaker_check": "[mimi_d11_01@04:45:16] 兎咲ミミ / Tosaki Mimi Kamito9912s・一ノ瀬4067sと完全同期 — 逐語抜粋: 17116s「一応今日の瀬さん誕生日です。」 / 17133s「はい。では行きますよ。レッツゴー。そのラビ」 / 17136s「ぴょぴ」",
+      "note": "本人字幕で誕生日祝福と2回目飛行場出撃号令を確認"
+    },
+    {
+      "topic_id": "mimi_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24360,
+        24620
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5DxUk6OASbY"
+      ],
+      "speaker_check": "[mimi_d11_02@06:48:24] 兎咲ミミ / Tosaki Mimi オイルリグ帰還直後の本人報告と応答を確認 — 逐語抜粋: 24493s「今ちょっと事故ってて修理中で今から帰ります。笑ろた。」 / 24498s「あれ?あの報酬分配」 / 24504s「犯罪しようぜ。普通に」",
+      "note": "本人字幕でオイルリグ帰還と報酬分配・次企画転換を確認"
+    },
+    {
+      "topic_id": "uruha_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3980,
+        4190
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RUbTABRoIW4"
+      ],
+      "speaker_check": "[uruha_d11_01@01:07:47] 一ノ瀬うるは 兎咲ミミ17116s・Kamito9912sと完全同期 — 逐語抜粋: 4058s「じゃあ皆さん準備よろしいですか?」 / 4064s「あ、遊ぶの飲まないと。」 / 4066s「なんや、なんや。」",
+      "note": "本人字幕と他2視点で誕生日当日の飛行場2回目出撃を確認"
+    },
+    {
+      "topic_id": "uruha_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12260,
+        12480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=RUbTABRoIW4"
+      ],
+      "speaker_check": "[uruha_d11_02@03:25:50] 一ノ瀬うるは 一人称「うち」の単独移動発言と英リサ22697s突合で確認 — 逐語抜粋: 12350s「うちも7233行こう。」 / 12359s「あ、ここの服屋か。」 / 12362s「高級住宅街から今ね、南下中。」",
+      "note": "本人字幕で服屋7233番地への移動とサンタ衣装準備を確認"
+    },
+    {
+      "topic_id": "shibuhal_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11540,
+        11760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bIfUxM-wuXQ"
+      ],
+      "speaker_check": "[shibuhal_d11_01@03:13:46] 渋谷ハル Kamito4134s・伊波ライ7960sと秒単位同期 — 逐語抜粋: 11623s「これどういう風にする?これ。」 / 11626s「えっと、全体的な作戦的には」",
+      "note": "本人字幕および他2視点で飛行場1回目の作戦指揮を確認"
+    },
+    {
+      "topic_id": "shibuhal_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24500,
+        24720
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=bIfUxM-wuXQ"
+      ],
+      "speaker_check": "[shibuhal_d11_02@06:49:38] 渋谷ハル 英リサ21631s「消えた」と完全一致する本人クラッシュ独白を確認 — 逐語抜粋: 24578s「じゃあみんなに嬉しい知らせと悲しい知らせを」 / 24628s「全犯罪っていうか、そのクラッシュした。クラッシュした。」 / 24638s「なんでここでクラッシュフル」",
+      "note": "本人字幕と英リサ視点で中型全制覇直後のクラッシュ落ちを確認"
+    },
+    {
+      "topic_id": "kagetsu_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        23720,
+        23940
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=etJfHqbJ7qI"
+      ],
+      "speaker_check": "[kagetsu_d11_01@06:37:01] 叢雲カゲツ / Murakumo Kagetsu【にじさんじ】 Kamito17124s・叶6205sと秒単位同期 — 逐語抜粋: 23808s「失敗した。さっきの飛行場。」 / 23813s「じゃ、みんなに嬉しいらせと悲しい知らせを」",
+      "note": "本人字幕およびSnow Rabbit他視点で中型全制覇共有を確認"
+    },
+    {
+      "topic_id": "inami_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7880,
+        8100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=CgOx3dVV2_Y"
+      ],
+      "speaker_check": "[inami_d11_01@02:12:40] 伊波ライ / Inami Rai【にじさんじ】 Kamito4134s・渋谷ハル11626sと秒単位同期 — 逐語抜粋: 7960s「回多分警察これ引き込引き込んだ方がいいと思うんだよな。引き込んで中はちゃっかせてから脱が望ましいと思う。」 / 8058s「番ゲートでちなみに何もいないよ。」",
+      "note": "本人字幕および他2視点で飛行場1回目の連携を確認"
+    },
+    {
+      "topic_id": "inami_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21160,
+        21380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=CgOx3dVV2_Y"
+      ],
+      "speaker_check": "[inami_d11_02@05:54:27] 伊波ライ / Inami Rai【にじさんじ】 オイルリグ帰還後のアジト会話を確認 — 逐語抜粋: 21255s「あれどうすればよかったんだ。」 / 21258s「あ、いや、そう。上にいるわ。そうだ、そうだ。」",
+      "note": "本人字幕でオイルリグ攻略後のアジト合流を確認"
+    },
+    {
+      "topic_id": "kanae_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        80,
+        260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qT9Zc0EK5rk"
+      ],
+      "speaker_check": "[kanae_d11_01@00:02:18] Kanae Channel 単独移動独白と仲間の回収応答を確認 — 逐語抜粋: 120s「オッケ。リボルターで行くわ。」 / 143s「ヶ月が飛行場で警察に叶われてタレット」 / 212s「僕あの月のシ見てた。」 / 232s「おやる。殺せ殺せてずっと見てた。それ競馬の競馬のおじさんみたいな。」",
+      "note": "本人字幕でログイン直後の回収とカゲツ講評を確認"
+    },
+    {
+      "topic_id": "kanae_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        6100,
+        6320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qT9Zc0EK5rk"
+      ],
+      "speaker_check": "[kanae_d11_02@01:43:25] Kanae Channel Kamito17124s・渋谷ハル24578sと秒単位同期 — 逐語抜粋: 6194s「失敗した。さっきの飛行場。うん。こんにちは。」 / 6199s「じゃあみんなに嬉しい知らせと悲しい知らせを」",
+      "note": "本人字幕およびSnow Rabbit他視点と同期確認"
+    },
+    {
+      "topic_id": "lisa_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21480,
+        21680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nzIRWHFgFAs"
+      ],
+      "speaker_check": "[lisa_d11_01@05:59:40] 英リサ.Hanabusa Lisa 渋谷ハル24628sクラッシュ落ちと完全一致 — 逐語抜粋: 21592s「え、中型ゴートを制覇しました。おめでとうございます。」 / 21631s「えじゃ消えたんだけど。」 / 21637s「萎え落ちしちゃった。」",
+      "note": "本人字幕および渋谷ハル視点で中型全制覇直後のクラッシュ反応を確認"
+    },
+    {
+      "topic_id": "lisa_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22600,
+        22820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=nzIRWHFgFAs"
+      ],
+      "speaker_check": "[lisa_d11_02@06:18:17] 英リサ.Hanabusa Lisa 一ノ瀬うるは12350sと同時刻・服屋での着替え会話を確認 — 逐語抜粋: 22689s「高級住宅街から今ね。」 / 22691s「ちょ、これさ、これさ、ダウンさ、どこで脱ぐの?これ」 / 22694s「あのベストじゃない?ベスト」",
+      "note": "本人字幕で服屋でのサンタ衣装準備を確認"
+    },
+    {
+      "topic_id": "qpi_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        12740,
+        12960
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jmXmOajkXVU"
+      ],
+      "speaker_check": "[qpi_d11_01@03:33:59] 神成きゅぴ / Kaminari Qpi Kamito視点5331sと完全対応する応答を確認 — 逐語抜粋: 12839s「うん。」 / 12847s「ARを一時的に持っといて欲しくてさ、」",
+      "note": "本人字幕およびKamito視点で地下AR相談を照合"
+    },
+    {
+      "topic_id": "qpi_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13470,
+        13690
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jmXmOajkXVU"
+      ],
+      "speaker_check": "[qpi_d11_02@03:46:09] 神成きゅぴ / Kaminari Qpi Kamito6230sと完全一致する電話応答を確認 — 逐語抜粋: 13554s「万で揺らぐ女だとね、思わない方がいいね。」 / 13560s「んでそんなお金ないの?ギャング大変か?」",
+      "note": "本人字幕およびKamito視点で脱獄後の通話を確認"
+    },
+    {
+      "topic_id": "qpi_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13640,
+        13860
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jmXmOajkXVU"
+      ],
+      "speaker_check": "[qpi_d11_03@03:48:54] 神成きゅぴ / Kaminari Qpi イブラヒム2804sと同時間帯のアナウンス受信と来店行動を確認 — 逐語抜粋: 13734s「え、本日より、え、なんとパーティスロ」",
+      "note": "本人字幕でパチスロ新台アナウンス受信と来店を確認"
+    },
+    {
+      "topic_id": "qpi_d11_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15100,
+        15320
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=jmXmOajkXVU"
+      ],
+      "speaker_check": "[qpi_d11_04@04:13:15] 神成きゅぴ / Kaminari Qpi Kamito7825sと秒単位一致する着信応答を確認 — 逐語抜粋: 15192s「警察ばっかや。」 / 15195s「もしもしどうした?」",
+      "note": "本人字幕およびKamito視点で5,963万円お礼電話を確認"
+    },
+    {
+      "topic_id": "hinano_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10910,
+        11130
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Sb07c6wa6Q0"
+      ],
+      "speaker_check": "[hinano_d11_01@03:03:23] 橘ひなの / Hinano Tachibana 飛行場1回目と同時間帯の警察ヘリ無線を確認 — 逐語抜粋: 10988s「これ警察ヘル。あと1」 / 10996s「これピンク2台ですよね。」",
+      "note": "本人字幕で飛行場1回目の警察ヘリ追尾を確認"
+    },
+    {
+      "topic_id": "hinano_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22510,
+        22730
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Sb07c6wa6Q0"
+      ],
+      "speaker_check": "[hinano_d11_02@06:16:42] 橘ひなの / Hinano Tachibana 00:28 JSTオイルリグ追撃無線を確認 — 逐語抜粋: 22589s「ピンクの逃げ先501番と509番ね」 / 22595s「これ現地組ボートない人いない?大丈夫?」",
+      "note": "本人字幕でオイルリグ時のピンクギャング追尾を確認"
+    },
+    {
+      "topic_id": "hinano_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26660,
+        26880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Sb07c6wa6Q0"
+      ],
+      "speaker_check": "[hinano_d11_03@07:25:52] 橘ひなの / Hinano Tachibana 花芽なずな26134s・ローレン25394sと同現場の交戦発言を確認 — 逐語抜粋: 26740s「さんピンに2」 / 26752s「はごで登ろう。」",
+      "note": "本人字幕でサーバールーム強盗への突入戦闘を確認"
+    },
+    {
+      "topic_id": "nazuna_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        80,
+        420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=hwomJez-bIc"
+      ],
+      "speaker_check": "[nazuna_d11_01@00:02:56] 花芽なずな / Nazuna Kaga 冒頭単独操作中の独白を確認 — 逐語抜粋: 176s「なんな、何なのこれ?ポシチップ」 / 185s「ん?アーマー全回復。怪我出血を回復」 / 188s「ジブガ怪我出血。やばい。」",
+      "note": "本人単独字幕でポリスチップ発見と効果確認を照合"
+    },
+    {
+      "topic_id": "nazuna_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26040,
+        26260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=hwomJez-bIc"
+      ],
+      "speaker_check": "[nazuna_d11_02@07:15:34] 花芽なずな / Nazuna Kaga ローレン25394sと同時間帯の出動宣言を確認 — 逐語抜粋: 26129s「今本書に戻ります。」 / 26134s「サーバールームは休めない。」",
+      "note": "本人字幕でサーバールーム即出動を確認"
+    },
+    {
+      "topic_id": "nazuna_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        27090,
+        27310
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=hwomJez-bIc"
+      ],
+      "speaker_check": "[nazuna_d11_03@07:33:01] 花芽なずな / Nazuna Kaga 小柳ロウ27011sと同現場の警察無線を確認 — 逐語抜粋: 27168s「これ地上結構ダウンしてます。」 / 27181s「あ、まだごめ。まだいる。まだいる。」 / 27186s「下がね。南側ね。南側ね。南側ね。」",
+      "note": "本人字幕でパシフィック銀行強盗の警察指揮を確認"
+    },
+    {
+      "topic_id": "fuwa_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        170,
+        470
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qatQmvoPO1c"
+      ],
+      "speaker_check": "[fuwa_d11_01@00:04:49] 不破 湊 / Fuwa Minato【にじさんじ】 配信冒頭の単独報告を確認 — 逐語抜粋: 289s「まあ、飲食店をやめ、今日から新人警察と」",
+      "note": "本人冒頭独白で飲食店卒業と新人警察転身を確認"
+    },
+    {
+      "topic_id": "fuwa_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        17260,
+        17650
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qatQmvoPO1c"
+      ],
+      "speaker_check": "[fuwa_d11_02@04:48:43] 不破 湊 / Fuwa Minato【にじさんじ】 追跡中の対話と本人感想発言を確認 — 逐語抜粋: 17312s「上のああ、赤色のやつですか?了解す。」 / 17323s「コンビニゴ盗とかとめのが一ちゃん楽しんだから。」",
+      "note": "本人字幕でコンビニ強盗チェイスを確認"
+    },
+    {
+      "topic_id": "fuwa_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        24650,
+        24870
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=qatQmvoPO1c"
+      ],
+      "speaker_check": "[fuwa_d11_03@06:52:23] 不破 湊 / Fuwa Minato【にじさんじ】 Kamito視点20817sと秒単位同期の絶叫を確認 — 逐語抜粋: 24728s「おい、俺も連れてけ。」 / 24736s「やめろやめろ。」",
+      "note": "本人字幕およびKamito視点で神楽めあ拉致の現場目撃を照合"
+    },
+    {
+      "topic_id": "runa_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20260,
+        20590
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=A0t0Gb7gaR8"
+      ],
+      "speaker_check": "[runa_d11_01@05:38:48] 紫宮るな /shinomiya runa 電話の呼びかけ→本人快諾応答を確認 — 逐語抜粋: 20328s「傭めありますか?」 / 20330s「やりたい。」 / 20341s「ガチ何も持ってないですけど大丈夫ですか?」",
+      "note": "本人字幕でオレンジギャングからの傭兵スカウト快諾を確認"
+    },
+    {
+      "topic_id": "runa_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        22550,
+        22780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=A0t0Gb7gaR8"
+      ],
+      "speaker_check": "[runa_d11_02@06:16:55] 紫宮るな /shinomiya runa 20328sの伏線回収となる実戦参加と本人呼称「ルナさん」を確認 — 逐語抜粋: 22626s「わ、すごい。オレンジのギャングしっかりしてる。」 / 22642s「しゃあ。ブラック飲むぜ。」 / 22760s「あ、92か。そうルナさんとお願いします」",
+      "note": "本人字幕で大型強盗への傭兵参戦と1092番地配置を確認"
+    },
+    {
+      "topic_id": "ema_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        1850,
+        2200
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G-eiOzIyD2M"
+      ],
+      "speaker_check": "[ema_d11_01@00:35:07] 藍沢エマ / Aizawa Ema ギャング内会話の反応と詳細証言を確認 — 逐語抜粋: 2107s「え、ベル1.5返したのってマジ?」 / 2124s「いや、もうお隣のお客様から」 / 2126s「1.5億払われてみたいな。」 / 2129s「イケメンすぎじゃない?」",
+      "note": "本人字幕でボスの1.5億肩代わり秘話を確認"
+    },
+    {
+      "topic_id": "ema_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25230,
+        25450
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=G-eiOzIyD2M"
+      ],
+      "speaker_check": "[ema_d11_02@07:02:03] 藍沢エマ / Aizawa Ema ぺいんと25709sと完全同期・本人名呼びかけ応答を確認 — 逐語抜粋: 25323s「これどうする?BからM」 / 25341s「金持ちも出てるよ。」 / 25356s「さんどこ?エマさんどこ?今さんどこ?」 / 25358s「飛行機回り。飛行機回り。」",
+      "note": "本人字幕およびぺいんと・葛葉・りりむ・かるび視点と同期照合"
+    },
+    {
+      "topic_id": "lauren_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        40,
+        410
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6EjHU3tA-Po"
+      ],
+      "speaker_check": "[lauren_d11_01@00:01:19] ローレン・イロアス / Lauren Iroas【にじさんじ】 冒頭雑談の本人発言を確認 — 逐語抜粋: 79s「パシー来たね。パシ来たね。パシ。あ、」 / 81s「サーバールーム。」 / 84s「いや、サーバールーム、サーバールームちょ警察でしかやってないからさ、知らないんだよな。」",
+      "note": "本人字幕で新大型実装確認と過去回想を照合"
+    },
+    {
+      "topic_id": "lauren_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        18520,
+        18920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6EjHU3tA-Po"
+      ],
+      "speaker_check": "[lauren_d11_02@05:09:23] ローレン・イロアス / Lauren Iroas【にじさんじ】 現場索敵コールの連続発言を確認 — 逐語抜粋: 18572s「これ本命。これ本命。これ本命。レギ。レギ。レギ。」 / 18574s「2台。赤2台。」 / 18588s「レギレギにいる。レギオにいるの確定。」",
+      "note": "本人字幕でレギオン周辺の多勢力乱戦を確認"
+    },
+    {
+      "topic_id": "lauren_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25300,
+        25520
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6EjHU3tA-Po"
+      ],
+      "speaker_check": "[lauren_d11_03@07:03:14] ローレン・イロアス / Lauren Iroas【にじさんじ】 警察側26134s/26752sと同現場の指揮発言を確認 — 逐語抜粋: 25391s「え、ま、屋上いて大体バイクの配置とか終わったところ。」 / 25394s「まるんまるん連マ君は地下中でいいんだよね。」 / 25427s「あ、ヘリね。今回いらない。地上で。」",
+      "note": "本人字幕および警察2視点でサーバールーム初挑戦を確認"
+    },
+    {
+      "topic_id": "lauren_d11_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        29020,
+        29345
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=6EjHU3tA-Po"
+      ],
+      "speaker_check": "[lauren_d11_04@08:05:55] ローレン・イロアス / Lauren Iroas【にじさんじ】 メンバーとの振り返り応答を確認 — 逐語抜粋: 29155s「ナメカニでも姉貴良かったんじゃないですか?今日結構ユニオン成功して」 / 29161s「けどサーバールームはいい感じで失敗して熱量高く保ったままの」 / 29167s「うん。いや、本当になんか悔しいって残る後半戦の初日めっちゃいいね。」",
+      "note": "本人字幕で後半戦初日の総括会話を確認"
+    },
+    {
+      "topic_id": "kuzuha_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        3460,
+        3680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-zkF-bLn19A"
+      ],
+      "speaker_check": "[kuzuha_d11_01@00:59:17] Kuzuha Channel ぺいんと21755s・りりむ15630sと同現場の脱出作戦発言を確認 — 逐語抜粋: 3557s「16来るね。来るんだったら」 / 3561s「取られたらマジでもう終わりかも。」 / 3577s「台目ぐらいを金持ちにすればワンチャン。」",
+      "note": "本人字幕および他3視点でメイズバンク脱出戦を確認"
+    },
+    {
+      "topic_id": "kuzuha_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        7260,
+        7480
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=-zkF-bLn19A"
+      ],
+      "speaker_check": "[kuzuha_d11_02@02:02:36] Kuzuha Channel 赤見かるびASR9481sと同一無線発言を確認 — 逐語抜粋: 7349s「じゃあカルビ回収行こう。一緒に。」 / 7356s「本日ラスト犯罪ってしめくくりましょうか。」 / 7381s「蹴り組さんメイン倉庫の上だけに見てほしい。」",
+      "note": "本人字幕および赤見かるびASR等4視点と同期照合"
+    },
+    {
+      "topic_id": "ebio_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        50,
+        415
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=d-ic6LxqI5E"
+      ],
+      "speaker_check": "[ebio_d11_01@00:01:18] エクス・アルビオ -Ex Albio- ログイン直後の本人発言を確認 — 逐語抜粋: 68s「ID52番だろ。おす、」 / 73s「おはようございます。」",
+      "note": "本人字幕でログイン直後のID確認と挨拶を照合"
+    },
+    {
+      "topic_id": "ebio_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        20800,
+        21020
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=d-ic6LxqI5E"
+      ],
+      "speaker_check": "[ebio_d11_02@05:47:57] エクス・アルビオ -Ex Albio- 牢屋搬送中の本人一人称「俺」発言と無線受信を確認 — 逐語抜粋: 20916s「え?俺のことさ、手錠できる?手錠して外せる。あ、ありがとう。ありがとう。治ったわ。」 / 20959s「え、メイズ取られたのが。」 / 20963s「完全に取られてる。」",
+      "note": "本人字幕でメイズバンク戦後の牢屋対応と戦況確認を照合"
+    },
+    {
+      "topic_id": "peinto_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        21660,
+        21880
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3-e8bVVou3M"
+      ],
+      "speaker_check": "[peinto_d11_01@06:02:35] ぺいんと 魔界ノりりむ15615sと秒単位完全一致を確認 — 逐語抜粋: 21742s「え、みさん何台置いた?トラック」 / 21746s「俺、俺らね、見えてる。」 / 21748s「トラック正面止めてな。」",
+      "note": "本人字幕および魔界ノりりむ・葛葉視点と同期確認"
+    },
+    {
+      "topic_id": "peinto_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25525,
+        25750
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=3-e8bVVou3M"
+      ],
+      "speaker_check": "[peinto_d11_02@07:07:21] ぺいんと 赤見かるびASR9495s・藍沢エマ25323sと秒単位同期を確認 — 逐語抜粋: 25641s「から入るね。このままBから入るね。」 / 25666s「はい。もう飛行機の飛行機戻。飛行機戻ろう。」 / 25730s「金持ちも出てる。金持ちも出てるよ。」",
+      "note": "本人字幕および赤見かるびASR・藍沢エマ視点と同期照合"
+    },
+    {
+      "topic_id": "ririmu_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        15540,
+        15760
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Db5Xxf9ygkY"
+      ],
+      "speaker_check": "[ririmu_d11_01@04:20:30] 魔界ノりりむ ぺいんと21742sと同一無線の秒単位同期を確認 — 逐語抜粋: 15618s「俺、俺らね、見えてるトラック」 / 15625s「あ、16ヘリ近い。」 / 15627s「ヘリ来た。ヘリ来た。ヘリ来た。」",
+      "note": "本人字幕およびぺいんと・葛葉視点と同期確認"
+    },
+    {
+      "topic_id": "ririmu_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        19460,
+        19680
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Db5Xxf9ygkY"
+      ],
+      "speaker_check": "[ririmu_d11_02@05:25:55] 魔界ノりりむ ぺいんと25670sと同一時刻の無線連携を確認 — 逐語抜粋: 19541s「1台煙かせたけど、EM」 / 19543s「も煙吹いたからちょっと修理してくる。」 / 19548s「それ拾っといてほしい。ブラックマネ回った」",
+      "note": "本人字幕およびぺいんと・藍沢エマ視点と同期確認"
+    },
+    {
+      "topic_id": "rou_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10970,
+        11300
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=n1_QY9QKzSk"
+      ],
+      "speaker_check": "[rou_d11_01@03:07:53] 小柳ロウ / Koyanagi Rou【にじさんじ】 突入直前の作戦応答を確認 — 逐語抜粋: 11259s「やるしかない。」 / 11261s「行けそうだな。でもカチカチだな。」 / 11264s「いや、でも全滅させないと逃げれないかも。金持ちが。」",
+      "note": "本人字幕でCapellaのサーバールーム挑戦を確認"
+    },
+    {
+      "topic_id": "rou_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        26920,
+        27140
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=n1_QY9QKzSk"
+      ],
+      "speaker_check": "[rou_d11_02@07:30:11] 小柳ロウ / Koyanagi Rou【にじさんじ】 花芽なずな27181sと同現場のヘリ報告を確認 — 逐語抜粋: 26999s「これ黄色いヘリもパトか。警察」 / 27001s「爆発しちゃうね。」 / 27003s「あ、じゃ、ヘリ2台。今3台。」",
+      "note": "本人字幕および花芽なずな視点でパシフィック銀行強盗を確認"
+    },
+    {
+      "topic_id": "mei_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        100,
+        470
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xUCF3xGi_uo"
+      ],
+      "speaker_check": "[mei_d11_01@00:02:18] Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー 配信冒頭の完全単独挨拶を確認 — 逐語抜粋: 136s「ハロー。皆様今日も来ていただいて」 / 138s「ありがとうございます。」 / 142s「昨いですね。えっと、3万人記念配信バツ」 / 147s「4万人記念配信させていただいたんです」",
+      "note": "本人冒頭独白で記念配信振り返りと営業開始を確認"
+    },
+    {
+      "topic_id": "mei_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        25320,
+        25645
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=xUCF3xGi_uo"
+      ],
+      "speaker_check": "[mei_d11_02@07:03:53] Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー 客との掛け合いと本人セールス発言を確認 — 逐語抜粋: 25427s「お客様お客様何?はい。」 / 25433s「お客様あのいい商品がありまして。」",
+      "note": "本人字幕でクリスマス商戦の突撃セールスを確認"
+    },
+    {
+      "topic_id": "ibrahim_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        60,
+        360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=yzpiKU-_qH8"
+      ],
+      "speaker_check": "[ibrahim_d11_01@00:02:54] イブラヒム【にじさんじ】 開店前の完全単独独白を確認 — 逐語抜粋: 112s「そしてスナックミーのルイボスティに」 / 179s「考えてねえや。なんと今日から信頼です。」 / 243s「やばい。来た。パーラスロットやゴロ」",
+      "note": "本人単独独白で体調報告と新台MOD導入を確認"
+    },
+    {
+      "topic_id": "ibrahim_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        2710,
+        2930
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=yzpiKU-_qH8"
+      ],
+      "speaker_check": "[ibrahim_d11_02@00:46:44] イブラヒム【にじさんじ】 歌衣メイカ973s・神成きゅぴ13734sと同期する開店場面を確認 — 逐語抜粋: 2804s「えっと何だっけ?台の名前」 / 2808s「寝台ゴロ超です。」 / 2810s「熱いじゃ。」",
+      "note": "本人字幕および歌衣メイカ・神成きゅぴ視点で新台開店を照合"
+    },
+    {
+      "topic_id": "yuuhi_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        300,
+        500
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=5ChseTtPX0Q"
+      ],
+      "speaker_check": "[yuuhi_d11_01@00:06:13] 千燈ゆうひ 来店直後の挨拶と実践確認の応答を照合 — 逐語抜粋: 366s「これ以上行くと負けになる。」 / 368s「すごいじゃんね。やっぱり。」 / 373s「おはよう。」",
+      "note": "本人字幕で深夜出勤と新台稼働チェックを確認"
+    },
+    {
+      "topic_id": "meika_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        60,
+        360
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_KCCYGS5v3o"
+      ],
+      "speaker_check": "[meika_d11_01@00:01:16] メイカちゃんねる 開店準備の本人単独作業と応答を確認 — 逐語抜粋: 76s「超寝台」 / 80s「これマジ筐体可愛いよね。」 / 140s「フロアマップが」 / 231s「第の番号をここを6番にする。」",
+      "note": "本人字幕で新台筐体チェックと台番号整理を確認"
+    },
+    {
+      "topic_id": "meika_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        880,
+        1100
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_KCCYGS5v3o"
+      ],
+      "speaker_check": "[meika_d11_02@00:16:13] メイカちゃんねる イブラヒム2804sと同時間帯の本人感想独白を確認 — 逐語抜粋: 973s「店長復帰と寝台追加のタイミングが作れて」 / 977s「よかったね。」 / 986s「めちゃくちゃ調整してたよ。」",
+      "note": "本人字幕で店長復帰と新台開店の喜び発言を確認"
+    },
+    {
+      "topic_id": "meika_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        8600,
+        8820
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_KCCYGS5v3o"
+      ],
+      "speaker_check": "[meika_d11_03@02:24:53] メイカちゃんねる ゆらぎゆら13695sと同一会場・同時刻のやり取りを確認 — 逐語抜粋: 8678s「そこじゃない。そこから1」 / 8682s「あ、俺さんといえば歌でしょ。」",
+      "note": "本人字幕およびゆらぎゆら視点でライブ会場入りを確認"
+    },
+    {
+      "topic_id": "meika_d11_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        10040,
+        10260
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_KCCYGS5v3o"
+      ],
+      "speaker_check": "[meika_d11_04@02:48:53] メイカちゃんねる ハセシン14720sと秒単位完全一致のMC発言を確認 — 逐語抜粋: 10125s「ちょっと事情皆さんしますね。」 / 10133s「えっとね、ちょっと皆さんピンとこなかったと思うんですけども、ちょっとトラブルがあって俺」",
+      "note": "本人字幕およびハセシン客席視点でトラブル説明と仕切り直しを照合"
+    },
+    {
+      "topic_id": "meika_d11_05",
+      "verification": "own_captions",
+      "checked_seconds": [
+        11020,
+        11240
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=_KCCYGS5v3o"
+      ],
+      "speaker_check": "[meika_d11_05@03:05:20] メイカちゃんねる 終盤の本人感謝発言と司会アナウンスを確認 — 逐語抜粋: 11105s「すげえありがとう。」 / 11109s「会場の声嬉しい。」 / 11115s「頭が上がりまへん。」",
+      "note": "本人字幕でMUSIC STORYフィナーレを確認"
+    },
+    {
+      "topic_id": "haseshin_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        0,
+        380
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=BEHKb022Z9I"
+      ],
+      "speaker_check": "[haseshin_d11_01@00:04:21] ハセシン / HASESHIN 冒頭単独操作中の独白を確認 — 逐語抜粋: 246s「いいっすね。ボディがちょっとメーター」 / 249s「削れてますね。これは修理に行かなければ」 / 251s「ならぬ。まず取り出しましょうよ。」",
+      "note": "本人単独字幕で復帰後の車両取り出しと修理確認を照合"
+    },
+    {
+      "topic_id": "haseshin_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13520,
+        13780
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=BEHKb022Z9I"
+      ],
+      "speaker_check": "[haseshin_d11_02@03:46:11] ハセシン / HASESHIN 客席感想と電話応答の一人称「俺」を確認 — 逐語抜粋: 13575s「のゆです。シャイニングスター歌います。」 / 13582s「これ引き語りらしいぞ、マジで。」 / 13714s「今あのあのライブ見ちゃってて俺ドームで。」",
+      "note": "本人字幕で1番手・水樹ゆい観覧とドーム電話応答を確認"
+    },
+    {
+      "topic_id": "haseshin_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14630,
+        14850
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=BEHKb022Z9I"
+      ],
+      "speaker_check": "[haseshin_d11_03@04:05:24] ハセシン / HASESHIN 歌衣メイカ10133sと秒単位完全一致の会場音声を確認 — 逐語抜粋: 14717s「聞いてこうよ。聞いてこうよ。」 / 14720s「えっとね、ちょっとさんピンとこなかったと思うんですけども。」",
+      "note": "本人字幕および歌衣メイカ視点でやり直しステージ観覧を照合"
+    },
+    {
+      "topic_id": "yura_d11_01",
+      "verification": "own_captions",
+      "checked_seconds": [
+        190,
+        420
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h5lNmJ39jaY"
+      ],
+      "speaker_check": "[yura_d11_01@00:03:25] ゆらぎゆら / YuragiYura🌙🫧 配信冒頭の完全単独独白を確認 — 逐語抜粋: 205s「た。え、あなたに安らぎを届けたいミニ」 / 270s「リハーサルが20時からかも始まっている」 / 332s「ジム通ってんだけどさ。」",
+      "note": "本人冒頭独白で挨拶・リハ予定・ジムトークを確認"
+    },
+    {
+      "topic_id": "yura_d11_02",
+      "verification": "own_captions",
+      "checked_seconds": [
+        9560,
+        9850
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h5lNmJ39jaY"
+      ],
+      "speaker_check": "[yura_d11_02@02:41:12] ゆらぎゆら / YuragiYura🌙🫧 出張移動独白と薬師寺メイとの対話往復を確認 — 逐語抜粋: 9561s「出張行ってきます。」 / 9685s「最近今ね、ちょっとメカニックでめっちゃ稼がせてもらってきました。」 / 9749s「いいね。め衣ちゃんの、め衣ちゃんのサンタかっこ絶対可愛いじゃん。」 / 9798s「1箇所60万だから車によるんだけど」",
+      "note": "本人字幕で出張修理と薬師寺メイとの会話・塗装見積りを確認"
+    },
+    {
+      "topic_id": "yura_d11_03",
+      "verification": "own_captions",
+      "checked_seconds": [
+        13780,
+        13960
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h5lNmJ39jaY"
+      ],
+      "speaker_check": "[yura_d11_03@03:50:41] ゆらぎゆら / YuragiYura🌙🫧 単独トラブル対処中の独白を確認 — 逐語抜粋: 13841s「なんかシンクルーム開かなくなっちゃったからちょっと立ち上げ直してくる。」 / 13861s「回ちょっとゲーム自体落とすね。」 / 13959s「焦るぜ。」",
+      "note": "本人字幕でMUSIC STORY直前のSYNCROOM復旧劇を確認"
+    },
+    {
+      "topic_id": "yura_d11_04",
+      "verification": "own_captions",
+      "checked_seconds": [
+        14540,
+        14920
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=h5lNmJ39jaY"
+      ],
+      "speaker_check": "[yura_d11_04@04:04:13] ゆらぎゆら / YuragiYura🌙🫧 ステージ自己紹介・歌唱・終演後反響を確認 — 逐語抜粋: 14659s「普段は車を直していますが、今日はマイク」 / 14678s「、乾きをあく歌わせていただきます。」 / 14784s「えっと365です。」 / 15051s「やばい。なんかめっちゃ金溜まった。ありがてえ。」",
+      "note": "本人字幕でMUSIC STORY本番歌唱と投げ銭反響を確認"
+    },
+    {
+      "topic_id": "karubi_d11_01",
+      "verification": "own_transcript",
+      "checked_seconds": [
+        9360,
+        9540
+      ],
+      "sources": [
+        "https://www.twitch.tv/videos/2966739704"
+      ],
+      "speaker_check": "[karubi_d11_01@02:38:15] 赤見かるび (Twitch) 本人ASR(tw_2966739704_9360_9540.transcript.json)とぺいんと25529s/葛葉7349sの秒単位一致を確認 — 逐語抜粋: 9373s「カルミ一つ楽しそう」→9375s「ほんと? 何?」 / 9500s「パトカ出たかな?1台出たよ」 / 9532s「じゃあカレミ右ですね」→9533s「はい」",
+      "note": "Twitch本人音声のfaster-whisper(small)文字起こしおよびYouTube他4視点との秒単位一致で確認"
+    }
+  ]
+}
