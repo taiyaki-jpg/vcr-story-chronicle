@@ -1,0 +1,10 @@
+{
+  "day": 13,
+  "window_jst": [
+    "2026-12-25T06:00:00+09:00",
+    "2026-12-26T06:00:00+09:00"
+  ],
+  "status": "blocked_network_dns",
+  "reason": "Execution VM shell could not resolve non-GitHub hosts (www.youtube.com, www.twitch.tv, i.ytimg.com, www.google.com, ckworks.jp returned DNS failure: Errno -3 / curl exit 6). Only github.com (192.168.0.6) and api.github.com were reachable. No source metadata, captions, live chat replay, or Twitch ASR could be collected; data/summary.json, data/summary_data.js, and config.json were left unchanged at Day 11 (commit a265b10).",
+  "topics": []
+}
