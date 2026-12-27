@@ -1,0 +1,31 @@
+{
+  "day": 15,
+  "window_jst": [
+    "2026-12-27T06:00:00+09:00",
+    "2026-12-28T06:00:00+09:00"
+  ],
+  "status": "blocked_network_dns",
+  "recorded_at_jst": "2026-12-28T06:02:15+09:00",
+  "reason": "この実行環境では github.com 以外の外部ホスト（www.youtube.com, www.twitch.tv, ckworks.jp）の名前解決ができず（[Errno -3] Temporary failure in name resolution）、tools/source_probe.py の scan / meta / captions / chatstart / transcribe が全件失敗したため、元配信照合を1件も実施できていない。",
+  "checks": [
+    {
+      "command": "python3 tools/source_probe.py scan --latest 6 --workers 4 --all",
+      "executed_at_jst": "2026-12-28T06:01:17+09:00",
+      "summary": "checked=33 ok=0 errors=33 candidates=0 (all failed with [Errno -3] Temporary failure in name resolution)",
+      "local_artifact_note": "work/scan_20261228_060117.json は .gitignore 対象のためリポジトリ外（未コミット・第三者再現不能）"
+    },
+    {
+      "command": "python3 tools/source_probe.py meta https://www.youtube.com/watch?v=_JchYGvGrCQ",
+      "summary": "ERROR: [youtube] _JchYGvGrCQ: Unable to download API page: [Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "command": "curl -sS -o /dev/null -w \"...\" --max-time 5",
+      "summary": "github=200, youtube=000 (Could not resolve host), twitch=000 (Could not resolve host), ckworks=000 (Could not resolve host)"
+    },
+    {
+      "command": "python3 -c \"import socket; print(socket.getaddrinfo('www.youtube.com', 443))\"",
+      "summary": "socket.gaierror: [Errno -3] Temporary failure in name resolution"
+    }
+  ],
+  "topics": []
+}
