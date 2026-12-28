@@ -1,0 +1,33 @@
+{
+  "day": 16,
+  "window_jst": [
+    "2026-12-28T06:00:00+09:00",
+    "2026-12-29T06:00:00+09:00"
+  ],
+  "status": "blocked_network_dns",
+  "recorded_at_jst": "2026-12-29T06:02:15+09:00",
+  "reason": "この実行環境では github.com / api.github.com 以外の外部ホスト（www.youtube.com, www.twitch.tv, ckworks.jp, example.com）の名前解決ができず（[Errno -3] Temporary failure in name resolution / curl exit 6）、tools/source_probe.py の scan / meta / captions / chatstart / transcribe が全件失敗したため、元配信照合を1件も実施できていない。",
+  "checks": [
+    {
+      "command": "python3 tools/source_probe.py scan --latest 3 --workers 2 --all",
+      "executed_at_jst": "2026-12-29T06:01:23+09:00",
+      "summary": "checked=33 ok=0 errors=33 candidates=0 (all 33 failed with [Errno -3] Temporary failure in name resolution)",
+      "local_artifact_note": "work/scan_20261229_060123.json は .gitignore 対象のためリポジトリ外（未コミット・第三者再現不能）"
+    },
+    {
+      "command": "python3 tools/source_probe.py meta \"https://www.youtube.com/watch?v=P58LZIBPFGU\"",
+      "summary": "yt-dlp failed: ERROR: [youtube] P58LZIBPFGU: Unable to download API page: [Errno -3] Temporary failure in name resolution (caused by TransportError('[Errno -3] Temporary failure in name resolution'))"
+    },
+    {
+      "command": "curl -sI --max-time 5 https://api.github.com; curl -sS -o /dev/null -w \"%{http_code}\" --max-time 5 <url>; curl -sI --max-time 5 https://example.com",
+      "executed_at_jst": "2026-12-29T06:01:59+09:00",
+      "summary": "api.github.com=HTTP/2 200, github.com=200, www.youtube.com=000 (curl exit 6: Could not resolve host), www.twitch.tv=000 (curl exit 6: Could not resolve host), ckworks.jp=000 (curl exit 6: Could not resolve host), example.com failed (exit 6)"
+    },
+    {
+      "command": "python3 -c \"import socket; ...\"",
+      "executed_at_jst": "2026-12-29T06:01:59+09:00",
+      "summary": "github.com: OK (3 addr); www.youtube.com, www.twitch.tv, ckworks.jp: ERR gaierror: [Errno -3] Temporary failure in name resolution"
+    }
+  ],
+  "topics": []
+}
