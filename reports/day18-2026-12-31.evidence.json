@@ -1,0 +1,37 @@
+{
+  "day": 18,
+  "window_jst": [
+    "2026-12-30T06:00:00+09:00",
+    "2026-12-31T06:00:00+09:00"
+  ],
+  "status": "blocked_vm_network_egress",
+  "recorded_at_jst": "2026-12-31T06:02:25+09:00",
+  "block_reason": "VM内から github.com / api.github.com 以外のホスト（www.youtube.com, www.twitch.tv, i.ytimg.com, ckworks.jp）がDNS名前解決不可（Temporary failure in name resolution / Could not resolve host）のため、tools/source_probe.py の scan / meta / chatstart / captions / transcribe が実行不能。元配信照合ルール（AGENTS.md・automation/DAILY_TASK.md §3）および報酬ハック対策ルール（automation/AGENT_RULES.md）に基づき、未検証データを data/summary.json へ入れず0件のまま WIP ブランチへ記録。",
+  "probes": [
+    {
+      "command": "cat /etc/resolv.conf; getent hosts github.com; getent hosts www.youtube.com; getent hosts www.twitch.tv",
+      "result": "nameserver 192.168.0.1; github.com -> 192.168.0.6; www.youtube.com と www.twitch.tv は解決不可（出力なし）"
+    },
+    {
+      "command": "curl -sS --max-time 5 -I <url>",
+      "result": "https://github.com -> HTTP/2 200; https://api.github.com -> HTTP/2 403; https://www.youtube.com / https://www.twitch.tv / https://i.ytimg.com / https://ckworks.jp -> すべて curl: (6) Could not resolve host"
+    },
+    {
+      "command": "python3 tools/source_probe.py scan --latest 4 --workers 3 --all",
+      "result": "checked=33 ok=0 errors=33 candidates=0（全33件 [Errno -3] Temporary failure in name resolution、ローカル出力 work/scan_20261231_060126.json は .gitignore 対象）"
+    },
+    {
+      "command": "python3 tools/source_probe.py meta \"https://www.youtube.com/watch?v=d_7bWuV9i7Q\"",
+      "result": "ERROR: [youtube] d_7bWuV9i7Q: Unable to download API page: [Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "command": "python3 tools/source_probe.py meta \"https://www.youtube.com/watch?v=N5M5ga2D5a8\"",
+      "result": "ERROR: [youtube] N5M5ga2D5a8: Unable to download API page: [Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "command": "python3 tools/source_probe.py meta \"https://www.twitch.tv/hiiragitsurugi/videos?filter=archives\"",
+      "result": "ERROR: hiiragitsurugi: Unable to download JSON metadata: [Errno -3] Temporary failure in name resolution"
+    }
+  ],
+  "topics": []
+}
