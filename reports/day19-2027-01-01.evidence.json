@@ -1,0 +1,44 @@
+{
+  "day": 19,
+  "window_jst": [
+    "2026-12-31T06:00:00+09:00",
+    "2027-01-01T06:00:00+09:00"
+  ],
+  "status": "no_server_operation_and_source_probe_unreachable",
+  "checked_at_jst": "2027-01-01T06:00:53+09:00",
+  "source_probe_scan": {
+    "streamers_checked": 33,
+    "streamers_ok": 0,
+    "errors": 33,
+    "candidates": 0,
+    "error_reason": "DNS resolution failure ([Errno -3] Temporary failure in name resolution) for youtube.com and twitch.tv inside execution VM",
+    "artifact_local_only": "work/scan_20270101_060110.json"
+  },
+  "event_closure_secondary_sources": [
+    "https://gta6-feed.com/news/745",
+    "https://gta6-feed.com/news/746",
+    "https://vspo-oshikatublog.com/vspo-vcr-story/",
+    "https://note.com/gamelog_jp/n/n3abc2c53e444",
+    "https://viewgrid.tv/events/vcr-story-gta-2026",
+    "https://fukumado.jp/vcr-gta/"
+  ],
+  "official_post_cited_not_directly_verified": [
+    "https://x.com/room_vault/status/2138308295668670905"
+  ],
+  "unverified_day19_candidates_excluded": [
+    {
+      "url": "https://www.youtube.com/watch?v=9gvxyjHUvQU",
+      "channel": "叢雲カゲツ / Murakumo Kagetsu",
+      "title": "【年越し】２０２６年ありがとうございました VCR STORY振り返りなど 【叢雲カゲツ/にじさんじ】",
+      "reason": "年末雑談・振り返り枠候補だが、VMからYouTubeのmeta/chatstart/captionsに到達できず実開始時刻・尺・本文を直接照合不可のためJSON未収録"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BcmcPtiGg7o",
+      "channel": "ゆらぎゆら / YuragiYura",
+      "title": "【 飲酒雑談 】一年の振り返りとか。【ゆらぎゆら/ミリプロ】",
+      "reason": "タイトル上は年間振り返り飲酒雑談でVCR STORY専用枠の根拠がなく、VMからYouTubeのmeta/captionsに到達不可のためJSON未収録"
+    }
+  ],
+  "note": "VCR STORYは2026-12-30（稼働16日目／カレンダー規定Day 18）をもって閉幕し、VAULTROOM公式X終了投稿も2026-12-31 01:16 JST（Day 18内）と複数二次情報で一致。さらに本VMではYouTube/Twitch名前解決不可のため直接照合不能。よってDay 19の正本データ（data/summary.json・data/summary_data.js）は変更せず0配信・0シーン・0事件とした。",
+  "topics": []
+}
